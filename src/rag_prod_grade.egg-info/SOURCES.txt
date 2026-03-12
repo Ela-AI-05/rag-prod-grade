@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/app.py
+src/rag_prod_grade.egg-info/PKG-INFO
+src/rag_prod_grade.egg-info/SOURCES.txt
+src/rag_prod_grade.egg-info/dependency_links.txt
+src/rag_prod_grade.egg-info/requires.txt
+src/rag_prod_grade.egg-info/top_level.txt

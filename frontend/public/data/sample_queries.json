@@ -1,0 +1,1932 @@
+[
+  {
+    "query": "What is HLS?",
+    "query_token_count": 4,
+    "query_position_3d": [
+      -0.2148,
+      -0.1387,
+      0.051
+    ],
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "b76b58a7-86da-44bf-ab9a-2d75cf557387",
+        "cosine_similarity": 0.5607,
+        "text_preview": "# Contributing to Hls.js\n\nThanks for contributing to hls.js. Your time and input are appreciated. To get the most out of the project, please consider the following.\n\n## General Guidelines\n\n### API Ref",
+        "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/CONTRIBUTING.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.3669,
+          -0.1495,
+          0.1619
+        ]
+      },
+      {
+        "rank": 2,
+        "chunk_id": "96440034-b08a-4dd5-91b8-e49af64f3687",
+        "cosine_similarity": 0.5536,
+        "text_preview": "### They use HLS.js in production!",
+        "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/README.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.1664,
+          -0.1961,
+          0.0642
+        ]
+      },
+      {
+        "rank": 3,
+        "chunk_id": "d91f9d6e-fc45-42c9-9360-360fff235236",
+        "cosine_similarity": 0.5091,
+        "text_preview": "# HLS.js v1 API\n\nSee [API Reference](https://hlsjs-dev.video-dev.org/api-docs/) for a complete list of interfaces available in the \"hls.js\" package.\n\n<!-- START doctoc generated TOC please keep commen",
+        "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/docs/API.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.4134,
+          -0.1193,
+          0.1694
+        ]
+      },
+      {
+        "rank": 4,
+        "chunk_id": "2919587d-f9c4-4bea-919f-3ccd5aea5050",
+        "cosine_similarity": 0.496,
+        "text_preview": "Enabling Low-Latency HTTP Live Streaming (HLS) | Apple Developer Documentation\nThis page requires JavaScript.\nPlease turn on JavaScript in your browser and refresh the page to view its content.",
+        "source_uri": "https://developer.apple.com/documentation/http-live-streaming/enabling-low-latency-http-live-streaming-hls",
+        "source_type": "web",
+        "position_3d": [
+          -0.4344,
+          -0.0213,
+          0.0755
+        ]
+      },
+      {
+        "rank": 5,
+        "chunk_id": "ad46748c-a894-47b0-94ba-264081cab85b",
+        "cosine_similarity": 0.4873,
+        "text_preview": "- [`hls.subtitleTracks`](#hlssubtitletracks)\n  - [`hls.subtitleTrack`](#hlssubtitletrack)\n  - [`hls.subtitleDisplay`](#hlssubtitledisplay)\n- [Live stream API](#live-stream-api)\n  - [`hls.liveSyncPosit",
+        "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/docs/API.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.3659,
+          0.0283,
+          0.2498
+        ]
+      },
+      {
+        "rank": 6,
+        "chunk_id": "d7711734-8cd4-459c-81a7-111bb58363e8",
+        "cosine_similarity": 0.4802,
+        "text_preview": "When a platform has neither MediaSource nor native HLS support, the browser cannot play HLS.\n\n_Keep in mind that if the intention is to support HLS on multiple platforms, beyond those compatible with ",
+        "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/README.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.4497,
+          -0.0754,
+          0.0612
+        ]
+      },
+      {
+        "rank": 7,
+        "chunk_id": "e5cc81cf-c239-4b8a-8961-7ad4b069f078",
+        "cosine_similarity": 0.48,
+        "text_preview": "## Demo\n\n### Latest Release\n\n[https://hlsjs.video-dev.org/demo](https://hlsjs.video-dev.org/demo)\n\n### Master\n\n[https://hlsjs-dev.video-dev.org/demo](https://hlsjs-dev.video-dev.org/demo)\n\n### Specifi",
+        "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/README.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.3996,
+          -0.0595,
+          0.1324
+        ]
+      },
+      {
+        "rank": 8,
+        "chunk_id": "4c35bcac-0dd5-40fb-bb89-30af77e381ba",
+        "cosine_similarity": 0.4733,
+        "text_preview": "## Chrome/Firefox integration\n\nmade by [gramk](https://github.com/gramk/chrome-hls), plays hls from address bar and m3u8 links\n\n- Chrome [native-hls](https://chrome.google.com/webstore/detail/native-h",
+        "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/README.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.3592,
+          -0.1252,
+          0.0254
+        ]
+      },
+      {
+        "rank": 9,
+        "chunk_id": "f3d69e91-360e-405d-bd2f-5bb9bdd63986",
+        "cosine_similarity": 0.4692,
+        "text_preview": "// Warning: (ae-missing-release-tag) \"HlsAssetPlayerConfig\" is part of the package's API, but it is missing a release tag (@alpha, @beta, @public, or @internal)\n//\n// @public (undocumented)\nexport typ",
+        "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/api-extractor/report/hls.js.api.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.3802,
+          -0.5824,
+          0.3599
+        ]
+      },
+      {
+        "rank": 10,
+        "chunk_id": "b3eb57ad-26e3-4c29-90b2-d13f7cfd0b3b",
+        "cosine_similarity": 0.4677,
+        "text_preview": "##### `hls.swapAudioCodec()`\n\n`hls.swapAudioCodec()` can be used in the place of `hls.recoverMediaError()` when dealing with user agents that have issues handling HE-AAC and AAC audio (mp4a.40.5 and m",
+        "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/docs/API.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.3751,
+          0.0086,
+          0.164
+        ]
+      }
+    ],
+    "non_results_sample": [
+      {
+        "chunk_id": "37bec7c1-c6c6-4fd5-845a-f2c6ab477191",
+        "cosine_similarity": -0.0803,
+        "text_preview": "1. Do your best to have [well-formed commit messages][] for each change.\n     This provides consistency throughout the project, and ensures that commit\n     messages are able to be formatted properly ",
+        "position_3d": [
+          -0.2065,
+          -0.2344,
+          0.1808
+        ]
+      },
+      {
+        "chunk_id": "56c981da-b945-489b-ba51-fabac9d23a31",
+        "cosine_similarity": -0.0833,
+        "text_preview": "More from the Vimeo blog\nMonetization\nThe benefits of creating mobile and TV apps, no coding required\nReach audiences on Apple TV, Android, Roku, Xbox, and more to grow subscribers.\nMonetization\nHow t",
+        "position_3d": [
+          -0.3987,
+          -0.065,
+          -0.1584
+        ]
+      },
+      {
+        "chunk_id": "55193dfb-08ee-4a89-8953-b233f90d0186",
+        "cosine_similarity": -0.094,
+        "text_preview": "docker run -v $(pwd):/usr/src --user $(id -u):$(id -g) shaka-player-build\nThe output is:\ndist/shaka-player.compiled.js (compiled bundle)\ndist/shaka-player.compiled.debug.js (debug bundle)\ndist/shaka-p",
+        "position_3d": [
+          -0.2524,
+          -0.2628,
+          0.0147
+        ]
+      },
+      {
+        "chunk_id": "d965bd4b-e9f4-4239-afdf-5abdc760e204",
+        "cosine_similarity": -0.1174,
+        "text_preview": "# Symlink python3 to python\nNew-Item -ItemType SymbolicLink `\n  -Path \"$pythonpath/python3.exe\" -Target \"$pythonpath/python.exe\"\n\n# Update global PATH\n$env:PATH += \";C:\\Program Files\\Git\\bin;c:\\Progra",
+        "position_3d": [
+          -0.0885,
+          -0.3273,
+          0.1546
+        ]
+      },
+      {
+        "chunk_id": "d7b71a9b-2442-4816-82a7-3b19536d4bbd",
+        "cosine_similarity": -0.1486,
+        "text_preview": "### Alpine Linux\n\nUse `apk` command to install dependencies:\n\n```shell\napk add --no-cache \\\n        bash curl \\\n        bsd-compat-headers linux-headers \\\n        build-base cmake git ninja python3\n``",
+        "position_3d": [
+          -0.1335,
+          -0.3492,
+          0.139
+        ]
+      }
+    ]
+  },
+  {
+    "query": "How does DASH streaming work?",
+    "query_token_count": 7,
+    "query_position_3d": [
+      -0.4376,
+      0.1673,
+      -0.1135
+    ],
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "8b74332b-a352-486e-9465-fe53969ff32f",
+        "cosine_similarity": 0.6815,
+        "text_preview": "Forum/dash.js) for playback \u2013 i.e. what is supported formally in terminals implementing TS 102 796 \nV1.6.1 or greater and informally in many earlier terminals. \n- This is also compatible with PC brows",
+        "source_uri": "assets/pdf/HbbTV-SPEC-01185-026-drm-guidelines-2025-06-26-for-publication.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4319,
+          0.0635,
+          -0.0738
+        ]
+      },
+      {
+        "rank": 2,
+        "chunk_id": "f35a2a84-0e68-4716-9318-2fd669c1258e",
+        "cosine_similarity": 0.619,
+        "text_preview": "<img src=\"https://cloud.githubusercontent.com/assets/2762250/7824984/985c3e76-03bc-11e5-807b-1402bde4fe56.png\" width=\"400\">\n\n## Overview\n\ndash.js is a JavaScript based implementation for the playback ",
+        "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/README.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.4371,
+          -0.0337,
+          -0.1506
+        ]
+      },
+      {
+        "rank": 3,
+        "chunk_id": "1a4274ee-0322-46ab-b6ce-017773da99f9",
+        "cosine_similarity": 0.6096,
+        "text_preview": "# videojs-contrib-dash\n\n[videojs-contrib-dash](https://github.com/videojs/videojs-contrib-dash) is a source-handler providing an integration of [Video.js](http://videojs.com) and [Dash.js](https://git",
+        "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/contrib/videojs/README.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.4476,
+          0.0105,
+          -0.0
+        ]
+      },
+      {
+        "rank": 4,
+        "chunk_id": "2b212a2f-d6ea-4460-9317-a94e2f03354a",
+        "cosine_similarity": 0.5891,
+        "text_preview": "| Dash.js v2 method                     | Dash.js settings path                     |\n|---------------------------------------|-------------------------------------------|\n|Debug.setLogLevel          ",
+        "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/docs/migration/Migration-3.0.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.5012,
+          0.1413,
+          0.1741
+        ]
+      },
+      {
+        "rank": 5,
+        "chunk_id": "ce11b168-4578-4b24-b46e-09fa541a93d5",
+        "cosine_similarity": 0.5785,
+        "text_preview": "142 \n12.9.6 Playback Requirements \nThis is for further study. \n12.9.7 Test Cases \nThis is for further study. \n13 SUBTITLE MEDIA PROFILES \n13.1 General \nThe WAVE content specification [WAVE-CON] define",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.5046,
+          0.2222,
+          -0.0079
+        ]
+      },
+      {
+        "rank": 6,
+        "chunk_id": "cc8c1286-a150-4699-b756-495106876c45",
+        "cosine_similarity": 0.5686,
+        "text_preview": "**You must not instantiate or call the object beforehand. Dash.js will create the object.**\n``` js\nplayer.extend(\"RequestModifier\", SuperRequestModifier, false | true);\n```\n\nIn 2.1 we plan to add more",
+        "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/docs/migration/Migration-2.0.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.3453,
+          0.0838,
+          0.0922
+        ]
+      },
+      {
+        "rank": 7,
+        "chunk_id": "c17dd349-1bc9-4a71-82f8-1b45ce06989e",
+        "cosine_similarity": 0.5623,
+        "text_preview": "**Note** If something is not available it means it has not been extended. In this case, feel free to use the native element's API. Please check the API Documentation for a complete set of API calls an",
+        "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/docs/migration/Migration-2.0.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.4239,
+          0.1217,
+          0.1588
+        ]
+      },
+      {
+        "rank": 8,
+        "chunk_id": "b92a9e17-0f62-4601-b870-5234daf22ce7",
+        "cosine_similarity": 0.5307,
+        "text_preview": "```We are currently and always looking for contributors! ```\n\n## New Dash.js Modules\n*In v2.0 all modules can be accessed under the namespace **dashjs***\n``` js\n* dashjs.MediaPlayer\n* dashjs.MediaPlay",
+        "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/docs/migration/Migration-2.0.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.4508,
+          -0.0735,
+          0.0191
+        ]
+      },
+      {
+        "rank": 9,
+        "chunk_id": "8a87f272-f820-4efc-8be7-a564d7efc2cc",
+        "cosine_similarity": 0.5276,
+        "text_preview": "## Hosted Examples\n\n* [Reference Player](https://reference.dashif.org/dash.js/latest/samples/dash-if-reference-player/index.html)\n* [Samples](https://reference.dashif.org/dash.js/latest/samples/index.",
+        "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/README.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.353,
+          0.1064,
+          0.1181
+        ]
+      },
+      {
+        "rank": 10,
+        "chunk_id": "e325c25b-6124-4312-a0e6-9a46b3c4914e",
+        "cosine_similarity": 0.5274,
+        "text_preview": "37 \nThe source buffer is removed. \n6.6.4.9 Playback over Gaps \nBasic Function: If in playback state with state variables (t0, T0) and no media is available for wall-clock time T \nwith presentation tim",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4844,
+          0.4469,
+          0.0964
+        ]
+      }
+    ],
+    "non_results_sample": [
+      {
+        "chunk_id": "0a992525-6e37-49bf-9d08-5347717e23d9",
+        "cosine_similarity": -0.1492,
+        "text_preview": "\ufffd\ufffd\ufffd\ufffd\u001e\ufffdd\ufffd\ufffd\u012aQ}*\u0010e\u0095\u0013\ufffd\ufffdLm8Y_/\ufffd+\ufffd\u000e\ufffd\ufffd\ufffd&\ufffd\ufffd\ufffd\ufffd8u\ufffd\ufffdz\ufffdi\ufffdM\ufffdpk[\ufffd>\u001d\ufffd2]k\ufffd\n\u0018\ufffd\ufffd\u030bu\ufffd\ufffd\ufffdx\u0017\ufffd\ufffd\ufffd\ufffd\ufffd:\ufffd\ufffd2\ufffd\u07a2\ufffd\ufffd,D\ufffdAv\ufffdeX:\ufffd3\ufffds \ufffd,f\u000b\ufffd7j\ufffd\ufffd\ufffdZ\u0242j\ufffd,\u04e3\ufffd\b\ufffd0\ufffd\ufffd\ufffd\ufffd\u0005r\ufffd>\ufffd\ufffd45\ufffd\u0014\ufffd\u0006\ufffd\ufffdr\uc11c\u000eBZ*\ufffd2w\f\ufffdn\u001c4nW\u000f}7t\u001dSs\u06a35c\ufffd!0\ufffdP\ufffd\ufffd\u001d\u04cc\ufffd\ufffd\ufffd>\ufffdC\ufffd:e}c.)\u001b\ufffd\ufffd\b!\ufffd-\ufffd\ufffd$\ufffd~,\ufffd=.\u000f\ufffd",
+        "position_3d": [
+          0.5185,
+          -0.0719,
+          0.0299
+        ]
+      },
+      {
+        "chunk_id": "0d46b0fe-9259-4a65-8d2b-d4890d8df367",
+        "cosine_similarity": -0.1497,
+        "text_preview": "8\ufffd\u001ap\ufffd\ufffd\ufffd)\nO\ufffd\ufffd\u001d\ufffd4\ufffdto\ufffda\ufffdq\ufffd\u00c3\ufffd}\u0007\ufffd\f\ufffd\ufffdN[\u001a\ufffd[]Y\u06e4m\ufffd\ufffd\ufffd|J\ufffdG\ufffd\ufffd\ufffd;\ufffd\ufffd\ufffdn\u0016\ufffd\ufffdk\ufffd\ufffd\ufffd\ufffd5?\u001d\ufffdO\ufffd\ufffd\u001e\ufffd\ufffd\ufffd\ufffd\ufffde\ufffd\ufffdg\ufffd\ufffd[.\ufffdU\ufffd\ufffd\u0004\u007f|\ufffde\ufffdhy\ufffd\\\ufffd\ufffd[B\ufffdT\ufffd9\fe|{\ufffd\ufffdi\ufffdt\u0001\ufffd\ufffdZ\ufffd\ufffd\ufffdRc\u5db1pV\ufffd.\ufffd\ufffdm\ufffdxj%\ufffdF\ufffd^\u001b\ufffd\ufffd\ufffd~=N\u0019\ufffdj\ufffd'\ufffde4\ufffd\ufffdn\ufffdk\ufffd4\ufffdI\ufffd\u06fdIF\ufffd\ufffd\ufffd\ufffd\ufffde\u04f7\ufffd\ufffd\ufffd\u05db.\ufffdM\ufffd\ufffdx^\ufffd\ufffdxOA\ufffdv\ufffd\ufffd\ufffd\ufffdw?\u0002",
+        "position_3d": [
+          0.5386,
+          -0.0349,
+          -0.0438
+        ]
+      },
+      {
+        "chunk_id": "baa96842-df30-45d5-bc9e-017162a92b81",
+        "cosine_similarity": -0.1501,
+        "text_preview": "\u061f\ufffdYC\ufffd6\"\ufffdJj\ufffd\ufffd\ufffd\ufffdm)3\"\ufffd\u0017\uff48x\ufffd\u007f\ufffd\ufffdR?A4\ufffdi\ufffd1\ufffd\ufffd\u0012%BS\ufffd\u0006\ufffd )HV\ufffd!Y\u0746\ufffdOa\u0013V|<\u0011\ufffd\ufffd,\ufffd\ufffd\u00bcHbTt\ufffd\ufffd\u0004\u001f182\f\ufffd\ufffd\ufffd;\u0019\ufffdh\u0005\ba\ufffd$\ufffd\u0014\ufffd\ufffd\ufffd0\ufffd\ufffd\u0015\ufffdA\u066dP\n\ufffdV\ufffd\ufffd\ufffda\ufffd\ufffd\u0015P\ufffd\ufffda\ufffdx\ufffd\ufffd\b\ufffd\u0013\ufffdN\b\ufffd\ufffd\ufffd\ufffd\u0002\u0005\u0015#|\ufffd5\ufffd=AG\ufffd\ufffd\u049d&\ufffd1\ufffdc!\u0003\ufffdenc(FK\ufffd\u0006\ufffdpsp_\ufffd\nj\u000e\u000b\ufffd_\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffdKE\ufffd\ufffd\ufffd\ufffdY\u0081\ufffdD\ufffdTlI\ufffdq=\u001d\ufffd\ufffd\ufffd",
+        "position_3d": [
+          0.4991,
+          -0.1151,
+          -0.0126
+        ]
+      },
+      {
+        "chunk_id": "727bf40e-f25f-4665-bfe3-f55375cf35a9",
+        "cosine_similarity": -0.1578,
+        "text_preview": "W\u0017(\u00076cAMQJv\ufffd\ufffd\u0014_\ufffd\u000e\ufffd*\ufffd\ua6a2\ufffdf)]\ufffd\ufffd\ufffd\ufffd^\ufffd;]\ufffd\ufffdl\ufffd\ufffdS \ufffd^\ufffd\ufffd'\u001bW\ufffd}%\u0713\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u07b8\u0002!7Y\ufffdY\ufffd5J^\ufffdy\ufffd\ufffd\ufffd\u007f\u0014\ufffd\u000e\ufffdr\ufffd\\c\ufffdH\ufffd\ufffdeK\ufffd\ufffdi\ufffdDOK(\u035e\ufffdP\ufffd]\ufffdP\ufffd]\ufffd0%\ufffd\ufffdg~vb~r\ufffd1\ufffd\ufffd\ufffd\ufffd\u0727s\ufffd\ufffd\ufffd\ufffdr\ufffd\ufffd\t\ufffd\ufffd\ufffd\ufffdb\\\ufffd\ufffd\ufffd\ufffdb\ufffdX\ufffd\ufffd\ufffd\ufffd\ufffd0&;3atv\ufffdh\ufffd8Zl\ufffd\u0010\ufffd\u0019bw\ufffd\ufffd\ufffd!\\\u0019\"=!-{H\ufffd\ufffd\ufffd\u0504\ufffdlW\ufffd1\ufffd&\ufffdY\ufffd\u000e\ufffd\u0318^\ufffd",
+        "position_3d": [
+          0.5172,
+          -0.1093,
+          0.0453
+        ]
+      },
+      {
+        "chunk_id": "cfa31d4f-30bd-4f0e-86e9-94e13b13f902",
+        "cosine_similarity": -0.1582,
+        "text_preview": "m\ufffd\ufffdD\ufffd2\u0018\ufffd\ufffd\u05d0:z\ufffd\ufffd\ufffd\ufffd\u001e\u001b\ufffdDZ\ufffdk\ufffd\ufffd\ufffd\ufffd\ufffd!\ufffd\tQ<\ufffd\ufffd\ufffd\ufffd\ufffd\u000e\ufffd\ufffd\u0001\ufffd\u000f\ufffd\ufffd\u000b\ufffd\u0007\ufffd\u0013g\ufffd\ufffd\ufffd \ufffd\ufffd\ufffdk\ufffd\ufffd\ufffd/\u001c\ufffd\ufffd\ufffdj\u001e,\ufffd\ufffdlA\u0011\ufffd.\ufffd\u0005\ufffd\ufffd\ufffd9\ufffd\ufffd\u0018\ufffdm\ufffd\ufffd\fx\ufffdj\ufffd_\u058e\ufffd\ufffdgQ\u0007\ufffd7\ufffd\ufffd\ufffd\ufffd\ufffdA\ufffd\u0593\ufffd\u03c3<1\ufffd{\ufffdZ=wY6\tj\ufffd >r'\ufffd\t9\ufffd\ufffdz\u000e\ufffd\ufffd\u0001\ufffd\u007f\u00a6\ufffd_\ufffd\ufffdC\ufffd\ufffd\ufffd\ufffdd\u001f\ufffdMw?\f\ufffd\u001b\ufffd?\fj\u0017\ufffdxs^mJY\ufffdU\ufffd\f\ufffd\ufffd\u0007 \ufffd\ufffdW\ufffd\ufffd=\ufffdo\ufffd|I\ufffdk\u0016\ufffd\ufffdl",
+        "position_3d": [
+          0.4598,
+          -0.1088,
+          -0.014
+        ]
+      }
+    ]
+  },
+  {
+    "query": "What is DRM and content protection?",
+    "query_token_count": 7,
+    "query_position_3d": [
+      -0.306,
+      -0.161,
+      -0.4047
+    ],
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "2e26d19c-6910-49ad-899d-5e2f92d9f40b",
+        "cosine_similarity": 0.7035,
+        "text_preview": "outputs. As content protection technologies aren\u2019t standing still, further advanced profiles of modern DRM can be \nexpected in the future. \nWhile the terminals used to play HbbTV applications are gene",
+        "source_uri": "assets/pdf/HbbTV-SPEC-01185-026-drm-guidelines-2025-06-26-for-publication.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.3964,
+          -0.0916,
+          -0.4341
+        ]
+      },
+      {
+        "rank": 2,
+        "chunk_id": "02d5b7cd-e744-40d8-9892-299546db7da5",
+        "cosine_similarity": 0.6478,
+        "text_preview": "\ue608\nContent Protection Doc Release 1.0\nContent Protection Doc Release 1.0 AS March 21, 2016 Contents 1 1 DRM 3 1.1 1.1 ExpressPlay CloudDRM......................................3 2 2 Ingest and DRM pack",
+        "source_uri": "assets/pdf/DRM_1.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4009,
+          -0.0605,
+          -0.2736
+        ]
+      },
+      {
+        "rank": 3,
+        "chunk_id": "ba93d38c-045a-4071-8346-4255a63e4038",
+        "cosine_similarity": 0.636,
+        "text_preview": "Discover more Science\nThe Guide to DRM. Everything You Need to Know About Digital\nRights Management, How It Works and When It\u2019S Required\nTotal Page 16\nFile Type pdf, Size 1020Kb\n\ue6ccDownload full-text PD",
+        "source_uri": "assets/pdf/DRM_1.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.41,
+          -0.0768,
+          -0.3568
+        ]
+      },
+      {
+        "rank": 4,
+        "chunk_id": "cc70ff46-fbc6-4f0e-a4ac-df8c498d4225",
+        "cosine_similarity": 0.6303,
+        "text_preview": "[SP17] User authentication \u2723 \u2723 \u2723\n[SP18] Server authentication \u2723 \u274b \u2723\n[SP19] DDoS security \u274b \u2723 \u2723\n[SP20] TEE security \u2713,\u25bc \u274b \u2713,\u25bc\n[SP21] Quantum security \u2729,\u25b2 \u2729,\u25b2 \u2729,\u25b2\n\u2713: Provided natively. \u2723: Not provided. ",
+        "source_uri": "assets/pdf/2308.00437v3.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.2908,
+          -0.2158,
+          -0.5044
+        ]
+      },
+      {
+        "rank": 5,
+        "chunk_id": "f9c0c1dc-d5aa-488f-bdc6-ddfc2d9fe62f",
+        "cosine_similarity": 0.6144,
+        "text_preview": "(Common Media Application Format) [45], CPIX (Content\nProtection Information Exchange) [46] and EME APIs [31].\nThis paper has shown that some of these standards are not\nused by any of the DRM systems,",
+        "source_uri": "assets/pdf/2308.00437v3.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.3447,
+          -0.2999,
+          -0.5365
+        ]
+      },
+      {
+        "rank": 6,
+        "chunk_id": "e35070dd-6fe1-4f1e-93ec-5ea67464b0d9",
+        "cosine_similarity": 0.614,
+        "text_preview": "content is decrypted, and copies the decrypted content, which\nis then reconstructed into a new media file without any DRM\nprotection. The authors demonstrated its effectiveness against\nAmazon Instant ",
+        "source_uri": "assets/pdf/2308.00437v3.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.3918,
+          -0.1906,
+          -0.4513
+        ]
+      },
+      {
+        "rank": 7,
+        "chunk_id": "f03a0b76-4b87-4d1a-a109-5dfd3a6db752",
+        "cosine_similarity": 0.6137,
+        "text_preview": "Discover more Science\nFeatured Last Commenis\nDownload\nWidevinecdm Mac Download\nSpeci\ufb01cation for Devices 2018\nWhite Paper February 2015\nThe Guide to DRM. Everything You NKnow About Digital Rights Manag",
+        "source_uri": "assets/pdf/DRM_1.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4252,
+          -0.0815,
+          -0.3351
+        ]
+      },
+      {
+        "rank": 8,
+        "chunk_id": "cbea46fa-a791-4054-b728-cfca4eb1ef1e",
+        "cosine_similarity": 0.6114,
+        "text_preview": "Discover more Science\nFeatured Last Commenis\nDownload\nWidevinecdm Mac Download\nSpeci\ufb01cation for Devices 2018\nWhite Paper February 2015\nThe Guide to DRM. Everything You NKnow About Digital Rights Manag",
+        "source_uri": "assets/pdf/DRM_1.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4238,
+          -0.0805,
+          -0.3339
+        ]
+      },
+      {
+        "rank": 9,
+        "chunk_id": "4b588852-fe5a-43c1-be75-31c6d7c7747b",
+        "cosine_similarity": 0.6098,
+        "text_preview": "Discover more Science\nFeatured Last Commenis\nDownload\nWidevinecdm Mac Download\nSpeci\ufb01cation for Devices 2018\nWhite Paper February 2015\nThe Guide to DRM. Everything You NKnow About Digital Rights Manag",
+        "source_uri": "assets/pdf/DRM_1.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4251,
+          -0.0823,
+          -0.3334
+        ]
+      },
+      {
+        "rank": 10,
+        "chunk_id": "9e1bf8da-327b-4c20-8319-67b74df90133",
+        "cosine_similarity": 0.6098,
+        "text_preview": "Discover more Science\nFeatured Last Commenis\nDownload\nWidevinecdm Mac Download\nSpeci\ufb01cation for Devices 2018\nWhite Paper February 2015\nThe Guide to DRM. Everything You NKnow About Digital Rights Manag",
+        "source_uri": "assets/pdf/DRM_1.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4261,
+          -0.0789,
+          -0.3332
+        ]
+      }
+    ],
+    "non_results_sample": [
+      {
+        "chunk_id": "52a27d85-9cfa-4938-b129-ac69f3c2eb3e",
+        "cosine_similarity": -0.0831,
+        "text_preview": "\ufffd\ufffd\ufffd\ufffd\ufffdG\ufffd\ufffd*_\ufffd\ufffd\ufffd\ufffdi\ufffd\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\u06a8\u0003\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdG\ufffd\ufffd*_\ufffd\ufffd\ufffd\ufffdi\ufffd\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\u06a8\u0003\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdG\ufffd\ufffd*_\ufffd\ufffd\ufffd\ufffdi\ufffd\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\u06a8\u0003\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdG\ufffd\ufffd*_\ufffd\ufffd\ufffd\ufffdi\ufffd\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\u06a8\u0003\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdG\ufffd\ufffd*_\ufffd\ufffd\ufffd\ufffdi\ufffd\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\u06a8\u0003\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdG\ufffd\ufffd*_\ufffd\ufffd\ufffd\ufffdi\ufffd\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\u06a8\u0003\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdG\ufffd\ufffd*_\ufffd\ufffd\ufffd\ufffdi\ufffd\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\u06a8\u0003\ufffdo",
+        "position_3d": [
+          0.3103,
+          -0.0002,
+          0.0669
+        ]
+      },
+      {
+        "chunk_id": "7f697bc5-cf91-456a-ae08-d637668a4fc9",
+        "cosine_similarity": -0.0859,
+        "text_preview": "\u0006X\ufffd*g\ufffd\u00130A\ufffd8\ufffd\u0012\ufffd\u0014\ufffd\ufffd\ufffd\ufffdc\ufffd\ufffd\ufffd\ufffd\ufffda=\ufffd:f\u007f\u001b\u000f\ufffd\ufffd\ufffd\ufffdS4R=\uea5e\ufffdT7\u0012\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdb]\ufffd\ufffd}\ufffd\ufffd\ufffd\ufffd\ufffd\u0006\ufffd(@u\u050e\ufffd\ufffdK\ufffd\ufffd-\ufffd\ufffd^K\ufffd\u0015\ufffd\u50aaj?\ufffdO\ufffd\ufffd\ufffd\ufffdE\u0745l\ufffdo\ufffd\ufffd_!\ufffd\u0507L\ufffdw\ufffd\ufffd\ufffdr}\ufffd\ufffd\ufffd<\ufffd\ufffd8>\ufffd\ufffd\ufffdE\\\u0744\ufffd=",
+        "position_3d": [
+          0.3968,
+          0.0125,
+          -0.0608
+        ]
+      },
+      {
+        "chunk_id": "baa96842-df30-45d5-bc9e-017162a92b81",
+        "cosine_similarity": -0.0894,
+        "text_preview": "\u061f\ufffdYC\ufffd6\"\ufffdJj\ufffd\ufffd\ufffd\ufffdm)3\"\ufffd\u0017\uff48x\ufffd\u007f\ufffd\ufffdR?A4\ufffdi\ufffd1\ufffd\ufffd\u0012%BS\ufffd\u0006\ufffd )HV\ufffd!Y\u0746\ufffdOa\u0013V|<\u0011\ufffd\ufffd,\ufffd\ufffd\u00bcHbTt\ufffd\ufffd\u0004\u001f182\f\ufffd\ufffd\ufffd;\u0019\ufffdh\u0005\ba\ufffd$\ufffd\u0014\ufffd\ufffd\ufffd0\ufffd\ufffd\u0015\ufffdA\u066dP\n\ufffdV\ufffd\ufffd\ufffda\ufffd\ufffd\u0015P\ufffd\ufffda\ufffdx\ufffd\ufffd\b\ufffd\u0013\ufffdN\b\ufffd\ufffd\ufffd\ufffd\u0002\u0005\u0015#|\ufffd5\ufffd=AG\ufffd\ufffd\u049d&\ufffd1\ufffdc!\u0003\ufffdenc(FK\ufffd\u0006\ufffdpsp_\ufffd\nj\u000e\u000b\ufffd_\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffdKE\ufffd\ufffd\ufffd\ufffdY\u0081\ufffdD\ufffdTlI\ufffdq=\u001d\ufffd\ufffd\ufffd",
+        "position_3d": [
+          0.4991,
+          -0.1151,
+          -0.0126
+        ]
+      },
+      {
+        "chunk_id": "eb1b7228-f110-47f2-bbd4-74748f303938",
+        "cosine_similarity": -0.1003,
+        "text_preview": "REGION\nid:fred\nwidth:40%\nlines:3\nregionanchor:0%,100%\nviewportanchor:10%,90%\nscroll:up\n\nREGION\nid:bill\nwidth:40%\nlines:3\nregionanchor:100%,100%\nviewportanchor:90%,90%\nscroll:up\n\n00:00:00.000 --> 00:00",
+        "position_3d": [
+          0.034,
+          0.0056,
+          0.0465
+        ]
+      },
+      {
+        "chunk_id": "9f90504d-3e6d-4ae7-859b-be52f41bf9f0",
+        "cosine_similarity": -0.1128,
+        "text_preview": "00:11.000 --> 00:13.000\n<v Roger Bingham>We are in New York City\n\n00:13.000 --> 00:16.000\n<v Roger Bingham>We\u2019re actually at the Lucern Hotel, just down the street\n\n00:16.000 --> 00:18.000\n<v Roger Bi",
+        "position_3d": [
+          -0.1022,
+          -0.0103,
+          0.1552
+        ]
+      }
+    ]
+  },
+  {
+    "query": "Explain AVOD, SVOD, and TVOD business models",
+    "query_token_count": 13,
+    "query_position_3d": [
+      -0.225,
+      -0.0773,
+      -0.0934
+    ],
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "436ecc58-13eb-4530-8c11-a1e014c469cb",
+        "cosine_similarity": 0.5388,
+        "text_preview": "While Hulu boasts a robust ad platform, its biggest competitors are still playing catch-up. Advertisers should expect some limitations at this stage of OTT, but the opportunities will only grow as ad ",
+        "source_uri": "https://www.appsflyer.com/blog/trends-insights/ott-advertising/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3737,
+          0.022,
+          -0.096
+        ]
+      },
+      {
+        "rank": 2,
+        "chunk_id": "dcd6b1a2-d8e4-478d-9913-c8094bcc1ba9",
+        "cosine_similarity": 0.5106,
+        "text_preview": "The four most common OTT monetization strategies are subscription video on demand (SVOD), transactional video on demand (TVOD), advertising-based video on demand (AVOD), and hybrid or mix and match.\nD",
+        "source_uri": "https://www.appsflyer.com/blog/trends-insights/ott-advertising/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3531,
+          -0.0166,
+          -0.1148
+        ]
+      },
+      {
+        "rank": 3,
+        "chunk_id": "45e33947-096d-479e-959a-a30a6542511b",
+        "cosine_similarity": 0.4195,
+        "text_preview": "Strategic content creators, who incrementally release new content, see a churn rate of only 3.2%.\nExisting customer base\nYour existing viewer base doesn\u2019t need to be massive, but you do need to have e",
+        "source_uri": "https://vimeo.com/blog/post/what-is-an-ott-app?wpsrc=Organic+Search&wpsn=www.google.com",
+        "source_type": "web",
+        "position_3d": [
+          -0.3912,
+          -0.0266,
+          -0.1709
+        ]
+      },
+      {
+        "rank": 4,
+        "chunk_id": "54a95e22-a5da-4704-8971-e8b332dc7a5c",
+        "cosine_similarity": 0.4006,
+        "text_preview": "Electronic sell-through (EST)\n\u2014 where you pay once to gain permanent access to a piece of content\nDownload to rent (DTR\n) \u2014 where you pay a smaller fee to gain access to a piece of content for a limit",
+        "source_uri": "https://www.appsflyer.com/blog/trends-insights/ott-advertising/",
+        "source_type": "web",
+        "position_3d": [
+          -0.458,
+          -0.013,
+          -0.2276
+        ]
+      },
+      {
+        "rank": 5,
+        "chunk_id": "361e425c-2d5b-4224-b6b7-22c3e6288235",
+        "cosine_similarity": 0.3693,
+        "text_preview": "DSP:\ndemand-side platform\nthat enables\nadvertisers\nto buy inventory automatically\nAgency:\nmanages, optimizes, buys, negotiates, consults, and sells on behalf of the advertisers who choose to outsource",
+        "source_uri": "https://www.appsflyer.com/blog/trends-insights/ott-advertising/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3416,
+          -0.1199,
+          -0.2321
+        ]
+      },
+      {
+        "rank": 6,
+        "chunk_id": "ab011483-d355-48db-a183-688ef5d78dfb",
+        "cosine_similarity": 0.3556,
+        "text_preview": "HbbTV Association \n8 \n3 Definition of terms, symbols and abbreviations \n3.1 Terms \nFor the purposes of the present document, the terms given in TS 102 796 [1] and the following apply: \nHbbTV\u00ae  Test Su",
+        "source_uri": "assets/pdf/HbbTV-SPEC-01185-026-drm-guidelines-2025-06-26-for-publication.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.3573,
+          -0.0713,
+          -0.324
+        ]
+      },
+      {
+        "rank": 7,
+        "chunk_id": "1790e7b7-d62d-4c9a-98d8-20cc5c9798d3",
+        "cosine_similarity": 0.3537,
+        "text_preview": "ROAS:\nreturn on ad spend\n, or the profit generated from your OTT campaigns divided by your total spend.\nLTV:\nlifetime value\n, which is the total amount of money a customer is projected to spend over t",
+        "source_uri": "https://www.appsflyer.com/blog/trends-insights/ott-advertising/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3177,
+          -0.0284,
+          -0.1213
+        ]
+      },
+      {
+        "rank": 8,
+        "chunk_id": "5bc5f205-ff47-4bc7-b107-b719e7340120",
+        "cosine_similarity": 0.3457,
+        "text_preview": "REFERENCES\n[1] \u201cThe Global Internet Phenomena Report,\u201d Sandvine \u2013 Phenomena, 2022,\nhttps://www.sandvine.com/phenomena.\n[2] \u201cOver The Top (OTT) Service Market Size,\u201d Fortune Business Insights,\nAugust 2",
+        "source_uri": "assets/pdf/2308.00437v3.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.3778,
+          -0.1206,
+          -0.2311
+        ]
+      },
+      {
+        "rank": 9,
+        "chunk_id": "9a7b6e01-3930-418a-8a1e-def31510bb7c",
+        "cosine_similarity": 0.345,
+        "text_preview": "Page not found | Alliance for Open Media\nSkip links\nSkip to primary navigation\nSkip to content\nSkip to footer\nAlliance for Open Media\nAn Alliance of Global Media Innovators\nAbout\nStory\nMembers\nOrganiz",
+        "source_uri": "https://aomedia.org/av1/specification/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3072,
+          -0.185,
+          0.0413
+        ]
+      },
+      {
+        "rank": 10,
+        "chunk_id": "c11ba49b-5beb-40b2-a9c4-83ce8391edaf",
+        "cosine_similarity": 0.3442,
+        "text_preview": "HbbTV Association \n7 \n[7] Open IPTV Forum Release 2 specification, volume 2 (V2.3): \"Media Formats\" \n[8] W3C Recommendation 18 September 2017: \"Encrypted Media Extensions\" \n2.2 Informative references ",
+        "source_uri": "assets/pdf/HbbTV-SPEC-01185-026-drm-guidelines-2025-06-26-for-publication.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4704,
+          -0.1238,
+          -0.1096
+        ]
+      }
+    ],
+    "non_results_sample": [
+      {
+        "chunk_id": "2ff5782b-9eb5-48d5-8be3-f298041318fa",
+        "cosine_similarity": -0.0852,
+        "text_preview": "Queue a \"message\" Event\nalgorithm. However, this is not supported by all key\n              systems that use such certificates.\nThe server certificate contents are\nKey System\n-specific. It\nMUST NOT\ncon",
+        "position_3d": [
+          -0.2772,
+          -0.2423,
+          -0.1594
+        ]
+      },
+      {
+        "chunk_id": "5152e64c-0de3-4fbc-9d40-0118bef42117",
+        "cosine_similarity": -0.0867,
+        "text_preview": "status-pending\n\". Once the additional\n                                  processing for one or more keys has completed, run the\nUpdate Key Statuses\nalgorithm again with the actual status(es).\nIf the\nex",
+        "position_3d": [
+          -0.3617,
+          -0.2725,
+          -0.059
+        ]
+      },
+      {
+        "chunk_id": "04798be7-596f-41dc-8db2-7f7b752442ec",
+        "cosine_similarity": -0.1014,
+        "text_preview": "sessionId\n,\n'closed, reason'\n, reason);\n      }.\nbind\n(keySession)\n    );\n    keySession.\nload\n(sessionId).\nthen\n(\nfunction\n(\nloaded\n) {\nif\n(!loaded) {\nconsole\n.\nerror\n(\n'No stored session with the ID",
+        "position_3d": [
+          -0.2898,
+          -0.3093,
+          -0.1299
+        ]
+      },
+      {
+        "chunk_id": "060bc20b-2e8b-4852-bbc7-61a346a94929",
+        "cosine_similarity": -0.1017,
+        "text_preview": "value be false.\nIf\nsessionId\nis the empty string, return a promise rejected with a\n                  newly created\nTypeError\n.\nIf the result of running the\nIs persistent session type?\nalgorithm on thi",
+        "position_3d": [
+          -0.3519,
+          -0.1424,
+          -0.1742
+        ]
+      },
+      {
+        "chunk_id": "e2a3384b-bafd-4d6d-aad6-e8619654043d",
+        "cosine_similarity": -0.1025,
+        "text_preview": "SHOULD\nremove entries that are not needed by the\nCDM\n. The\n                      user agent\nMUST NOT\nre-order entries within the\nInitialization Data\n.\nIf the preceding step failed, reject\npromise\nwith",
+        "position_3d": [
+          -0.3111,
+          -0.2995,
+          -0.0943
+        ]
+      }
+    ]
+  },
+  {
+    "query": "What is CMAF?",
+    "query_token_count": 6,
+    "query_position_3d": [
+      -0.1812,
+      -0.0035,
+      -0.1319
+    ],
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "9780d7df-ab35-453b-80f8-694c78ee8c8e",
+        "cosine_similarity": 0.5812,
+        "text_preview": "1) Support of CMAF content format. \n2) Support of a specific CMAF media profile. \n3) Support of content protection requirements, if the content is encrypted.  \nAspect #3 is addressed in clause 7 on th",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4276,
+          0.1115,
+          -0.2792
+        ]
+      },
+      {
+        "rank": 2,
+        "chunk_id": "8fe68fc3-e8b6-45b5-bef6-9c96ce9cbb35",
+        "cosine_similarity": 0.5403,
+        "text_preview": "13 \n\u2022 The CMAF Track has samples sample[k,s] with s=1, \u2026, S, each with nominal presentation time \nT[k,s]. \n5.3.2.5 CMAF Switching Set Model for this Specification \nThe following defines a Switching Se",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.3771,
+          0.3163,
+          -0.0161
+        ]
+      },
+      {
+        "rank": 3,
+        "chunk_id": "43a6cf22-955c-43fd-ba24-b25a8ffe7319",
+        "cosine_similarity": 0.529,
+        "text_preview": "Table of Contents\nWhat is CMAF?\nCMAF Snapshot\nWhy Do We Need CMAF?\nLeading up to CMAF\nThe Advent of CMAF\nHow CMAF Works\nCMAF and HLS\nCMAF and RTMP\nCMAF and WebRTC\nCMAF Summarized\nWhat is CMAF?\nCommon ",
+        "source_uri": "https://www.wowza.com/blog/what-is-cmaf",
+        "source_type": "web",
+        "position_3d": [
+          -0.5162,
+          0.184,
+          -0.1661
+        ]
+      },
+      {
+        "rank": 4,
+        "chunk_id": "55dff482-17fd-4dc2-a3e1-0e747d0b94cf",
+        "cosine_similarity": 0.5029,
+        "text_preview": "26 \nOn the support for CMAF content, the query for a the support of the ISO BMFF byte stream format as defined in \nhttps://www.w3.org/TR/mse-byte-stream-format-isobmff/ [ISO-BMFF-BYTE-STREAM], and the",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.386,
+          0.1717,
+          -0.1759
+        ]
+      },
+      {
+        "rank": 5,
+        "chunk_id": "d45e96cf-69c7-4822-b137-8dc77a427f78",
+        "cosine_similarity": 0.4839,
+        "text_preview": "16 \n\u2022 Only a single Period element shall be present. \n3. On Period level, the following is provided: \n\u2022 Exactly one Adaptation Set shall be provided. \n4. For this Adaptation Set, the following is prov",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.3326,
+          0.1,
+          -0.1032
+        ]
+      },
+      {
+        "rank": 6,
+        "chunk_id": "f6b10278-6dec-4df5-a370-e3ece2162281",
+        "cosine_similarity": 0.4528,
+        "text_preview": "11 \n \nFigure 5: CMAF Content Model \nA media sample is media data in a CMAF track associated with a single decode start time and duration.  \n5.3.2.2 CMAF Addressable Objects \nThis section provides an o",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4956,
+          0.1711,
+          -0.1581
+        ]
+      },
+      {
+        "rank": 7,
+        "chunk_id": "e65118f6-0696-4c47-aa7e-3104af55d7e4",
+        "cosine_similarity": 0.4488,
+        "text_preview": "CMAF media \nprofile cfhd cfhd cfhd cfhd cfhd cfhd cfhd cfhd cfhd cfhd cfhd cfhd chdf cfhd cfhd cfhd cfhd cfhd cfhd cfhd cfhd cfhd cfhd cfhd cfhd cfhd cfhd cfhd cfhd\nTest stream \ncontent options",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4093,
+          0.1261,
+          -0.1095
+        ]
+      },
+      {
+        "rank": 8,
+        "chunk_id": "205c6951-0c5e-4b33-ae23-31ebca3e8fcf",
+        "cosine_similarity": 0.4462,
+        "text_preview": "99 \n10 GENERAL CMAF REQUIREMENTS AND TESTS \n10.1 Introduction \nThe WAVE content specification [WAVE-CON] relies on CMAF content specification [CMAF]. It was identified that \nCMAF itself has several op",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.5214,
+          0.1722,
+          -0.2059
+        ]
+      },
+      {
+        "rank": 9,
+        "chunk_id": "e577676f-936d-4b5c-bdde-dda907582ec1",
+        "cosine_similarity": 0.4414,
+        "text_preview": "31 \nThe Header append function: \n\u2022 If the appended data does not conform to the CMAF Header, ignore the data and stop. \n\u2022 If the appended CMAF Header has a non-recognized media profile, ignore, fire a",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4624,
+          0.2466,
+          0.0165
+        ]
+      },
+      {
+        "rank": 10,
+        "chunk_id": "dd2000e0-1fef-47be-a899-a41847832f34",
+        "cosine_similarity": 0.4388,
+        "text_preview": "A single CMAF track is assumed. \nIf not mentioned otherwise, fragmented content is used and not chunked content.  If chunked content is to be \nused, the test explicitly states this. \n8.2 Sequential Tr",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.488,
+          0.3177,
+          0.0226
+        ]
+      }
+    ],
+    "non_results_sample": [
+      {
+        "chunk_id": "2b98714c-c5a3-4248-9d66-d346dff6b0f1",
+        "cosine_similarity": -0.0985,
+        "text_preview": "YouTube\nA commanding\n95.8%\nof OTT viewers in the United States will have watched YouTube at least monthly this year. Even with fierce competition from Facebook, Instagram Reels, and TikTok, YouTube co",
+        "position_3d": [
+          -0.3726,
+          0.1066,
+          -0.0019
+        ]
+      },
+      {
+        "chunk_id": "d07c0f2c-d80c-4644-a3e6-5af20fb1f1b0",
+        "cosine_similarity": -0.0996,
+        "text_preview": "Now, we're sharing them.\nHow much does an OTT app cost?\nThere are a whole lot of ways to create a streaming app, and consequently, there are a whole lot of cost parameters. In addition to the initial ",
+        "position_3d": [
+          -0.4441,
+          -0.0264,
+          -0.1344
+        ]
+      },
+      {
+        "chunk_id": "c613cc91-8a72-4b14-893a-9d67c30e941f",
+        "cosine_similarity": -0.1022,
+        "text_preview": "H\ufffd\u0001\u0741\ufffd\ufffd\ufffdp=\ufffd\ufffd\u044b{\ufffd\u0001x\u0012\ufffd#u\ufffdM^!\u007f\ufffd\ufffd]\ufffd\t\ufffdM\u07eao\ufffd91\ufffd\ufffd\ufffd\ufffdG\ufffd#\u000e\ufffdh\ud570\u0003\u07e8\ufffdG[\uf03bp\ufffdwQ\u05cb\ufffd\ufffd\ufffd\u0004YJV\ufffd\ufffd\ufffdr\ufffdN\ufffdIn&\ufffd'\ufffd\u00d5r\ufffdq\ufffd\ufffdy|\u0002_\ufffd\ufffd\ufffdn\ufffdZ\ufffd-\ufffd\u0013\ufffd8\ufffd~\ufffd\ufffd\u4ad1\ufffd\ufffd5\u0018K<\ufffd0\ufffd\ufffd\u0018\ufffd&\u812d\ufffd\ufffd \f\u00f5\ufffd\u000b\ufffd\u06cfm\f\ufffdw\b\ufffd\ufffd\ufffd<\ufffd\ufffd\u0005\ufffd=\ufffd\ufffd\ufffd\u001dx\u000f>\ufffd\ufffdj\u0011}4\ufffd\u0012l\u0015\ufffdV\u0010\u001b\ufffd\ufffdl$\ufffdH\u001f\t\ufffd\u0003\ufffdi\u0012&\u03d1\ufffd\ufffd?\ufffds\ufffdbn)W\u036d\ufffd\u06b9>\ufffd\u03c5\ufffd1N\ufffd\u01b9",
+        "position_3d": [
+          0.2991,
+          -0.1433,
+          -0.0389
+        ]
+      },
+      {
+        "chunk_id": "54f16fd5-8b09-47f5-a8b8-f745c8402060",
+        "cosine_similarity": -0.1029,
+        "text_preview": "\u00bb%\n\u001c\ufffd\ufffd;\ufffd\ufffd\ufffd\ufffdJ\ufffd\uc587e\ufffd\ufffd?\ufffd\u007f\ufffd\u0423\ufffd\u0010\u007f\ufffdh\ufffd\ufffd\ufffd\\\ufffd\ufffd+\ufffd\u0007\ufffd\ufffd\ufffd\ufffd\u0002Z\ufffd\ufffdW\u001a\u000f\ufffd\ufffd\ufffd\u0004\ufffde\ufffdG\ufffd\ufffd\ufffd\ufffd\ufffd\u0004\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd:\ufffd\ufffdA\ufffd\ufffd=\ufffd\ufffd\ufffd\ufffd\ufffd\u001fh\ufffd\ufffd{G\ufffd\ufffd}\n\ufffd\u007f\ufffd\\h>\ufffd\ufffd\ufffd\u0012\ufffd\u007f\u00b8\ufffd}o\u007f\ufffd%\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u0017\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdu_h\ufffd\ufffd{G\ufffd\ufffd}\n>\ufffd\u0007\ufffd\ufffd\ufffd\ufffd\ufffd\u0015\ufffd\ufffd\ufffd\u00b8\ufffd}o\u007f\ufffd%\ufffd\ufffd\ufffd\ufffdq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdKQ\ufffdG\ufffd\ufffd\ufffd\ufffd\ufffd\u0004/S\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u0007\ufffd\ufffd\ufffd\ufffd\ufffd\u0014}\ufffd\u000f\ufffd\ufffd\u001f\ufffd\ufffd+",
+        "position_3d": [
+          0.4146,
+          -0.0703,
+          0.0364
+        ]
+      },
+      {
+        "chunk_id": "9f8c2e2a-b65f-4a79-a3c9-cb41ed80b53d",
+        "cosine_similarity": -0.1165,
+        "text_preview": "m\ufffd\ufffdot\ufffd\ufffd\ufffdw\ufffd\ufffd\ufffd\ufffd\ufffd\"\ufffd\ufffdA\u0015\ufffd\ufffdo\ufffd\ufffd\u0014\ufffdN\ufffd\ufffdE\ufffd\nH\ufffdo^h\u001eG){\ufffd\ufffdvE\ufffd\ufffd\ufffd\ufffd\ufffd\u001a\ufffd\ufffd\ufffd?\ufffd\ufffd\t\n\ufffdi\ufffd\u001a\u02ab\ufffdZ\n\ufffd\ufffd\u0006\ufffd\ufffd\ufffd.\n\ufffd\u0011\ufffd.[4\ufffd2\u001a\u0019&*Ia\ufffd\ufffd\u001f\ufffd\ufffd\ua09aR#$\ufffdT\u06d4J5\ufffd\u0019eSI\ufffdJ\ufffdTF\ufffd\u0011\ufffd\u0013\ufffdz5.\ufffd1*\ufffd_\ufffd$3\ufffd\ufffd\ufffdP\ufffd\ufffdF\ufffdV\ufffd<\u0001\ufffd\ufffd\u0015l\ufffd\ufffdt\u0785\ufffd\ufffd|\ufffd\ufffd\u0019\ufffd(\ufffd[\ufffd\ufffd\ufffdHyP1\u0490\ufffdr\ufffd\ufffd`\ufffd\ufffd\\\ufffd\ufffd\ufffdl&\ufffd\ufffd\u007f\ufffd\ufffd\u001c\ufffd\u0456B8\u0012\t\ufffd\ufffd\bb\nb\ufffd4",
+        "position_3d": [
+          0.5158,
+          0.034,
+          0.0669
+        ]
+      }
+    ]
+  },
+  {
+    "query": "How does adaptive bitrate streaming work?",
+    "query_token_count": 7,
+    "query_position_3d": [
+      -0.3644,
+      0.253,
+      -0.1622
+    ],
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "34be6af5-3c44-4b8b-a868-3c463b0c52ea",
+        "cosine_similarity": 0.5248,
+        "text_preview": "Its format is:\n\n   #EXT-X-STREAM-INF:<attribute-list>\n   <URI>\n\n   The following attributes are defined:\n\n      BANDWIDTH\n\n      The value is a decimal-integer of bits per second.  It represents\n     ",
+        "source_uri": "https://datatracker.ietf.org/doc/html/rfc8216",
+        "source_type": "web",
+        "position_3d": [
+          -0.4621,
+          0.2554,
+          -0.1067
+        ]
+      },
+      {
+        "rank": 2,
+        "chunk_id": "b840e932-7b99-48e3-a1e1-cab984cf0ded",
+        "cosine_similarity": 0.5224,
+        "text_preview": "attribute\nEventHandler\nonendstreaming\n;\n};\n7.1\nAttributes\nstreaming\nOn getting:\nReturn the current value of the attribute.\n7.2\nEvent Summary\nEvent name\nInterface\nDispatched when...\nstartstreaming\nEven",
+        "source_uri": "https://www.w3.org/TR/media-source-2/",
+        "source_type": "web",
+        "position_3d": [
+          -0.5563,
+          0.2274,
+          -0.0467
+        ]
+      },
+      {
+        "rank": 3,
+        "chunk_id": "6e9723e2-437a-41aa-83b6-4f5f5e097925",
+        "cosine_similarity": 0.4991,
+        "text_preview": "The segment bit rate of a Media Segment is the size of the Media\n   Segment divided by its EXTINF duration (\nSection 4.3.2.1\n).  Note that\n   this includes container overhead but does not include over",
+        "source_uri": "https://datatracker.ietf.org/doc/html/rfc8216",
+        "source_type": "web",
+        "position_3d": [
+          -0.4598,
+          0.3068,
+          -0.1115
+        ]
+      },
+      {
+        "rank": 4,
+        "chunk_id": "edeb0759-5cd3-4dc7-8733-1905866f79ae",
+        "cosine_similarity": 0.4913,
+        "text_preview": "### Front Buffer Eviction\n\nThe new `frontBufferFlushThreshold` setting defaults to Infinity seconds and governs active eviction of buffered ranges outside of\nthe current contiguous front buffer. For e",
+        "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/MIGRATING.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.4674,
+          0.3952,
+          0.1612
+        ]
+      },
+      {
+        "rank": 5,
+        "chunk_id": "c307fd3d-cc06-490c-8419-6521171eba6b",
+        "cosine_similarity": 0.4856,
+        "text_preview": "coded frames\nin monotonically increasing order by\n            their\npresentation timestamps\n.\nPresentation Timestamp\nA reference to a specific time in the presentation. The presentation timestamp in a",
+        "source_uri": "https://www.w3.org/TR/media-source-2/",
+        "source_type": "web",
+        "position_3d": [
+          -0.5033,
+          0.382,
+          -0.0854
+        ]
+      },
+      {
+        "rank": 6,
+        "chunk_id": "b0e77a8d-1c71-4638-bc31-da1a77e17e96",
+        "cosine_similarity": 0.4803,
+        "text_preview": "chunked transfer encoding\n. This process involves breaking the video into smaller chunks of a set duration, which can then be immediately published upon encoding. That way, delivery can take place whi",
+        "source_uri": "https://www.wowza.com/blog/what-is-cmaf",
+        "source_type": "web",
+        "position_3d": [
+          -0.5112,
+          0.1771,
+          -0.262
+        ]
+      },
+      {
+        "rank": 7,
+        "chunk_id": "c068a23f-c6e3-40c7-b6bc-8a8b118024a5",
+        "cosine_similarity": 0.4711,
+        "text_preview": "objects. Applications append data segments to the\nSourceBuffer\nobjects, and can adapt the quality of appended data based on system performance and other\n        factors. Data from the\nSourceBuffer\nobj",
+        "source_uri": "https://www.w3.org/TR/media-source-2/",
+        "source_type": "web",
+        "position_3d": [
+          -0.5539,
+          0.2847,
+          -0.0422
+        ]
+      },
+      {
+        "rank": 8,
+        "chunk_id": "b0af667a-ba92-42f6-b6a7-f6c4dbe803b4",
+        "cosine_similarity": 0.4653,
+        "text_preview": "129 \na. The contentType with argument video/mp4 codecs=\"<codecs>\" or audio/mp4 \ncodecs=\"<codecs>\" results in a yes with <codecs> specific for each profile. An overview is \nprovided in Table 14. \nb. ch",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4479,
+          0.2958,
+          -0.1566
+        ]
+      },
+      {
+        "rank": 9,
+        "chunk_id": "b3bcf8cb-45d8-4364-8a73-42b9d2003ef6",
+        "cosine_similarity": 0.465,
+        "text_preview": "The first line is the format identifier tag #EXTM3U.  The line\n   containing #EXT-X-TARGETDURATION says that all Media Segments will be\n   10 seconds long or less.  Then, three Media Segments are decl",
+        "source_uri": "https://datatracker.ietf.org/doc/html/rfc8216",
+        "source_type": "web",
+        "position_3d": [
+          -0.5371,
+          0.1841,
+          -0.1118
+        ]
+      },
+      {
+        "rank": 10,
+        "chunk_id": "96fa7f88-7000-4b2b-8761-111817c90b00",
+        "cosine_similarity": 0.4649,
+        "text_preview": "Normal playback can be achieved by playing the Media Segments in the\n   order that they appear in the Playlist.  The client MAY present the\n   available media in any way it wishes, including normal pl",
+        "source_uri": "https://datatracker.ietf.org/doc/html/rfc8216",
+        "source_type": "web",
+        "position_3d": [
+          -0.5253,
+          0.2882,
+          -0.1995
+        ]
+      }
+    ],
+    "non_results_sample": [
+      {
+        "chunk_id": "f165f8a9-06fb-4e22-92cf-e20792974aef",
+        "cosine_similarity": -0.1214,
+        "text_preview": "// Warning: (ae-missing-release-tag) \"CapLevelControllerConfig\" is part of the package's API, but it is missing a release tag (@alpha, @beta, @public, or @internal)\n//\n// @public (undocumented)\nexport",
+        "position_3d": [
+          -0.2894,
+          -0.5381,
+          0.3202
+        ]
+      },
+      {
+        "chunk_id": "baa96842-df30-45d5-bc9e-017162a92b81",
+        "cosine_similarity": -0.1238,
+        "text_preview": "\u061f\ufffdYC\ufffd6\"\ufffdJj\ufffd\ufffd\ufffd\ufffdm)3\"\ufffd\u0017\uff48x\ufffd\u007f\ufffd\ufffdR?A4\ufffdi\ufffd1\ufffd\ufffd\u0012%BS\ufffd\u0006\ufffd )HV\ufffd!Y\u0746\ufffdOa\u0013V|<\u0011\ufffd\ufffd,\ufffd\ufffd\u00bcHbTt\ufffd\ufffd\u0004\u001f182\f\ufffd\ufffd\ufffd;\u0019\ufffdh\u0005\ba\ufffd$\ufffd\u0014\ufffd\ufffd\ufffd0\ufffd\ufffd\u0015\ufffdA\u066dP\n\ufffdV\ufffd\ufffd\ufffda\ufffd\ufffd\u0015P\ufffd\ufffda\ufffdx\ufffd\ufffd\b\ufffd\u0013\ufffdN\b\ufffd\ufffd\ufffd\ufffd\u0002\u0005\u0015#|\ufffd5\ufffd=AG\ufffd\ufffd\u049d&\ufffd1\ufffdc!\u0003\ufffdenc(FK\ufffd\u0006\ufffdpsp_\ufffd\nj\u000e\u000b\ufffd_\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffdKE\ufffd\ufffd\ufffd\ufffdY\u0081\ufffdD\ufffdTlI\ufffdq=\u001d\ufffd\ufffd\ufffd",
+        "position_3d": [
+          0.4991,
+          -0.1151,
+          -0.0126
+        ]
+      },
+      {
+        "chunk_id": "b3e5d37a-e5fd-4d25-8d27-40cea1fe8033",
+        "cosine_similarity": -0.1291,
+        "text_preview": "### Pri-Critical Issues\n\nThese are issues that are considered critical to the current development plans and will be included in the next milestone. These issues should also be assigned to a milestone ",
+        "position_3d": [
+          -0.2618,
+          -0.2399,
+          0.0682
+        ]
+      },
+      {
+        "chunk_id": "573bbf9d-9157-4b01-84a6-7606ce72e8c4",
+        "cosine_similarity": -0.1424,
+        "text_preview": "// Warning: (ae-missing-release-tag) \"ErrorTypes\" is part of the package's API, but it is missing a release tag (@alpha, @beta, @public, or @internal)\n//\n// @public (undocumented)\nexport enum ErrorTyp",
+        "position_3d": [
+          -0.2864,
+          -0.5864,
+          0.3104
+        ]
+      },
+      {
+        "chunk_id": "727bf40e-f25f-4665-bfe3-f55375cf35a9",
+        "cosine_similarity": -0.1437,
+        "text_preview": "W\u0017(\u00076cAMQJv\ufffd\ufffd\u0014_\ufffd\u000e\ufffd*\ufffd\ua6a2\ufffdf)]\ufffd\ufffd\ufffd\ufffd^\ufffd;]\ufffd\ufffdl\ufffd\ufffdS \ufffd^\ufffd\ufffd'\u001bW\ufffd}%\u0713\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u07b8\u0002!7Y\ufffdY\ufffd5J^\ufffdy\ufffd\ufffd\ufffd\u007f\u0014\ufffd\u000e\ufffdr\ufffd\\c\ufffdH\ufffd\ufffdeK\ufffd\ufffdi\ufffdDOK(\u035e\ufffdP\ufffd]\ufffdP\ufffd]\ufffd0%\ufffd\ufffdg~vb~r\ufffd1\ufffd\ufffd\ufffd\ufffd\u0727s\ufffd\ufffd\ufffd\ufffdr\ufffd\ufffd\t\ufffd\ufffd\ufffd\ufffdb\\\ufffd\ufffd\ufffd\ufffdb\ufffdX\ufffd\ufffd\ufffd\ufffd\ufffd0&;3atv\ufffdh\ufffd8Zl\ufffd\u0010\ufffd\u0019bw\ufffd\ufffd\ufffd!\\\u0019\"=!-{H\ufffd\ufffd\ufffd\u0504\ufffdlW\ufffd1\ufffd&\ufffdY\ufffd\u000e\ufffd\u0318^\ufffd",
+        "position_3d": [
+          0.5172,
+          -0.1093,
+          0.0453
+        ]
+      }
+    ]
+  },
+  {
+    "query": "What is WebVTT?",
+    "query_token_count": 6,
+    "query_position_3d": [
+      -0.3077,
+      0.0107,
+      0.0514
+    ],
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "d857e0f7-dd56-4be2-a464-93000f33b995",
+        "cosine_similarity": 0.6475,
+        "text_preview": "00:32.000 --> 00:35.500 align:right size:50%\n<v Roger Bingham>No! No no no no; 'cos 'cos obviously 'cos\n\n00:32.500 --> 00:33.500 align:left size:50%\n<v Neil deGrasse Tyson><i>Laughs</i>\n\n00:35.500 -->",
+        "source_uri": "https://www.w3.org/TR/webvtt1/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3833,
+          0.2436,
+          0.0924
+        ]
+      },
+      {
+        "rank": 2,
+        "chunk_id": "f8a38771-aae9-4a45-83e6-91eedc7ddbc9",
+        "cosine_similarity": 0.6137,
+        "text_preview": "calculated to be relative to the region width rather than the viewport.\n3.1.\nOverview\nThis section is non-normative.\nThe WebVTT file is a container file for chunks of data that are time-aligned with a",
+        "source_uri": "https://www.w3.org/TR/webvtt1/",
+        "source_type": "web",
+        "position_3d": [
+          -0.468,
+          0.2064,
+          0.088
+        ]
+      },
+      {
+        "rank": 3,
+        "chunk_id": "3a14e692-b408-4fe8-a59b-764410c2999a",
+        "cosine_similarity": 0.6125,
+        "text_preview": "WebVTT files provide captions or subtitles for video content, and also text video descriptions\n[MAUR]\n, chapters for content navigation, and more generally any form of metadata that is time-aligned wi",
+        "source_uri": "https://www.w3.org/TR/webvtt1/",
+        "source_type": "web",
+        "position_3d": [
+          -0.4523,
+          0.0914,
+          0.1263
+        ]
+      },
+      {
+        "rank": 4,
+        "chunk_id": "3d98ca32-441a-4f16-861a-613bd1409ead",
+        "cosine_similarity": 0.6065,
+        "text_preview": "WebVTT: The Web Video Text Tracks Format\nWebVTT: The Web Video Text Tracks Format\nW3C Candidate Recommendation\n4 April 2019\nThis version:\nhttps://www.w3.org/TR/2019/CR-webvtt1-20190404/\nLatest publish",
+        "source_uri": "https://www.w3.org/TR/webvtt1/",
+        "source_type": "web",
+        "position_3d": [
+          -0.2986,
+          0.1374,
+          0.2013
+        ]
+      },
+      {
+        "rank": 5,
+        "chunk_id": "808c7403-0c21-4388-82d7-d5c73205c229",
+        "cosine_similarity": 0.5866,
+        "text_preview": "A text track list of regions\nA list of zero or more\nWebVTT regions\n.\n3.5.\nWebVTT chapter cues\nA\nWebVTT chapter cue\nis a\nWebVTT cue\nwhose\ncue text\nis interpreted as a\nchapter title that describes the c",
+        "source_uri": "https://www.w3.org/TR/webvtt1/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3359,
+          0.1895,
+          0.2101
+        ]
+      },
+      {
+        "rank": 6,
+        "chunk_id": "1556c66a-15d1-4ba3-846f-d208e078af41",
+        "cosine_similarity": 0.5733,
+        "text_preview": "WebVTT file using chapter title text\n4.6.3\nWebVTT file using caption or subtitle cue text\n5\nDefault classes for WebVTT Caption or Subtitle Cue Components\n5.1\nDefault text colors\n5.2\nDefault text backg",
+        "source_uri": "https://www.w3.org/TR/webvtt1/",
+        "source_type": "web",
+        "position_3d": [
+          -0.2697,
+          0.0881,
+          0.2184
+        ]
+      },
+      {
+        "rank": 7,
+        "chunk_id": "6e8dd440-4660-4435-a828-b09f01d47d58",
+        "cosine_similarity": 0.5661,
+        "text_preview": ", in \u00a76.4\nWebVTT start tag state\n, in \u00a76.4\nWebVTT style block\n, in \u00a74.1\nWebVTT tag state\n, in \u00a76.4\nWebVTT Text Object\n, in \u00a76.4\nWebVTT timestamp\n, in \u00a74.1\nWebVTT Timestamp Object\n, in \u00a76.4\nWebVTT time",
+        "source_uri": "https://www.w3.org/TR/webvtt1/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3406,
+          0.1456,
+          0.22
+        ]
+      },
+      {
+        "rank": 8,
+        "chunk_id": "6806b40b-0ce8-4573-83c9-704b3fc76fc8",
+        "cosine_similarity": 0.5593,
+        "text_preview": "WebVTT region object\nwas constructed.\nThe children of every\nWebVTT region object\nare further initialized with these CSS\nsettings:\nthe\nposition\nproperty must be set to\nrelative\nthe\nunicode-bidi\npropert",
+        "source_uri": "https://www.w3.org/TR/webvtt1/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3599,
+          0.2232,
+          0.1289
+        ]
+      },
+      {
+        "rank": 9,
+        "chunk_id": "35c8c671-31d8-4206-aa5e-ddab0ab1584a",
+        "cosine_similarity": 0.5497,
+        "text_preview": "consists of one of the following:\nA U+000D CARRIAGE RETURN U+000A LINE FEED (CRLF) character pair.\nA single U+000A LINE FEED (LF) character.\nA single U+000D CARRIAGE RETURN (CR) character.\nA\nWebVTT re",
+        "source_uri": "https://www.w3.org/TR/webvtt1/",
+        "source_type": "web",
+        "position_3d": [
+          -0.0412,
+          0.1485,
+          0.0834
+        ]
+      },
+      {
+        "rank": 10,
+        "chunk_id": "00ff7ca4-9f86-4ced-b480-04593e63d447",
+        "cosine_similarity": 0.547,
+        "text_preview": "WebVTT region object\nis a conceptual construct to represent a\nWebVTT region\nthat is used as a root node for\nlists of WebVTT node\nobjects\n. This algorithm returns a list of\nWebVTT Region\nObjects\n.\nLet\n",
+        "source_uri": "https://www.w3.org/TR/webvtt1/",
+        "source_type": "web",
+        "position_3d": [
+          -0.1491,
+          0.0607,
+          0.1369
+        ]
+      }
+    ],
+    "non_results_sample": [
+      {
+        "chunk_id": "437d0a48-cf6f-492e-9c44-c557ad5d881e",
+        "cosine_similarity": -0.0911,
+        "text_preview": "+\ufffd+3)cF-\b\ufffd\ufffd\ufffd\"U/\ufffd2k\ufffd\ufffdQON\ufffd\ufffdZ\ufffd^\ufffd*7/\ufffd\ufffd\ufffdU(\u0011M\ufffd\ufffd\ufffd,\ufffd\ufffd\ufffd,\ufffd1\ufffd\u001a5J\ufffd\ufffd-\ufffd\ufffdQE\ufffdd\ufffd?\ufffd \ufffd\ufffd\n\ufffdL\u0018\ufffdX\u000e!\ufffd\ufffdw) H\ufffd\f\u0007\u001bD\ufffd\\\u0019K\ufffd#\u0015\ufffd\ufffd\ufffd:1\ufffd\ufffd\ufffd20r]85\ufffd\ufffd\ufffd\ufffd\ufffd\ufffda,\ufffd\ufffd\ufffdK\\7\n\fA\u0015\ufffdfR\ufffd\u0011\ufffd\\+\ufffdCbudHvac\ufffd\ufffd:\ufffd\ufffd5\ufffds\ufffd\ufffd!Fg\ufffdQ\fD\u6d6a\ufffd\u0017\ufffdDi\u0006^\ufffdj\ufffd<\ufffd\ufffd8E!\ufffd\ufffd\ufffd\ufffd\ufffd/\u0017\ufffd\u001a\ufffd\ufffd\ufffd\ufffdh4\ufffd\ufffd~v\ufffd\ufffd\ufffd\ufffd",
+        "position_3d": [
+          0.536,
+          -0.0177,
+          -0.0715
+        ]
+      },
+      {
+        "chunk_id": "261eb539-343f-478e-96d9-e4bb52925384",
+        "cosine_similarity": -0.0919,
+        "text_preview": "### Mux Errors\n\n- `Hls.ErrorDetails.REMUX_ALLOC_ERROR` - raised when memory allocation fails during remuxing\n  - data: { type : `MUX_ERROR`, details : `Hls.ErrorDetails.REMUX_ALLOC_ERROR`, fatal : `fa",
+        "position_3d": [
+          -0.2226,
+          -0.2079,
+          0.0611
+        ]
+      },
+      {
+        "chunk_id": "f83b130d-9f23-47f4-92c9-63c724acae49",
+        "cosine_similarity": -0.0923,
+        "text_preview": "\ufffd_g\ufffdA\ufffd\u0017\ufffd\ufffdA?\ufffdv\ufffd|\ufffd=\ufffd\ufffd\ufffd\ufffd\ufffdT\u0001e\ufffd\ufffd,\ufffdi\u0014\u00e6\ufffd\ufffd\ufffd\u0017\ufffd\u0006_\ufffd\ufffd\u001bGW\u0007x\ufffd\ufffdc\ufffd;Sj\u0013\ufffd:\u0005q\u0544('\ufffdY\ufffd\ufffd\ufffd\u0016\ufffd\u001a\ufffdL\u0003\ufffd\ufffd\u0016 \n]\ufffdrz^\ufffd\ufffdz\u0005\ufffd\ufffd\u0011\ufffd\ufffd\u008f\ufffd(\ufffd\ufffd\ufffdB\u0018\ufffd\ufffd\ufffd;\ufffd!\ufffd\ufffd\ufffd\ufffd \ufffd\ufffd\ufffd1\ufffd\ufffd1p\ufffd\u0001\ufffdA\ufffd\ufffd\u001f\ufffdP\ufffd\u0002\u0001\u0458\u0012N$Hp\u0018\ufffdq08j\ufffd\u0011\u0007Rw a\ufffd\ufffd\ufffd,\u001b\ufffd9vM\u0019k7\ufffd\ufffd\ufffd\ufffd1\ufffd\u068d\ufffd\ufffd]*8$\u0019\"\u001foXN\ufffd\u0014\ufffdk\ufffd\u0407wMa_Q\ufffd\u0011\ufffd4\ufffd\ufffd\ufffd\ufffd\ufffd",
+        "position_3d": [
+          0.5953,
+          -0.0119,
+          -0.0647
+        ]
+      },
+      {
+        "chunk_id": "9a50154b-2348-40cb-84af-363cf4a1afea",
+        "cosine_similarity": -0.0943,
+        "text_preview": "\ufffdn\u001be\ufffd\ufffd+\n\ufffd\u0778\ufffdt\n\ufffd\u05a2\ufffdH14\ufffd\ufffd\ufffdr)\ufffdl\u058a\u0003\u02cc\ufffdS\u001a\ufffd\ufffd^T\ufffdM\u032b\ufffd}\ufffdmN\ufffd\ufffd\u001bF\ufffd\n\ufffda\u000f_\ufffd\ufffd\ufffd.\ufffd\ufffd\ufffdW~\ufffd\ufffdx\ufffd<\u0017\ufffd+\ufffdb\u001f\ufffd\ufffd2\u05d6\ufffd \ufffd\ufffd\u03e5]=\ufffd\nS\ufffd\ufffd\ufffd=U\ufffd\u001b7\ufffd'\u06db'>\ufffd\ufffd\ufffd\ufffdM\ufffdK<\u0018\ufffdb8\b^2\ufffd\ufffd\ufffdM\ufffdy\u0007\ufffdg\ta$!\ufffd>!\ufffd.!\ufffd6!\ufffdH\b\ufffd\u0013\u00af\u0013\u00b1\ufffdp4!|\ufffd\u0010\ufffdK\b\ufffd&\ufffdw\u0012\ufffd\ufffd\t\ufffd\t\ufffdHB8\ufffd\u0010^K\b\ufffd&\ufffdW\u0012\ufffdK\t\ufffd\u01440\ufffd\u0010\u000e%\ufffd\ufffd\t\u1184\ufffd+!\ufffd\u0013\ufffd",
+        "position_3d": [
+          0.553,
+          -0.0462,
+          -0.0874
+        ]
+      },
+      {
+        "chunk_id": "dd0088e4-ab46-4a8f-867b-957e24fa65dc",
+        "cosine_similarity": -0.0988,
+        "text_preview": "'\ufffd[\\\ufffd\ufffdy\ufffd\ufffdJk\ufffdd\ufffd\ufffde\ufffd\ufffdK\ufffd\u0224\u0014\u001b\ufffd\ufffdj\ufffds\u001fO\u000e\ufffd\u0682l\ufffd-\ufffd\ufffde{d\ufffd\ufffd\u001a&`\ufffd\ufffd\u07ec!\ufffd\ufffdo\ufffd\ufffd\ufffd1T\ufffd\ufffd\ufffd\ufffdo\ufffd\u01a6uA\ufffdCH}\ufffdJ\ufffd3\ufffdQ\ufffd\u001fb\ufffd\ufffd\ufffd\ufffd\ufffdef\ufffd\ufffd'K\ufffd\u0012\u001b\ufffd\ufffd\ufffd\ufffd$\u0017]\ufffd\ufffd\ufffd?R\ufffd\ufffdk\ufffd\ufffd)is\u001f\ufffdM\ufffd\ufffd\ufffd\u007f\ufffd\ufffd\ufffdy\ufffdU\ufffd\ufffd\ufffd6\ufffd\ufffdbB\ufffd\ufffd\ufffdP\ufffd3\ufffd\ufffd\u00144\ufffd\ufffd-L\ufffd`G\ufffd\ufffd\ufffd\u75a6\u0010\ufffdR\u05e4$\ufffda\ufffdB\ufffdqm2\ufffdHiS(2\ufffd\ufffd\ufffd\ufffd\ufffd\u0007\ufffdfk\ufffd/\u0001C&\ufffd?b\ufffdZky\ufffd-\ufffdY",
+        "position_3d": [
+          0.5687,
+          -0.0668,
+          0.0166
+        ]
+      }
+    ]
+  },
+  {
+    "query": "What is server-side ad insertion (SSAI)?",
+    "query_token_count": 10,
+    "query_position_3d": [
+      -0.277,
+      -0.1572,
+      -0.1909
+    ],
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "7c397f32-93e1-431a-9ee3-4d4be9e8e337",
+        "cosine_similarity": 0.6062,
+        "text_preview": "VPAID Tags (Video Player-Ad Interface Definition)\n: measure viewability, credibility, and sometimes interactivity of the ad. However, they don\u2019t measure stitching (more on this below).\nThe OTT service",
+        "source_uri": "https://www.appsflyer.com/blog/trends-insights/ott-advertising/",
+        "source_type": "web",
+        "position_3d": [
+          -0.4309,
+          0.0647,
+          -0.1141
+        ]
+      },
+      {
+        "rank": 2,
+        "chunk_id": "361e425c-2d5b-4224-b6b7-22c3e6288235",
+        "cosine_similarity": 0.4091,
+        "text_preview": "DSP:\ndemand-side platform\nthat enables\nadvertisers\nto buy inventory automatically\nAgency:\nmanages, optimizes, buys, negotiates, consults, and sells on behalf of the advertisers who choose to outsource",
+        "source_uri": "https://www.appsflyer.com/blog/trends-insights/ott-advertising/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3416,
+          -0.1199,
+          -0.2321
+        ]
+      },
+      {
+        "rank": 3,
+        "chunk_id": "092c3f7e-3d6f-4e7c-a752-d4b2011246ee",
+        "cosine_similarity": 0.3762,
+        "text_preview": "It, information about it, or values derived from or otherwise related to it are\n                exposed, even in encrypted form, outside the client. This includes but is not\n                limited to",
+        "source_uri": "https://www.w3.org/TR/encrypted-media/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3374,
+          -0.2604,
+          -0.4189
+        ]
+      },
+      {
+        "rank": 4,
+        "chunk_id": "0de2b8a0-5274-402b-91a4-1b5191a7cb0e",
+        "cosine_similarity": 0.3737,
+        "text_preview": "that it is no longer retrievable both outside, such as via the APIs defined in this\n            specification, and on the client device.\nUser Agents\nSHOULD\n:\nTreat Persistent Data like other site data",
+        "source_uri": "https://www.w3.org/TR/encrypted-media/",
+        "source_type": "web",
+        "position_3d": [
+          -0.4011,
+          -0.2972,
+          -0.2424
+        ]
+      },
+      {
+        "rank": 5,
+        "chunk_id": "7c1a206c-9797-4dc0-9d2c-8931a7f56aa0",
+        "cosine_similarity": 0.3517,
+        "text_preview": "Key Systems\npresents data\n            separately from data in HTTP session cookies [\nCOOKIES\n] or persistent storage, then\n            users are likely to modify site authorization or delete data in o",
+        "source_uri": "https://www.w3.org/TR/encrypted-media/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3554,
+          -0.1956,
+          -0.4615
+        ]
+      },
+      {
+        "rank": 6,
+        "chunk_id": "7b580ead-a5e9-4811-9f43-55d96df404cc",
+        "cosine_similarity": 0.3343,
+        "text_preview": "this could include both tracking of users / devices over time and associating multiple\n            users of a given device.\nIt is important to note that such identifiers, especially those that are non",
+        "source_uri": "https://www.w3.org/TR/encrypted-media/",
+        "source_type": "web",
+        "position_3d": [
+          -0.4336,
+          -0.1359,
+          -0.368
+        ]
+      },
+      {
+        "rank": 7,
+        "chunk_id": "827c437c-e35e-47ae-8faa-d7c1d984972e",
+        "cosine_similarity": 0.3336,
+        "text_preview": "CDM\nor underlying mechanism\n          that is part of or provided by the client OS, platform and/or hardware.\nIf a user agent chooses to support a\nKey System\nimplementation that cannot be\n          su",
+        "source_uri": "https://www.w3.org/TR/encrypted-media/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3466,
+          -0.3126,
+          -0.4151
+        ]
+      },
+      {
+        "rank": 8,
+        "chunk_id": "f5f88755-d913-44c9-8cb7-251edafe6969",
+        "cosine_similarity": 0.3331,
+        "text_preview": "Login\nSign up free\nRequest a demo\nThe Flyer\nGet the latest mobile trends and strategies straight to your inbox\nThanks!\nContinue reading\nClose\nthis field can not be empty\nTry searching for\nDeep linking",
+        "source_uri": "https://www.appsflyer.com/blog/trends-insights/ott-advertising/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3056,
+          -0.1755,
+          -0.1349
+        ]
+      },
+      {
+        "rank": 9,
+        "chunk_id": "6692cef3-6215-4416-9fb1-ab8bafdb4d12",
+        "cosine_similarity": 0.3329,
+        "text_preview": "A series of bytes that is included in key requests, different from the series of\n                  bytes included by other client devices, and based on or was acquired directly or\n                  in",
+        "source_uri": "https://www.w3.org/TR/encrypted-media/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3209,
+          -0.195,
+          -0.3969
+        ]
+      },
+      {
+        "rank": 10,
+        "chunk_id": "feb6e6b5-a046-4ffa-a991-c499bd15d546",
+        "cosine_similarity": 0.3327,
+        "text_preview": "origins\nand\nbrowsing profiles\n), building a profile of the user's\n            activities or interests. Such tracking would undermine the privacy protections provided\n            by the rest of the web",
+        "source_uri": "https://www.w3.org/TR/encrypted-media/",
+        "source_type": "web",
+        "position_3d": [
+          -0.3959,
+          -0.2198,
+          -0.4517
+        ]
+      }
+    ],
+    "non_results_sample": [
+      {
+        "chunk_id": "791cebbf-4ea4-4025-b8be-a4aa291cd2e9",
+        "cosine_similarity": -0.0993,
+        "text_preview": "\ufffd\ufffd\ufffd\ufffdH\ufffd@\ufffd\u000b\u04d9\u001b\ufffdK\u000ej\ufffd\ufffd?\ufffd<\ufffdk.\ufffd\ufffd\u000f\ufffdM_\ufffd7\ufffdq\ufffd\ufffdGa\ufffd\ufffd\ufffd\ufffd \ufffd\ufffdv\u001c\ufffd\ufffd\ufffdL\ufffd\ufffd\u0754\ufffd&\ufffd\u062a\u044f\u0011\ufffd{\ufffd\ufffd\ufffd\ufffd\u001f\ufffd+\ufffd\u0016\ufffdJ2\u0718\ufffd\u0016\ufffd\ufffdEE\ufffd31\u0018\f\u0005\u0005\u0005\ufffdF%%%\ufffd\ufffd\ufffd\ufffd\ufffdYYY\ufffd\u0012\ufffdcYY\ufffdiz\ufffd&##\ufffd\ufffdRM\ufffdE<\ufffd\ufffdf\ufffd\ufffd\ufffdC\u001fD\ufffd)\ufffdeff\u0483\ufffd\ufffd\ufffd9s\ufffd\ufffd\ufffd\ufffd_\ufffdx\ufffd&0-'}4\ufffd*77\ufffd\ufffd\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffd)--\ufffd\u00175;;\u06f4\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\ufffd\"~\ufffd\ufffd^\ufffd7M@\ufffd\ufffd",
+        "position_3d": [
+          0.5357,
+          0.0088,
+          0.04
+        ]
+      },
+      {
+        "chunk_id": "07fb212c-7b32-4361-a3a4-bb6d95a8e1ff",
+        "cosine_similarity": -0.1029,
+        "text_preview": "\ufffd\ufffd\ufffd\u0007\ufffdw\u0011\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd!\u0014\ufffd\f\ufffd\ufffd]C\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffdj\u0013\ufffd|\"\ufffd\\o\ufffdzDix\u0286#\ufffd\ufffd\ufffd\u0012\ufffd\ufffd\ufffd\ufffdd\ufffd\u0011\ufffd\u00d8\ufffd\n\ufffd\ufffd\ufffdU\ufffd\ufffd\u0017\n\ufffd\u001a\ufffdx\ufffd7?\u0799\ufffd\ufffd8\u0013\ufffd\ufffd\ufffdX.\ufffd\ufffd=\u0011\ufffdS\\\n\u001f\ufffd\ufffd\u0019\ufffd\ufffd3&\ufffd\u007f\ufffd\ufffd\u062d\n\u001f\ufffd\ufffdl\ufffd\ufffdb\u0717{2i\ufffd\ufffdf\ufffdQ\ufffd\ufffd\ufffdB\ufffd\u0016\ufffdr;3\ufffd\u065e\ufffd-\ufffd\ufffd\ufffd\u000fe\u0279g\ufffd-(\ufffdiV\ufffd\ufffd\ufffd)\ufffdn\ufffdE\ufffdq\ufffd\ufffd\u000b\ufffd>!\ufffd\u001f\ufffd\ufffd8\ufffdY\ufffd'\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u0010xS\ufffdz\ufffdu\ufffdm&\ufffd\ufffd\u0003\ufffd| ",
+        "position_3d": [
+          0.5252,
+          -0.0408,
+          -0.0069
+        ]
+      },
+      {
+        "chunk_id": "ba38c564-197f-4c52-ad12-53c8d3522080",
+        "cosine_similarity": -0.1062,
+        "text_preview": "\u0018o\ufffdm\ufffd\ufffd\ufffd\\\ufffd\ufffd\ufffdWu\f\ufffdY4\u0543\ufffd\tg\ufffd\ufffd\ufffd(l\u001d\u035b\ufffd6\u001f\ufffdk\u000f\ufffd\ufffd\u001d\ufffd\ufffd\u0010\u0602\ufffd_\ufffd\ufffd\u0002s.\ufffd\u07cc:N\ufffd}\ufffd\u0006\ufffd\t;q\n&\\\ufffd^\ufffd\ufffd\ufffdm@\ufffd%a\ufffd|r\ufffd.Z\ufffd\u0015\u001c\ufffd\n\ufffd`\ufffd\ufffd\ufffd3\ufffd\ufffd\ufffdz\ufffdv\ufffd\u0006F\ufffd}\ufffd\ufffd\ufffd\ufffd-\ufffd\ufffdy\ufffd\u0004#\ufffd\u0002V\ufffd\ufffd\u01ec\ufffd\ufffdIK\ufffd2\ufffdr\u0660\ufffd>]g\ufffd~\ufffdG\u014c\u06bf\ufffdw\ufffdLt\ufffd\u001c&\ufffd\u06a8\u06b6\ufffd\u05f9\u007f?3\ufffd})m\ufffd\ufffd\u00192\u00174A\u001fo\u0001\ufffdzd=\ufffd\ufffd\ufffd\n\ufffd\ufffd\u0006\u0016\ufffd\ufffd\u0011\ufffd\ufffd\u0019\ufffd[>2M\ufffd\ufffd\u001b\ufffd%\ufffdNk+\ufffd",
+        "position_3d": [
+          0.5788,
+          0.0179,
+          -0.0581
+        ]
+      },
+      {
+        "chunk_id": "a873e777-f233-41f3-8139-6ff0e78f9e1d",
+        "cosine_similarity": -0.123,
+        "text_preview": "\ufffdN\ufffd\u0003\u001a@\u0013\ufffd34\ufffd\ufffd\ufffd\ufffd\ufffd \ufffd\ufffd=z\ufffdQ=W\n\ufffdq\ufffd\ufffd8\u0002\ufffd.JT\ufffd\ufffd \u00eba1h\u0005\ufffd\ufffd`\ufffd\ufffd\ufffd\u0018\f\ufffds*F2\ufffdf\ufffd ZC\u074cK\b\ufffdx\u0007t\ufffd\ufffdq\u001c\u0014'S\u0019fZ\u0001\ufffd=i\u001a\ufffdS<\ufffdH\ufffd\u001c\ufffd1\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\u001b'\ufffd^Z\ufffd\u0785TDsi\ufffd\u001aS\u001f\ufffd-\ufffd-\ufffd}\ufffd\u001e\ufffd\ufffd\ufffd\ufffd\u0798\ufffdo\ufffd\ufffd\u007f\u000b\ufffd[x\u0015\ufffd\ufffd6\ufffd\ufffdI\ufffd\ufffd\ufffd\ufffd\u001b=\u0012%\u0010v\u0006C\u001f\u0015\ufffdTX\ufffdV\ufffd\ufffd$v\ufffd\ufffd\ufffd\u0018?\ufffdv\ufffd\ufffdV*\ufffd\ufffd\ufffdA2\u000fS\ufffd`\ufffd=\ufffdU\ufffd_\u0005\ufffd\ufffd\ufffd!.\ufffd",
+        "position_3d": [
+          0.5271,
+          0.0422,
+          -0.0072
+        ]
+      },
+      {
+        "chunk_id": "d7b71a9b-2442-4816-82a7-3b19536d4bbd",
+        "cosine_similarity": -0.1749,
+        "text_preview": "### Alpine Linux\n\nUse `apk` command to install dependencies:\n\n```shell\napk add --no-cache \\\n        bash curl \\\n        bsd-compat-headers linux-headers \\\n        build-base cmake git ninja python3\n``",
+        "position_3d": [
+          -0.1335,
+          -0.3492,
+          0.139
+        ]
+      }
+    ]
+  },
+  {
+    "query": "How do CDNs deliver video content?",
+    "query_token_count": 8,
+    "query_position_3d": [
+      -0.4166,
+      0.0684,
+      -0.2076
+    ],
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "c9b2e286-ff9c-4bb4-a451-52aa8fb8fa67",
+        "cosine_similarity": 0.5191,
+        "text_preview": "Video on demand and live streaming video with CloudFront - Amazon CloudFront\nVideo on demand and live streaming video with CloudFront - Amazon CloudFront\nDocumentation\nAmazon CloudFront\nDeveloper Guid",
+        "source_uri": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/on-demand-streaming-video.html",
+        "source_type": "web",
+        "position_3d": [
+          -0.4913,
+          0.1068,
+          -0.1294
+        ]
+      },
+      {
+        "rank": 2,
+        "chunk_id": "b3bcf8cb-45d8-4364-8a73-42b9d2003ef6",
+        "cosine_similarity": 0.4914,
+        "text_preview": "The first line is the format identifier tag #EXTM3U.  The line\n   containing #EXT-X-TARGETDURATION says that all Media Segments will be\n   10 seconds long or less.  Then, three Media Segments are decl",
+        "source_uri": "https://datatracker.ietf.org/doc/html/rfc8216",
+        "source_type": "web",
+        "position_3d": [
+          -0.5371,
+          0.1841,
+          -0.1118
+        ]
+      },
+      {
+        "rank": 3,
+        "chunk_id": "4f71297e-6e43-4933-941e-0ef2b604db40",
+        "cosine_similarity": 0.4883,
+        "text_preview": "Since the Internet-Draft was first posted in 2009, HTTP Live\n   Streaming has been implemented and deployed by a wide array of\n   content producers, tools vendors, distributors, and device\n   manufact",
+        "source_uri": "https://datatracker.ietf.org/doc/html/rfc8216",
+        "source_type": "web",
+        "position_3d": [
+          -0.5505,
+          0.1174,
+          -0.1564
+        ]
+      },
+      {
+        "rank": 4,
+        "chunk_id": "26ae568c-0142-4693-9a8b-b0bb64170670",
+        "cosine_similarity": 0.4877,
+        "text_preview": "|      Codecs       |   ISO-BMFF   |     WebM     |   MPEG2-TS   |     WVM     | Packed Audio\u00b2|\n  |:-----------------:|:------------:|:------------:|:------------:|:-----------:|:------------:|\n  |   ",
+        "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/README.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.2954,
+          0.1891,
+          0.0433
+        ]
+      },
+      {
+        "rank": 5,
+        "chunk_id": "96fa7f88-7000-4b2b-8761-111817c90b00",
+        "cosine_similarity": 0.4836,
+        "text_preview": "Normal playback can be achieved by playing the Media Segments in the\n   order that they appear in the Playlist.  The client MAY present the\n   available media in any way it wishes, including normal pl",
+        "source_uri": "https://datatracker.ietf.org/doc/html/rfc8216",
+        "source_type": "web",
+        "position_3d": [
+          -0.5253,
+          0.2882,
+          -0.1995
+        ]
+      },
+      {
+        "rank": 6,
+        "chunk_id": "43a6cf22-955c-43fd-ba24-b25a8ffe7319",
+        "cosine_similarity": 0.4792,
+        "text_preview": "Table of Contents\nWhat is CMAF?\nCMAF Snapshot\nWhy Do We Need CMAF?\nLeading up to CMAF\nThe Advent of CMAF\nHow CMAF Works\nCMAF and HLS\nCMAF and RTMP\nCMAF and WebRTC\nCMAF Summarized\nWhat is CMAF?\nCommon ",
+        "source_uri": "https://www.wowza.com/blog/what-is-cmaf",
+        "source_type": "web",
+        "position_3d": [
+          -0.5162,
+          0.184,
+          -0.1661
+        ]
+      },
+      {
+        "rank": 7,
+        "chunk_id": "f1950425-c126-4f0c-8f72-76b56289ed9c",
+        "cosine_similarity": 0.4721,
+        "text_preview": "the 'resv' sample entry type can be used for video tracks that require certain post -decoding operations. Similarly, \npre-decoding requirements are indicated in the ISO base media file format with the",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.5151,
+          0.1634,
+          -0.2142
+        ]
+      },
+      {
+        "rank": 8,
+        "chunk_id": "b0e77a8d-1c71-4638-bc31-da1a77e17e96",
+        "cosine_similarity": 0.4709,
+        "text_preview": "chunked transfer encoding\n. This process involves breaking the video into smaller chunks of a set duration, which can then be immediately published upon encoding. That way, delivery can take place whi",
+        "source_uri": "https://www.wowza.com/blog/what-is-cmaf",
+        "source_type": "web",
+        "position_3d": [
+          -0.5112,
+          0.1771,
+          -0.262
+        ]
+      },
+      {
+        "rank": 9,
+        "chunk_id": "9dc52fb0-ce1e-4ad7-a8ad-b294a1fd46f8",
+        "cosine_similarity": 0.4651,
+        "text_preview": "This document describes a protocol for transferring unbounded streams\n   of multimedia data.  It specifies the data format of the files and\n   the actions to be taken by the server (sender) and the cl",
+        "source_uri": "https://datatracker.ietf.org/doc/html/rfc8216",
+        "source_type": "web",
+        "position_3d": [
+          -0.476,
+          -0.0531,
+          -0.2022
+        ]
+      },
+      {
+        "rank": 10,
+        "chunk_id": "4807b5c4-6d6c-442c-a1a0-4862091a636e",
+        "cosine_similarity": 0.4595,
+        "text_preview": "If the Master Playlist is to be made available before all Media\n      Segments in the presentation have been encoded, the AVERAGE-\n      BANDWIDTH value SHOULD be the AVERAGE-BANDWIDTH value of a\n    ",
+        "source_uri": "https://datatracker.ietf.org/doc/html/rfc8216",
+        "source_type": "web",
+        "position_3d": [
+          -0.4979,
+          0.2391,
+          -0.0926
+        ]
+      }
+    ],
+    "non_results_sample": [
+      {
+        "chunk_id": "b8136f00-3fb9-46a3-a0c3-f8278a59b410",
+        "cosine_similarity": -0.1437,
+        "text_preview": "pssh-box - Utility to parse and generate PSSH boxes\n===================================================\n\n## Prerequisite\n\n- Python 3.\n\n## Build the utility using Shaka Packager build setup\n\nThe utilit",
+        "position_3d": [
+          0.0079,
+          -0.2811,
+          0.0513
+        ]
+      },
+      {
+        "chunk_id": "0e21a8d4-0bce-42b9-8000-de1eeca46f18",
+        "cosine_similarity": -0.1561,
+        "text_preview": "* HLS identity key added inappropriately ([#1499](https://github.com/shaka-project/shaka-packager/issues/1499)) ([f6a1a35](https://github.com/shaka-project/shaka-packager/commit/f6a1a35e285d4edffa1a3f",
+        "position_3d": [
+          -0.0838,
+          -0.3859,
+          0.1105
+        ]
+      },
+      {
+        "chunk_id": "d965bd4b-e9f4-4239-afdf-5abdc760e204",
+        "cosine_similarity": -0.1576,
+        "text_preview": "# Symlink python3 to python\nNew-Item -ItemType SymbolicLink `\n  -Path \"$pythonpath/python3.exe\" -Target \"$pythonpath/python.exe\"\n\n# Update global PATH\n$env:PATH += \";C:\\Program Files\\Git\\bin;c:\\Progra",
+        "position_3d": [
+          -0.0885,
+          -0.3273,
+          0.1546
+        ]
+      },
+      {
+        "chunk_id": "22be1abd-40df-4568-9607-ed8083095b88",
+        "cosine_similarity": -0.1603,
+        "text_preview": "* Portable, fully-static release executables on Linux ([#1351](https://github.com/shaka-project/shaka-packager/issues/1351)) ([9be7c2b](https://github.com/shaka-project/shaka-packager/commit/9be7c2b1a",
+        "position_3d": [
+          -0.0697,
+          -0.3908,
+          0.2029
+        ]
+      },
+      {
+        "chunk_id": "c879c970-2f61-4f43-af7a-ba30c2e3969a",
+        "cosine_similarity": -0.1829,
+        "text_preview": "* Fix uninitialized value found by Valgrind ([#1336](https://github.com/shaka-project/shaka-packager/issues/1336)) ([7ef5167](https://github.com/shaka-project/shaka-packager/commit/7ef51671f1a221443bc",
+        "position_3d": [
+          -0.1253,
+          -0.3549,
+          0.1816
+        ]
+      }
+    ]
+  },
+  {
+    "query": "What are video codecs like AV1 and H.264?",
+    "query_token_count": 12,
+    "query_position_3d": [
+      -0.3511,
+      0.1222,
+      -0.0671
+    ],
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "26ae568c-0142-4693-9a8b-b0bb64170670",
+        "cosine_similarity": 0.6324,
+        "text_preview": "|      Codecs       |   ISO-BMFF   |     WebM     |   MPEG2-TS   |     WVM     | Packed Audio\u00b2|\n  |:-----------------:|:------------:|:------------:|:------------:|:-----------:|:------------:|\n  |   ",
+        "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/README.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.2954,
+          0.1891,
+          0.0433
+        ]
+      },
+      {
+        "rank": 2,
+        "chunk_id": "aacf60d1-cd14-4ee4-b06c-2ffd6d7e91d3",
+        "cosine_similarity": 0.6267,
+        "text_preview": "the codecs parameters video/mp4 codec=\"avc1.640028\" or video/mp4 codec=\"avc3.640028\" \nresults in a yes as defined in [WAVE-CON], Table 1 for this profile.  \n11.2.4 Content Options \nSee clause 10.2.2. ",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.366,
+          0.2021,
+          -0.0537
+        ]
+      },
+      {
+        "rank": 3,
+        "chunk_id": "f95de643-1312-4b02-bb57-e1e556dfd83e",
+        "cosine_similarity": 0.5865,
+        "text_preview": "Parsed but missing feature support:\n\n- `#EXT-X-PRELOAD-HINT:<attribute-list>` (See [#5074](https://github.com/video-dev/hls.js/issues/3988))\n  - #5074\n\n### Not Supported\n\nFor a complete list of issues",
+        "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/README.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.4262,
+          0.0489,
+          0.14
+        ]
+      },
+      {
+        "rank": 4,
+        "chunk_id": "4807b5c4-6d6c-442c-a1a0-4862091a636e",
+        "cosine_similarity": 0.5738,
+        "text_preview": "If the Master Playlist is to be made available before all Media\n      Segments in the presentation have been encoded, the AVERAGE-\n      BANDWIDTH value SHOULD be the AVERAGE-BANDWIDTH value of a\n    ",
+        "source_uri": "https://datatracker.ietf.org/doc/html/rfc8216",
+        "source_type": "web",
+        "position_3d": [
+          -0.4979,
+          0.2391,
+          -0.0926
+        ]
+      },
+      {
+        "rank": 5,
+        "chunk_id": "9046b6ce-803e-4561-9bb4-e8d370e5c30a",
+        "cosine_similarity": 0.5528,
+        "text_preview": "115 \n2) The \"is supported type query\" for the codecs with an argument video/mp4 codecs=\"<codecs>\" \nresults in a yes as defined in [WAVE-CON], Table 1. The value is obtained from the according to the \n",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4172,
+          0.2846,
+          -0.1088
+        ]
+      },
+      {
+        "rank": 6,
+        "chunk_id": "10f84e5f-8b70-4156-bd05-8eeeb74f9e8e",
+        "cosine_similarity": 0.5414,
+        "text_preview": "https://cta.tech/standards.  \n[2] CTA-5003-A, Wave Application Video Ecosystem \u2013 Device Playback Capabilities, \nhttps://cta.tech/standards.  \n[3] Cousine Font, https://fonts.google.com/specimen/Cousin",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.2733,
+          0.194,
+          -0.0501
+        ]
+      },
+      {
+        "rank": 7,
+        "chunk_id": "7768e498-2e89-4d8e-9846-4e788363efe5",
+        "cosine_similarity": 0.535,
+        "text_preview": "[\nCOMMON_ENC\n]\n              International Organization for Standardization,\n              \"Information technology -- MPEG systems technologies --\n              Part 7: Common encryption in ISO base m",
+        "source_uri": "https://datatracker.ietf.org/doc/html/rfc8216",
+        "source_type": "web",
+        "position_3d": [
+          -0.3887,
+          0.0506,
+          -0.1877
+        ]
+      },
+      {
+        "rank": 8,
+        "chunk_id": "1b55dd1d-b469-4e02-95e8-76ed312d9ea4",
+        "cosine_similarity": 0.5344,
+        "text_preview": "103 \n10.2.4 Test Content \nThe test content for AVC video is documented in Table 2. \nTable 2: Test content for AVC video \n \nFor more details, the test code matrix is attached to the specification as 'W",
+        "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+        "source_type": "pdf",
+        "position_3d": [
+          -0.4373,
+          0.3127,
+          -0.0062
+        ]
+      },
+      {
+        "rank": 9,
+        "chunk_id": "dda3fe8a-83fd-4cbe-b94e-8bbc37f46a9b",
+        "cosine_similarity": 0.5252,
+        "text_preview": "An encryption method of SAMPLE-AES means that the Media Segments\n      contain media samples, such as audio or video, that are encrypted\n      using the Advanced Encryption Standard [\nAES_128\n].  How ",
+        "source_uri": "https://datatracker.ietf.org/doc/html/rfc8216",
+        "source_type": "web",
+        "position_3d": [
+          -0.4228,
+          0.0917,
+          -0.2507
+        ]
+      },
+      {
+        "rank": 10,
+        "chunk_id": "1aefbfe1-45cc-4316-984b-7c537ab94a08",
+        "cosine_similarity": 0.5198,
+        "text_preview": "- VOD & Live playlists\n  - DVR support on Live playlists\n- Fragmented MP4 container\n- MPEG-2 TS container\n  - ITU-T Rec. H.264 and ISO/IEC 14496-10 Elementary Stream\n  - ITU-T Rec. H.265 and ISO/IEC 2",
+        "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/README.md",
+        "source_type": "github",
+        "position_3d": [
+          -0.5202,
+          0.0399,
+          -0.1704
+        ]
+      }
+    ],
+    "non_results_sample": [
+      {
+        "chunk_id": "0b8627b5-ca5f-4fa0-9ef4-d25e060a6c3b",
+        "cosine_similarity": -0.0779,
+        "text_preview": "\ufffd)\ufffdNC\ufffd4\ufffd\ufffdDc\ufffd\ufffdB\u0005o\ufffdq\ufffdzV5\ufffd\ufffd\"\u007fOe\u0016\u06f7k5\t\ufffd\ufffdmY\nw\ufffd\ufffdM\ufffd\ufffd\ufffd\ufffdj\ufffd\ufffdg\u000eo\ufffddj\u0757\u001aY=B\ufffdO\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd-\ufffd\n\u001c\ufffdn\ufffd3Ws\ufffdPB\ufffd\ufffd;\ufffd\ufffdU\ufffd\ufffd\u06a1\ufffd<\u04cf\ufffd6\ufffd\u0010\ufffdrX\ufffd\"\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdL\ufffd\ufffd\ufffd\ufffdg\ufffd\ufffdx\ufffd\u0007\ufffda\ufffd;B`S\ufffd)\ufffd\u0002\ufffd\ufffd\ufffd\ufffd\ufffd$p\ufffd\ufffd\ufffd-t\u0012\ufffdG\ufffd\ufffd\ufffd\ufffd]j\ufffdm@\u032b\u001dbz\ufffd\u0012\ufffd\u0015\ufffd\ufffd\u0001d\ufffd\u0017\ufffd\u0003rD\u026d\ufffd\u0162\ufffd\u0014\ufffd\u001c\ufffde0\ufffd\ufffd\u04a0\ufffd\ufffd\ufffd\ufffd=.\u001b;D\ufffd\ufffd\\w\ufffd",
+        "position_3d": [
+          0.5346,
+          0.0202,
+          -0.0098
+        ]
+      },
+      {
+        "chunk_id": "eb1b7228-f110-47f2-bbd4-74748f303938",
+        "cosine_similarity": -0.0881,
+        "text_preview": "REGION\nid:fred\nwidth:40%\nlines:3\nregionanchor:0%,100%\nviewportanchor:10%,90%\nscroll:up\n\nREGION\nid:bill\nwidth:40%\nlines:3\nregionanchor:100%,100%\nviewportanchor:90%,90%\nscroll:up\n\n00:00:00.000 --> 00:00",
+        "position_3d": [
+          0.034,
+          0.0056,
+          0.0465
+        ]
+      },
+      {
+        "chunk_id": "281d5a20-6a5f-439b-b9dc-648136349686",
+        "cosine_similarity": -0.096,
+        "text_preview": "\u0017+H\u00127i\ufffd,Z\u05eb?\ufffd\ufffd{\ufffd\u03b6T\ufffd\ufffd\ufffd\ufffd\u000bg\ufffd\ufffd\ufffd\u05d7\ufffd\ufffd\ufffd\ufffd/\ufffd\u0015Z\u057e\ufffd\ufffds\u000b\ufffd/\ufffd|`\ufffdF\"\u90d2\ufffd\ufffd\ufffd\ufffd\u0146\ufffd\ufffd\ufffd\ufffdLC\ufffdK9\ufffd\ufffdM?\ufffd\ufffd\ufffd\u0017\u0007Y\ufffd\ufffd\ufffd,\u0014_\ufffdR\ufffd\ufffd\ufffd0\ufffd\ufffdT*\ufffd\ufffd\ufffda\ufffd\u0012\ufffdu>\b\ufffdV\u0016\ufffd\u001db{\ufffd\ufffdI\u000f\ufffdy\ufffd\u001e|\ufffdy\ufffd\ufffdU\ufffd\ufffd#f\ufffd\ufffd\ufffd;\ufffd+\ufffd\ufffd\ufffd\ufffdfy\ufffdbp\ufffd\ufffd\ufffd\ufffdFL\u0007\ufffdT8R\ufffd3\ufffdA@\ufffd&\ufffdA\ufffd\u000e\ufffd\u054b\ufffdx\u000fX\ufffd8\ufffd\ufffdp\u0618\u0005\ufffd3Xe\ufffd\ufffd.\ufffd\ufffd\ufffd\ufffd\u0014\ufffd\ufffd\ufffd4\u0005\ufffd\ufffdk\ufffd\ufffd\ufffd\u0006\ufffd\u000b",
+        "position_3d": [
+          0.5303,
+          -0.084,
+          0.009
+        ]
+      },
+      {
+        "chunk_id": "b8136f00-3fb9-46a3-a0c3-f8278a59b410",
+        "cosine_similarity": -0.126,
+        "text_preview": "pssh-box - Utility to parse and generate PSSH boxes\n===================================================\n\n## Prerequisite\n\n- Python 3.\n\n## Build the utility using Shaka Packager build setup\n\nThe utilit",
+        "position_3d": [
+          0.0079,
+          -0.2811,
+          0.0513
+        ]
+      },
+      {
+        "chunk_id": "9f90504d-3e6d-4ae7-859b-be52f41bf9f0",
+        "cosine_similarity": -0.1424,
+        "text_preview": "00:11.000 --> 00:13.000\n<v Roger Bingham>We are in New York City\n\n00:13.000 --> 00:16.000\n<v Roger Bingham>We\u2019re actually at the Lucern Hotel, just down the street\n\n00:16.000 --> 00:18.000\n<v Roger Bi",
+        "position_3d": [
+          -0.1022,
+          -0.0103,
+          0.1552
+        ]
+      }
+    ]
+  }
+]

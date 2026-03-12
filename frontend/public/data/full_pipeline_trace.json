@@ -1,0 +1,60 @@
+{
+  "query": "What is HLS?",
+  "query_token_count": 4,
+  "retrieved_chunks": [
+    {
+      "index": 1,
+      "text_preview": "# Contributing to Hls.js\n\nThanks for contributing to hls.js. Your time and input are appreciated. To get the most out of the project, please consider the following.\n\n## General Guidelines\n\n### API Ref",
+      "full_text": "# Contributing to Hls.js\n\nThanks for contributing to hls.js. Your time and input are appreciated. To get the most out of the project, please consider the following.\n\n## General Guidelines\n\n### API Reference\n\nAre you having trouble getting started with hls.js, configuration, or integration? If so, please check the [API reference](https://github.com/video-dev/hls.js/blob/master/docs/API.md)\nbefore submitting an issue here.\n\n### Code of Conduct\n\nPlease review the project [Code of Conduct](https://github.com/video-dev/hls.js/blob/master/CODE_OF_CONDUCT.md) and adhere to the pledge and standards for behavior when filing issues, submitting changes or interacting with maintainers.\n\n## Reporting bugs\n\nFirst, if you found an issue, **ensure the bug was not already reported** by searching on GitHub under [Issues](https://github.com/video-dev/hls.js/issues).\n\nIf you're unable to find an open issue addressing the problem, open a new one using the [bug report template](https://github.com/video-dev/hls.js/issues/new?template=bug.yaml). As part of your issue, make sure to include:\n\n- Test stream/page (if possible)\n- hls.js configuration\n- Steps to reproduce\n- Expected behavior\n- Actual behavior\n\nPlease be as detailed as possible, provide everything another contributor would need to reproduce and issue, and understand its impact on playback and the end-user experience.\n\nIf the issue is related to your stream, and you cannot share the stream, please include all the information we would need to reproduce the problem. This includes how to generate a stream if necessary.\n\n## Feature Requests\n\nFile feature requests using the [Feature request template](https://github.com/video-dev/hls.js/issues/new?assignees=&labels=&template=feature.yaml) filling out all parts.\n\nLike with bug reports, please be as detailed as possible and try to make sure other contributors have everything they need to understand your request and how it will improve the project.\n\n## Creating PRs\n\nPull requests are welcome and pair well with bug reports and feature requests. Here are some tips to follow before submitting your first PR:",
+      "token_count": 439,
+      "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/CONTRIBUTING.md",
+      "source_type": "github"
+    },
+    {
+      "index": 2,
+      "text_preview": "### They use HLS.js in production!",
+      "full_text": "### They use HLS.js in production!",
+      "token_count": 8,
+      "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/README.md",
+      "source_type": "github"
+    },
+    {
+      "index": 3,
+      "text_preview": "# HLS.js v1 API\n\nSee [API Reference](https://hlsjs-dev.video-dev.org/api-docs/) for a complete list of interfaces available in the \"hls.js\" package.\n\n<!-- START doctoc generated TOC please keep commen",
+      "full_text": "# HLS.js v1 API\n\nSee [API Reference](https://hlsjs-dev.video-dev.org/api-docs/) for a complete list of interfaces available in the \"hls.js\" package.\n\n<!-- START doctoc generated TOC please keep comment here to allow auto update -->\n<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->",
+      "token_count": 77,
+      "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/docs/API.md",
+      "source_type": "github"
+    },
+    {
+      "index": 4,
+      "text_preview": "Enabling Low-Latency HTTP Live Streaming (HLS) | Apple Developer Documentation\nThis page requires JavaScript.\nPlease turn on JavaScript in your browser and refresh the page to view its content.",
+      "full_text": "Enabling Low-Latency HTTP Live Streaming (HLS) | Apple Developer Documentation\nThis page requires JavaScript.\nPlease turn on JavaScript in your browser and refresh the page to view its content.",
+      "token_count": 39,
+      "source_uri": "https://developer.apple.com/documentation/http-live-streaming/enabling-low-latency-http-live-streaming-hls",
+      "source_type": "web"
+    },
+    {
+      "index": 5,
+      "text_preview": "- [`hls.subtitleTracks`](#hlssubtitletracks)\n  - [`hls.subtitleTrack`](#hlssubtitletrack)\n  - [`hls.subtitleDisplay`](#hlssubtitledisplay)\n- [Live stream API](#live-stream-api)\n  - [`hls.liveSyncPosit",
+      "full_text": "- [`hls.subtitleTracks`](#hlssubtitletracks)\n  - [`hls.subtitleTrack`](#hlssubtitletrack)\n  - [`hls.subtitleDisplay`](#hlssubtitledisplay)\n- [Live stream API](#live-stream-api)\n  - [`hls.liveSyncPosition`](#hlslivesyncposition)\n  - [`hls.latency`](#hlslatency)\n  - [`hls.maxLatency`](#hlsmaxlatency)\n  - [`hls.targetLatency`](#hlstargetlatency)\n  - [`hls.drift`](#hlsdrift)\n  - [`hls.playingDate`](#hlsplayingdate)\n- [Interstitials](#interstitials)\n  - [Interstitials configuration options](#interstitials-configuration-options)\n  - [Interstitials Manager](#interstitials-manager)\n    - [`hls.interstitialsManager`](#hlsinterstitialsmanager)\n  - [Interstitial Events](#interstitial-events)\n  - [Interstitial Objects and Classes](#interstitial-objects-and-classes)\n- [Additional data](#additional-data)\n  - [`hls.latestLevelDetails`](#hlslatestleveldetails)\n  - [`hjs.loadLevelObj`](#hjsloadlevelobj)\n  - [`hls.sessionId`](#hlssessionid)\n- [Runtime Events](#runtime-events)\n- [Creating a Custom Loader](#creating-a-custom-loader)\n- [Errors](#errors)\n  - [Network Errors](#network-errors)\n  - [Media Errors](#media-errors)\n  - [Mux Errors](#mux-errors)\n  - [EME Key System Errors](#eme-key-system-errors)\n  - [Other Errors](#other-errors)\n- [Objects](#objects)\n  - [Level](#level)\n  - [LevelDetails](#leveldetails)\n  - [Fragment](#fragment)",
+      "token_count": 407,
+      "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/docs/API.md",
+      "source_type": "github"
+    }
+  ],
+  "total_context_tokens": 1089,
+  "answer": "I don't have enough information in my sources. The provided context focuses on contributing to the hls.js library and does not provide a definition of HLS (HTTP Live Streaming). However, based on the reference to Apple's documentation on enabling low-latency HLS [4], it can be inferred that HLS is a protocol for streaming audio and video over HTTP.",
+  "citations_parsed": [
+    {
+      "index": 4,
+      "source_uri": "https://developer.apple.com/documentation/http-live-streaming/enabling-low-latency-http-live-streaming-hls",
+      "source_type": "web",
+      "excerpt": "Enabling Low-Latency HTTP Live Streaming (HLS) | Apple Developer Documentation\nThis page requires JavaScript.\nPlease turn on JavaScript in your browser and refresh the page to view its content."
+    }
+  ],
+  "note": "Run with --live flag to include actual LLM answer",
+  "hallucinated_citations": [],
+  "answer_token_count": 71,
+  "total_tokens_used": 1219
+}

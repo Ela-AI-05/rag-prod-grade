@@ -1,0 +1,361 @@
+{
+  "total_chunks": 2366,
+  "total_sources": 71,
+  "sources": [
+    {
+      "source_uri": "https://dashif.org/docs/CR-Low-Latency-Live-r8.pdf",
+      "source_type": "pdf",
+      "chunk_count": 985
+    },
+    {
+      "source_uri": "assets/pdf/cta-5003-a-final.pdf",
+      "source_type": "pdf",
+      "chunk_count": 236
+    },
+    {
+      "source_uri": "https://www.w3.org/TR/encrypted-media/",
+      "source_type": "web",
+      "chunk_count": 171
+    },
+    {
+      "source_uri": "https://www.w3.org/TR/webvtt1/",
+      "source_type": "web",
+      "chunk_count": 144
+    },
+    {
+      "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/api-extractor/report/hls.js.api.md",
+      "source_type": "github",
+      "chunk_count": 143
+    },
+    {
+      "source_uri": "https://www.w3.org/TR/media-source-2/",
+      "source_type": "web",
+      "chunk_count": 127
+    },
+    {
+      "source_uri": "https://datatracker.ietf.org/doc/html/rfc8216",
+      "source_type": "web",
+      "chunk_count": 90
+    },
+    {
+      "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/docs/API.md",
+      "source_type": "github",
+      "chunk_count": 81
+    },
+    {
+      "source_uri": "assets/pdf/HbbTV-SPEC-01185-026-drm-guidelines-2025-06-26-for-publication.pdf",
+      "source_type": "pdf",
+      "chunk_count": 66
+    },
+    {
+      "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/CHANGELOG.md",
+      "source_type": "github",
+      "chunk_count": 45
+    },
+    {
+      "source_uri": "assets/pdf/EZDRM_Unified_Streaming_Packager_V1.pdf",
+      "source_type": "pdf",
+      "chunk_count": 33
+    },
+    {
+      "source_uri": "assets/pdf/2308.00437v3.pdf",
+      "source_type": "pdf",
+      "chunk_count": 30
+    },
+    {
+      "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/README.md",
+      "source_type": "github",
+      "chunk_count": 29
+    },
+    {
+      "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/docs/design.md",
+      "source_type": "github",
+      "chunk_count": 19
+    },
+    {
+      "source_uri": "https://vimeo.com/blog/post/what-is-an-ott-app?wpsrc=Organic+Search&wpsn=www.google.com",
+      "source_type": "web",
+      "chunk_count": 15
+    },
+    {
+      "source_uri": "https://www.appsflyer.com/blog/trends-insights/ott-advertising/",
+      "source_type": "web",
+      "chunk_count": 14
+    },
+    {
+      "source_uri": "https://shaka-player-demo.appspot.com/docs/api/tutorial-welcome.html",
+      "source_type": "web",
+      "chunk_count": 14
+    },
+    {
+      "source_uri": "assets/pdf/DRM_1.pdf",
+      "source_type": "pdf",
+      "chunk_count": 12
+    },
+    {
+      "source_uri": "https://www.wowza.com/blog/what-is-cmaf",
+      "source_type": "web",
+      "chunk_count": 9
+    },
+    {
+      "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/README.md",
+      "source_type": "github",
+      "chunk_count": 6
+    },
+    {
+      "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/docs/migration/Migration-3.0.md",
+      "source_type": "github",
+      "chunk_count": 6
+    },
+    {
+      "source_uri": "https://www.linkedin.com/pulse/20141002231252-22695451-ott-101/",
+      "source_type": "web",
+      "chunk_count": 5
+    },
+    {
+      "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/docs/source/build_instructions.md",
+      "source_type": "github",
+      "chunk_count": 5
+    },
+    {
+      "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/docs/migration/Migration-2.0.md",
+      "source_type": "github",
+      "chunk_count": 5
+    },
+    {
+      "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/MIGRATING.md",
+      "source_type": "github",
+      "chunk_count": 4
+    },
+    {
+      "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/contrib/akamai/controlbar/README.md",
+      "source_type": "github",
+      "chunk_count": 4
+    },
+    {
+      "source_uri": "https://www.muvi.com/blogs/avod-svod-tvod.html",
+      "source_type": "web",
+      "chunk_count": 3
+    },
+    {
+      "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/CODE_OF_CONDUCT.md",
+      "source_type": "github",
+      "chunk_count": 3
+    },
+    {
+      "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/AUTHORS.md",
+      "source_type": "github",
+      "chunk_count": 3
+    },
+    {
+      "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/CONTRIBUTING.md",
+      "source_type": "github",
+      "chunk_count": 3
+    },
+    {
+      "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/README.md",
+      "source_type": "github",
+      "chunk_count": 3
+    },
+    {
+      "source_uri": "https://dashif.org/",
+      "source_type": "web",
+      "chunk_count": 2
+    },
+    {
+      "source_uri": "https://ffmpeg.org/documentation.html",
+      "source_type": "web",
+      "chunk_count": 2
+    },
+    {
+      "source_uri": "https://www.unified-streaming.com/",
+      "source_type": "web",
+      "chunk_count": 2
+    },
+    {
+      "source_uri": "https://developer.apple.com/streaming/fps/",
+      "source_type": "web",
+      "chunk_count": 2
+    },
+    {
+      "source_uri": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/on-demand-streaming-video.html",
+      "source_type": "web",
+      "chunk_count": 2
+    },
+    {
+      "source_uri": "https://developers.cloudflare.com/stream/",
+      "source_type": "web",
+      "chunk_count": 2
+    },
+    {
+      "source_uri": "https://www.theoplayer.com/blog/ssai-vs-csai",
+      "source_type": "web",
+      "chunk_count": 2
+    },
+    {
+      "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/.github/workflows/README.md",
+      "source_type": "github",
+      "chunk_count": 2
+    },
+    {
+      "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/CONTRIBUTING.md",
+      "source_type": "github",
+      "chunk_count": 2
+    },
+    {
+      "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/docs/linux_profiling.md",
+      "source_type": "github",
+      "chunk_count": 2
+    },
+    {
+      "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/packager/tools/pssh/README.md",
+      "source_type": "github",
+      "chunk_count": 2
+    },
+    {
+      "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/CODE_OF_CONDUCT.md",
+      "source_type": "github",
+      "chunk_count": 2
+    },
+    {
+      "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/CONTRIBUTING.md",
+      "source_type": "github",
+      "chunk_count": 2
+    },
+    {
+      "source_uri": "https://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP",
+      "source_type": "web",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://developer.apple.com/documentation/http-live-streaming/enabling-low-latency-http-live-streaming-hls",
+      "source_type": "web",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://aomedia.org/av1/specification/",
+      "source_type": "web",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://en.wikipedia.org/wiki/Advanced_Video_Coding",
+      "source_type": "web",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://bitmovin.com/blog",
+      "source_type": "web",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://videojs.com/guides",
+      "source_type": "web",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://www.microsoft.com/playready/",
+      "source_type": "web",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://learn.microsoft.com/en-us/playready/",
+      "source_type": "web",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://en.wikipedia.org/wiki/Widevine",
+      "source_type": "web",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://iabtechlab.com/standards/vast/",
+      "source_type": "web",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://www.conviva.com/resources/",
+      "source_type": "web",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/.github/ISSUE_TEMPLATE.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/SECURITY.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/docs/source/docker_instructions.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/include/README.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/link-test/README.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/shaka-project/shaka-packager/blob/main/packager/third_party/zlib/fork.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/.github/PULL_REQUEST_TEMPLATE.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/SECURITY.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/video-dev/hls.js/blob/master/docs/release-process.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/.github/ISSUE_TEMPLATE/bug_report.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/.github/ISSUE_TEMPLATE/feature_request.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/LICENSE.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/build/jsdoc/README.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/contrib/videojs/README.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/samples/modules/README.md",
+      "source_type": "github",
+      "chunk_count": 1
+    },
+    {
+      "source_uri": "https://api.github.com/Dash-Industry-Forum/dash.js/blob/master/test/functional/index.md",
+      "source_type": "github",
+      "chunk_count": 1
+    }
+  ]
+}

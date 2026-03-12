@@ -1,0 +1,577 @@
+{
+  "source": "https://datatracker.ietf.org/doc/html/rfc8216",
+  "original_text": "RFC 8216 - HTTP Live Streaming\nLight\nDark\nAuto\nRFC 8216\nInformational\nTitle\nHTTP Live Streaming\nDocument\nDocument type\nRFC\n    \n    - Informational\nAugust 2017\nView errata\nReport errata\nIPR\nWas\ndraft-pantos-http-live-streaming\n(individual)\nThis RFC was published on the Independent Submission stream.\n            This RFC is\nnot endorsed by the IETF\nand has\nno formal standing\nin the\nIETF standards process\n.\nSelect version\n07\n08\n09\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\nRFC 8216\nCompare versions\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\n\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nSide-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.\n\nbibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.\nCategory: Informational                                           W. May\nISSN: 2070-1721                                       MLB Advanced Media\n                                                             August 2017\nHTTP Live Streaming\nAbstract\n\nThis document describes a protocol for transferring unbounded streams\n   of multimedia data.  It specifies the data format of the files and\n   the actions to be taken by the server (sender) and the clients\n   (receivers) of the streams.  It describes version 7 of this protocol.\n\nStatus of This Memo\n\n   This document is not an Internet Standards Track specification; it is\n   published for informational purposes.\n\n   This is a contribution to the RFC Series, independently of any other\n   RFC stream.  The RFC Editor has chosen to publish this document at\n   its discretion and makes no statement about its value for\n   implementation or deployment.  Documents approved for publication by\n   the RFC Editor are not a candidate for any level of Internet\n   Standard; see\nSection\u00a02 of RFC 7841\n.\n\n   Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.\n\n   This document is subject to\nBCP 78\nand the IETF Trust's Legal\n   Provisions Relating to IETF Documents\n   (\nhttp://trustee.ietf.org/license-info\n) in effect on the date of\n   publication of this document.  Please review these documents\n   carefully, as they describe your rights and restrictions with respect\n   to this document.\n\nThis document may not be modified, and derivative works of it may not\n   be created, except to format it for publication as an RFC or to\n   translate it into languages other than English.\nPantos & May                  Informational                     [Page 1]\nRFC 8216\nHTTP Live Streaming               August 2017\nTable of Contents\n1\n. Introduction to HTTP Live Streaming .............................\n4\n2\n. Overview ........................................................\n4\n3\n. Media Segments ..................................................\n6\n3.1\n. Supported Media Segment Formats ............................\n6\n3.2\n. MPEG-2 Transport Streams ...................................\n7\n3.3\n. Fragmented MPEG-4 ..........................................\n7\n3.4\n. Packed Audio ...............................................\n8\n3.5\n. WebVTT .....................................................\n8\n4\n. Playlists .......................................................\n9\n4.1\n. Definition of a Playlist ..................................\n10\n4.2\n. Attribute Lists ...........................................\n11\n4.3\n. Playlist Tags .............................................\n12\n4.3.1\n. Basic Tags .........................................\n12\n4.3.1.1\n. EXTM3U ....................................\n12\n4.3.1.2\n. EXT-X-VERSION .............................\n12\n4.3.2\n. Media Segment Tags .................................\n13\n4.3.2.1\n. EXTINF ....................................\n13\n4.3.2.2\n. EXT-X-BYTERANGE ...........................\n14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................\n18\n4.3.2.7\n. EXT-X-DATERANGE ...........................\n18\n4.3.2.7.1. Mapping SCTE-35 into\n                                      EXT-X-DATERANGE ................\n20\n4.3.3\n. Media Playlist Tags ................................",
+  "total_tokens": 1676,
+  "total_characters": 6603,
+  "overlap": 100,
+  "variations": [
+    {
+      "chunk_size": 200,
+      "chunk_overlap": 100,
+      "num_chunks": 20,
+      "chunks": [
+        {
+          "index": 0,
+          "text": "RFC 8216 - HTTP Live Streaming\nLight\nDark\nAuto\nRFC 8216\nInformational\nTitle\nHTTP Live Streaming\nDocument\nDocument type\nRFC\n    \n    - Informational\nAugust 2017\nView errata\nReport errata\nIPR\nWas\ndraft-pantos-http-live-streaming\n(individual)\nThis RFC was published on the Independent Submission stream.\n            This RFC is\nnot endorsed by the IETF\nand has\nno formal standing\nin the\nIETF standards process\n.\nSelect version\n07\n08\n09\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\nRFC 8216\nCompare versions\nRFC 8216\ndraft-pantos-http-live-streaming-23",
+          "token_count": 169,
+          "char_count": 545,
+          "overlap_with_next": "not endorsed by the IETF\nand has\nno formal standing\nin the\nIETF standards process\n.\nSelect version\n07\n08\n09\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\nRFC 8216\nCompare versions\nRFC 8216\ndraft-pantos-http-live-streaming-23",
+          "overlap_token_count": 83
+        },
+        {
+          "index": 1,
+          "text": "not endorsed by the IETF\nand has\nno formal standing\nin the\nIETF standards process\n.\nSelect version\n07\n08\n09\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\nRFC 8216\nCompare versions\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16",
+          "token_count": 160,
+          "char_count": 472,
+          "overlap_with_next": "draft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16",
+          "overlap_token_count": 65
+        },
+        {
+          "index": 2,
+          "text": "draft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09",
+          "token_count": 142,
+          "char_count": 467,
+          "overlap_with_next": "draft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09",
+          "overlap_token_count": 65
+        },
+        {
+          "index": 3,
+          "text": "draft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02",
+          "token_count": 142,
+          "char_count": 467,
+          "overlap_with_next": "draft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02",
+          "overlap_token_count": 65
+        },
+        {
+          "index": 4,
+          "text": "draft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "token_count": 125,
+          "char_count": 404,
+          "overlap_with_next": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "overlap_token_count": 70
+        },
+        {
+          "index": 5,
+          "text": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14",
+          "token_count": 147,
+          "char_count": 476,
+          "overlap_with_next": "draft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14",
+          "overlap_token_count": 65
+        },
+        {
+          "index": 6,
+          "text": "draft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07",
+          "token_count": 142,
+          "char_count": 467,
+          "overlap_with_next": "draft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07",
+          "overlap_token_count": 65
+        },
+        {
+          "index": 7,
+          "text": "draft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00",
+          "token_count": 142,
+          "char_count": 467,
+          "overlap_with_next": "draft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00",
+          "overlap_token_count": 65
+        },
+        {
+          "index": 8,
+          "text": "draft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nSide-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.",
+          "token_count": 123,
+          "char_count": 447,
+          "overlap_with_next": "Side-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.",
+          "overlap_token_count": 57
+        },
+        {
+          "index": 9,
+          "text": "Side-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.",
+          "token_count": 69,
+          "char_count": 304,
+          "overlap_with_next": "bibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.",
+          "overlap_token_count": 30
+        },
+        {
+          "index": 10,
+          "text": "bibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.\nCategory: Informational                                           W. May\nISSN: 2070-1721                                       MLB Advanced Media",
+          "token_count": 52,
+          "char_count": 311,
+          "overlap_with_next": "Category: Informational                                           W. May\nISSN: 2070-1721                                       MLB Advanced Media",
+          "overlap_token_count": 22
+        },
+        {
+          "index": 11,
+          "text": "Category: Informational                                           W. May\nISSN: 2070-1721                                       MLB Advanced Media\n                                                             August 2017\nHTTP Live Streaming\nAbstract",
+          "token_count": 34,
+          "char_count": 247,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        },
+        {
+          "index": 12,
+          "text": "This document describes a protocol for transferring unbounded streams\n   of multimedia data.  It specifies the data format of the files and\n   the actions to be taken by the server (sender) and the clients\n   (receivers) of the streams.  It describes version 7 of this protocol.\n\nStatus of This Memo\n\n   This document is not an Internet Standards Track specification; it is\n   published for informational purposes.\n\n   This is a contribution to the RFC Series, independently of any other\n   RFC stream.  The RFC Editor has chosen to publish this document at\n   its discretion and makes no statement about its value for\n   implementation or deployment.  Documents approved for publication by\n   the RFC Editor are not a candidate for any level of Internet\n   Standard; see\nSection\u00a02 of RFC 7841\n.",
+          "token_count": 171,
+          "char_count": 795,
+          "overlap_with_next": "This is a contribution to the RFC Series, independently of any other\n   RFC stream.  The RFC Editor has chosen to publish this document at\n   its discretion and makes no statement about its value for\n   implementation or deployment.  Documents approved for publication by\n   the RFC Editor are not a candidate for any level of Internet\n   Standard; see\nSection\u00a02 of RFC 7841\n.",
+          "overlap_token_count": 83
+        },
+        {
+          "index": 13,
+          "text": "This is a contribution to the RFC Series, independently of any other\n   RFC stream.  The RFC Editor has chosen to publish this document at\n   its discretion and makes no statement about its value for\n   implementation or deployment.  Documents approved for publication by\n   the RFC Editor are not a candidate for any level of Internet\n   Standard; see\nSection\u00a02 of RFC 7841\n.\n\n   Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.",
+          "token_count": 153,
+          "char_count": 673,
+          "overlap_with_next": "Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.",
+          "overlap_token_count": 69
+        },
+        {
+          "index": 14,
+          "text": "Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.\n\n   This document is subject to\nBCP 78\nand the IETF Trust's Legal\n   Provisions Relating to IETF Documents\n   (\nhttp://trustee.ietf.org/license-info\n) in effect on the date of\n   publication of this document.  Please review these documents\n   carefully, as they describe your rights and restrictions with respect\n   to this document.",
+          "token_count": 149,
+          "char_count": 626,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        },
+        {
+          "index": 15,
+          "text": "This document may not be modified, and derivative works of it may not\n   be created, except to format it for publication as an RFC or to\n   translate it into languages other than English.\nPantos & May                  Informational                     [Page 1]\nRFC 8216\nHTTP Live Streaming               August 2017\nTable of Contents\n1\n. Introduction to HTTP Live Streaming .............................\n4\n2\n. Overview ........................................................\n4\n3\n. Media Segments ..................................................\n6\n3.1\n. Supported Media Segment Formats ............................\n6\n3.2\n. MPEG-2 Transport Streams ...................................\n7\n3.3",
+          "token_count": 137,
+          "char_count": 691,
+          "overlap_with_next": "HTTP Live Streaming               August 2017\nTable of Contents\n1\n. Introduction to HTTP Live Streaming .............................\n4\n2\n. Overview ........................................................\n4\n3\n. Media Segments ..................................................\n6\n3.1\n. Supported Media Segment Formats ............................\n6\n3.2\n. MPEG-2 Transport Streams ...................................\n7\n3.3",
+          "overlap_token_count": 78
+        },
+        {
+          "index": 16,
+          "text": "HTTP Live Streaming               August 2017\nTable of Contents\n1\n. Introduction to HTTP Live Streaming .............................\n4\n2\n. Overview ........................................................\n4\n3\n. Media Segments ..................................................\n6\n3.1\n. Supported Media Segment Formats ............................\n6\n3.2\n. MPEG-2 Transport Streams ...................................\n7\n3.3\n. Fragmented MPEG-4 ..........................................\n7\n3.4\n. Packed Audio ...............................................\n8\n3.5\n. WebVTT .....................................................\n8\n4\n. Playlists .......................................................\n9\n4.1\n. Definition of a Playlist ..................................\n10\n4.2\n. Attribute Lists ...........................................\n11\n4.3\n. Playlist Tags .............................................\n12",
+          "token_count": 166,
+          "char_count": 903,
+          "overlap_with_next": ". Fragmented MPEG-4 ..........................................\n7\n3.4\n. Packed Audio ...............................................\n8\n3.5\n. WebVTT .....................................................\n8\n4\n. Playlists .......................................................\n9\n4.1\n. Definition of a Playlist ..................................\n10\n4.2\n. Attribute Lists ...........................................\n11\n4.3\n. Playlist Tags .............................................\n12",
+          "overlap_token_count": 87
+        },
+        {
+          "index": 17,
+          "text": ". Fragmented MPEG-4 ..........................................\n7\n3.4\n. Packed Audio ...............................................\n8\n3.5\n. WebVTT .....................................................\n8\n4\n. Playlists .......................................................\n9\n4.1\n. Definition of a Playlist ..................................\n10\n4.2\n. Attribute Lists ...........................................\n11\n4.3\n. Playlist Tags .............................................\n12\n4.3.1\n. Basic Tags .........................................\n12\n4.3.1.1\n. EXTM3U ....................................\n12\n4.3.1.2\n. EXT-X-VERSION .............................\n12\n4.3.2\n. Media Segment Tags .................................\n13\n4.3.2.1\n. EXTINF ....................................\n13\n4.3.2.2",
+          "token_count": 174,
+          "char_count": 788,
+          "overlap_with_next": "12\n4.3.1\n. Basic Tags .........................................\n12\n4.3.1.1\n. EXTM3U ....................................\n12\n4.3.1.2\n. EXT-X-VERSION .............................\n12\n4.3.2\n. Media Segment Tags .................................\n13\n4.3.2.1\n. EXTINF ....................................\n13\n4.3.2.2",
+          "overlap_token_count": 88
+        },
+        {
+          "index": 18,
+          "text": "12\n4.3.1\n. Basic Tags .........................................\n12\n4.3.1.1\n. EXTM3U ....................................\n12\n4.3.1.2\n. EXT-X-VERSION .............................\n12\n4.3.2\n. Media Segment Tags .................................\n13\n4.3.2.1\n. EXTINF ....................................\n13\n4.3.2.2\n. EXT-X-BYTERANGE ...........................\n14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................",
+          "token_count": 175,
+          "char_count": 583,
+          "overlap_with_next": "14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................",
+          "overlap_token_count": 76
+        },
+        {
+          "index": 19,
+          "text": "14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................\n18\n4.3.2.7\n. EXT-X-DATERANGE ...........................\n18\n4.3.2.7.1. Mapping SCTE-35 into\n                                      EXT-X-DATERANGE ................\n20\n4.3.3\n. Media Playlist Tags ................................",
+          "token_count": 135,
+          "char_count": 454,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        }
+      ]
+    },
+    {
+      "chunk_size": 300,
+      "chunk_overlap": 100,
+      "num_chunks": 12,
+      "chunks": [
+        {
+          "index": 0,
+          "text": "RFC 8216 - HTTP Live Streaming\nLight\nDark\nAuto\nRFC 8216\nInformational\nTitle\nHTTP Live Streaming\nDocument\nDocument type\nRFC\n    \n    - Informational\nAugust 2017\nView errata\nReport errata\nIPR\nWas\ndraft-pantos-http-live-streaming\n(individual)\nThis RFC was published on the Independent Submission stream.\n            This RFC is\nnot endorsed by the IETF\nand has\nno formal standing\nin the\nIETF standards process\n.\nSelect version\n07\n08\n09\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\nRFC 8216\nCompare versions\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16",
+          "token_count": 246,
+          "char_count": 797,
+          "overlap_with_next": "draft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16",
+          "overlap_token_count": 65
+        },
+        {
+          "index": 1,
+          "text": "draft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02",
+          "token_count": 219,
+          "char_count": 719,
+          "overlap_with_next": "draft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02",
+          "overlap_token_count": 65
+        },
+        {
+          "index": 2,
+          "text": "draft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "token_count": 125,
+          "char_count": 404,
+          "overlap_with_next": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "overlap_token_count": 70
+        },
+        {
+          "index": 3,
+          "text": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08",
+          "token_count": 213,
+          "char_count": 692,
+          "overlap_with_next": "draft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08",
+          "overlap_token_count": 65
+        },
+        {
+          "index": 4,
+          "text": "draft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nSide-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug",
+          "token_count": 200,
+          "char_count": 662,
+          "overlap_with_next": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nSide-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug",
+          "overlap_token_count": 79
+        },
+        {
+          "index": 5,
+          "text": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nSide-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.",
+          "token_count": 102,
+          "char_count": 412,
+          "overlap_with_next": "bibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.",
+          "overlap_token_count": 30
+        },
+        {
+          "index": 6,
+          "text": "bibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.\nCategory: Informational                                           W. May\nISSN: 2070-1721                                       MLB Advanced Media\n                                                             August 2017\nHTTP Live Streaming\nAbstract",
+          "token_count": 64,
+          "char_count": 413,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        },
+        {
+          "index": 7,
+          "text": "This document describes a protocol for transferring unbounded streams\n   of multimedia data.  It specifies the data format of the files and\n   the actions to be taken by the server (sender) and the clients\n   (receivers) of the streams.  It describes version 7 of this protocol.\n\nStatus of This Memo\n\n   This document is not an Internet Standards Track specification; it is\n   published for informational purposes.\n\n   This is a contribution to the RFC Series, independently of any other\n   RFC stream.  The RFC Editor has chosen to publish this document at\n   its discretion and makes no statement about its value for\n   implementation or deployment.  Documents approved for publication by\n   the RFC Editor are not a candidate for any level of Internet\n   Standard; see\nSection\u00a02 of RFC 7841\n.\n\n   Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.",
+          "token_count": 241,
+          "char_count": 1092,
+          "overlap_with_next": "Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.",
+          "overlap_token_count": 69
+        },
+        {
+          "index": 8,
+          "text": "Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.\n\n   This document is subject to\nBCP 78\nand the IETF Trust's Legal\n   Provisions Relating to IETF Documents\n   (\nhttp://trustee.ietf.org/license-info\n) in effect on the date of\n   publication of this document.  Please review these documents\n   carefully, as they describe your rights and restrictions with respect\n   to this document.",
+          "token_count": 149,
+          "char_count": 626,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        },
+        {
+          "index": 9,
+          "text": "This document may not be modified, and derivative works of it may not\n   be created, except to format it for publication as an RFC or to\n   translate it into languages other than English.\nPantos & May                  Informational                     [Page 1]\nRFC 8216\nHTTP Live Streaming               August 2017\nTable of Contents\n1\n. Introduction to HTTP Live Streaming .............................\n4\n2\n. Overview ........................................................\n4\n3\n. Media Segments ..................................................\n6\n3.1\n. Supported Media Segment Formats ............................\n6\n3.2\n. MPEG-2 Transport Streams ...................................\n7\n3.3\n. Fragmented MPEG-4 ..........................................\n7\n3.4\n. Packed Audio ...............................................\n8\n3.5\n. WebVTT .....................................................\n8\n4\n. Playlists .......................................................\n9\n4.1\n. Definition of a Playlist ..................................\n10\n4.2\n. Attribute Lists ...........................................\n11\n4.3\n. Playlist Tags .............................................\n12",
+          "token_count": 225,
+          "char_count": 1173,
+          "overlap_with_next": ". Fragmented MPEG-4 ..........................................\n7\n3.4\n. Packed Audio ...............................................\n8\n3.5\n. WebVTT .....................................................\n8\n4\n. Playlists .......................................................\n9\n4.1\n. Definition of a Playlist ..................................\n10\n4.2\n. Attribute Lists ...........................................\n11\n4.3\n. Playlist Tags .............................................\n12",
+          "overlap_token_count": 87
+        },
+        {
+          "index": 10,
+          "text": ". Fragmented MPEG-4 ..........................................\n7\n3.4\n. Packed Audio ...............................................\n8\n3.5\n. WebVTT .....................................................\n8\n4\n. Playlists .......................................................\n9\n4.1\n. Definition of a Playlist ..................................\n10\n4.2\n. Attribute Lists ...........................................\n11\n4.3\n. Playlist Tags .............................................\n12\n4.3.1\n. Basic Tags .........................................\n12\n4.3.1.1\n. EXTM3U ....................................\n12\n4.3.1.2\n. EXT-X-VERSION .............................\n12\n4.3.2\n. Media Segment Tags .................................\n13\n4.3.2.1\n. EXTINF ....................................\n13\n4.3.2.2\n. EXT-X-BYTERANGE ...........................\n14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................\n18",
+          "token_count": 262,
+          "char_count": 1065,
+          "overlap_with_next": "14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................\n18",
+          "overlap_token_count": 77
+        },
+        {
+          "index": 11,
+          "text": "14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................\n18\n4.3.2.7\n. EXT-X-DATERANGE ...........................\n18\n4.3.2.7.1. Mapping SCTE-35 into\n                                      EXT-X-DATERANGE ................\n20\n4.3.3\n. Media Playlist Tags ................................",
+          "token_count": 135,
+          "char_count": 454,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        }
+      ]
+    },
+    {
+      "chunk_size": 400,
+      "chunk_overlap": 100,
+      "num_chunks": 8,
+      "chunks": [
+        {
+          "index": 0,
+          "text": "RFC 8216 - HTTP Live Streaming\nLight\nDark\nAuto\nRFC 8216\nInformational\nTitle\nHTTP Live Streaming\nDocument\nDocument type\nRFC\n    \n    - Informational\nAugust 2017\nView errata\nReport errata\nIPR\nWas\ndraft-pantos-http-live-streaming\n(individual)\nThis RFC was published on the Independent Submission stream.\n            This RFC is\nnot endorsed by the IETF\nand has\nno formal standing\nin the\nIETF standards process\n.\nSelect version\n07\n08\n09\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\nRFC 8216\nCompare versions\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10",
+          "token_count": 312,
+          "char_count": 1013,
+          "overlap_with_next": "draft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10",
+          "overlap_token_count": 65
+        },
+        {
+          "index": 1,
+          "text": "draft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "token_count": 213,
+          "char_count": 692,
+          "overlap_with_next": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "overlap_token_count": 70
+        },
+        {
+          "index": 2,
+          "text": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01",
+          "token_count": 290,
+          "char_count": 944,
+          "overlap_with_next": "draft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01",
+          "overlap_token_count": 65
+        },
+        {
+          "index": 3,
+          "text": "draft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nSide-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.",
+          "token_count": 146,
+          "char_count": 556,
+          "overlap_with_next": "bibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.",
+          "overlap_token_count": 30
+        },
+        {
+          "index": 4,
+          "text": "bibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.\nCategory: Informational                                           W. May\nISSN: 2070-1721                                       MLB Advanced Media\n                                                             August 2017\nHTTP Live Streaming\nAbstract\n\nThis document describes a protocol for transferring unbounded streams\n   of multimedia data.  It specifies the data format of the files and\n   the actions to be taken by the server (sender) and the clients\n   (receivers) of the streams.  It describes version 7 of this protocol.\n\nStatus of This Memo\n\n   This document is not an Internet Standards Track specification; it is\n   published for informational purposes.",
+          "token_count": 152,
+          "char_count": 829,
+          "overlap_with_next": "This document describes a protocol for transferring unbounded streams\n   of multimedia data.  It specifies the data format of the files and\n   the actions to be taken by the server (sender) and the clients\n   (receivers) of the streams.  It describes version 7 of this protocol.\n\nStatus of This Memo\n\n   This document is not an Internet Standards Track specification; it is\n   published for informational purposes.",
+          "overlap_token_count": 87
+        },
+        {
+          "index": 5,
+          "text": "This document describes a protocol for transferring unbounded streams\n   of multimedia data.  It specifies the data format of the files and\n   the actions to be taken by the server (sender) and the clients\n   (receivers) of the streams.  It describes version 7 of this protocol.\n\nStatus of This Memo\n\n   This document is not an Internet Standards Track specification; it is\n   published for informational purposes.\n\n   This is a contribution to the RFC Series, independently of any other\n   RFC stream.  The RFC Editor has chosen to publish this document at\n   its discretion and makes no statement about its value for\n   implementation or deployment.  Documents approved for publication by\n   the RFC Editor are not a candidate for any level of Internet\n   Standard; see\nSection\u00a02 of RFC 7841\n.\n\n   Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.\n\n   This document is subject to\nBCP 78\nand the IETF Trust's Legal\n   Provisions Relating to IETF Documents\n   (\nhttp://trustee.ietf.org/license-info\n) in effect on the date of\n   publication of this document.  Please review these documents\n   carefully, as they describe your rights and restrictions with respect\n   to this document.",
+          "token_count": 321,
+          "char_count": 1426,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        },
+        {
+          "index": 6,
+          "text": "This document may not be modified, and derivative works of it may not\n   be created, except to format it for publication as an RFC or to\n   translate it into languages other than English.\nPantos & May                  Informational                     [Page 1]\nRFC 8216\nHTTP Live Streaming               August 2017\nTable of Contents\n1\n. Introduction to HTTP Live Streaming .............................\n4\n2\n. Overview ........................................................\n4\n3\n. Media Segments ..................................................\n6\n3.1\n. Supported Media Segment Formats ............................\n6\n3.2\n. MPEG-2 Transport Streams ...................................\n7\n3.3\n. Fragmented MPEG-4 ..........................................\n7\n3.4\n. Packed Audio ...............................................\n8\n3.5\n. WebVTT .....................................................\n8\n4\n. Playlists .......................................................\n9\n4.1\n. Definition of a Playlist ..................................\n10\n4.2\n. Attribute Lists ...........................................\n11\n4.3\n. Playlist Tags .............................................\n12\n4.3.1\n. Basic Tags .........................................\n12\n4.3.1.1\n. EXTM3U ....................................\n12\n4.3.1.2\n. EXT-X-VERSION .............................\n12\n4.3.2\n. Media Segment Tags .................................\n13\n4.3.2.1\n. EXTINF ....................................\n13\n4.3.2.2",
+          "token_count": 312,
+          "char_count": 1480,
+          "overlap_with_next": "12\n4.3.1\n. Basic Tags .........................................\n12\n4.3.1.1\n. EXTM3U ....................................\n12\n4.3.1.2\n. EXT-X-VERSION .............................\n12\n4.3.2\n. Media Segment Tags .................................\n13\n4.3.2.1\n. EXTINF ....................................\n13\n4.3.2.2",
+          "overlap_token_count": 88
+        },
+        {
+          "index": 7,
+          "text": "12\n4.3.1\n. Basic Tags .........................................\n12\n4.3.1.1\n. EXTM3U ....................................\n12\n4.3.1.2\n. EXT-X-VERSION .............................\n12\n4.3.2\n. Media Segment Tags .................................\n13\n4.3.2.1\n. EXTINF ....................................\n13\n4.3.2.2\n. EXT-X-BYTERANGE ...........................\n14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................\n18\n4.3.2.7\n. EXT-X-DATERANGE ...........................\n18\n4.3.2.7.1. Mapping SCTE-35 into\n                                      EXT-X-DATERANGE ................\n20\n4.3.3\n. Media Playlist Tags ................................",
+          "token_count": 234,
+          "char_count": 810,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        }
+      ]
+    },
+    {
+      "chunk_size": 500,
+      "chunk_overlap": 100,
+      "num_chunks": 8,
+      "chunks": [
+        {
+          "index": 0,
+          "text": "RFC 8216 - HTTP Live Streaming\nLight\nDark\nAuto\nRFC 8216\nInformational\nTitle\nHTTP Live Streaming\nDocument\nDocument type\nRFC\n    \n    - Informational\nAugust 2017\nView errata\nReport errata\nIPR\nWas\ndraft-pantos-http-live-streaming\n(individual)\nThis RFC was published on the Independent Submission stream.\n            This RFC is\nnot endorsed by the IETF\nand has\nno formal standing\nin the\nIETF standards process\n.\nSelect version\n07\n08\n09\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\nRFC 8216\nCompare versions\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03",
+          "token_count": 389,
+          "char_count": 1265,
+          "overlap_with_next": "draft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03",
+          "overlap_token_count": 65
+        },
+        {
+          "index": 1,
+          "text": "draft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "token_count": 136,
+          "char_count": 440,
+          "overlap_with_next": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "overlap_token_count": 70
+        },
+        {
+          "index": 2,
+          "text": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nSide-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug",
+          "token_count": 348,
+          "char_count": 1139,
+          "overlap_with_next": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nSide-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug",
+          "overlap_token_count": 79
+        },
+        {
+          "index": 3,
+          "text": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nSide-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.",
+          "token_count": 102,
+          "char_count": 412,
+          "overlap_with_next": "bibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.",
+          "overlap_token_count": 30
+        },
+        {
+          "index": 4,
+          "text": "bibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.\nCategory: Informational                                           W. May\nISSN: 2070-1721                                       MLB Advanced Media\n                                                             August 2017\nHTTP Live Streaming\nAbstract\n\nThis document describes a protocol for transferring unbounded streams\n   of multimedia data.  It specifies the data format of the files and\n   the actions to be taken by the server (sender) and the clients\n   (receivers) of the streams.  It describes version 7 of this protocol.\n\nStatus of This Memo\n\n   This document is not an Internet Standards Track specification; it is\n   published for informational purposes.\n\n   This is a contribution to the RFC Series, independently of any other\n   RFC stream.  The RFC Editor has chosen to publish this document at\n   its discretion and makes no statement about its value for\n   implementation or deployment.  Documents approved for publication by\n   the RFC Editor are not a candidate for any level of Internet\n   Standard; see\nSection\u00a02 of RFC 7841\n.",
+          "token_count": 236,
+          "char_count": 1210,
+          "overlap_with_next": "This is a contribution to the RFC Series, independently of any other\n   RFC stream.  The RFC Editor has chosen to publish this document at\n   its discretion and makes no statement about its value for\n   implementation or deployment.  Documents approved for publication by\n   the RFC Editor are not a candidate for any level of Internet\n   Standard; see\nSection\u00a02 of RFC 7841\n.",
+          "overlap_token_count": 83
+        },
+        {
+          "index": 5,
+          "text": "This is a contribution to the RFC Series, independently of any other\n   RFC stream.  The RFC Editor has chosen to publish this document at\n   its discretion and makes no statement about its value for\n   implementation or deployment.  Documents approved for publication by\n   the RFC Editor are not a candidate for any level of Internet\n   Standard; see\nSection\u00a02 of RFC 7841\n.\n\n   Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.\n\n   This document is subject to\nBCP 78\nand the IETF Trust's Legal\n   Provisions Relating to IETF Documents\n   (\nhttp://trustee.ietf.org/license-info\n) in effect on the date of\n   publication of this document.  Please review these documents\n   carefully, as they describe your rights and restrictions with respect\n   to this document.",
+          "token_count": 233,
+          "char_count": 1007,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        },
+        {
+          "index": 6,
+          "text": "This document may not be modified, and derivative works of it may not\n   be created, except to format it for publication as an RFC or to\n   translate it into languages other than English.\nPantos & May                  Informational                     [Page 1]\nRFC 8216\nHTTP Live Streaming               August 2017\nTable of Contents\n1\n. Introduction to HTTP Live Streaming .............................\n4\n2\n. Overview ........................................................\n4\n3\n. Media Segments ..................................................\n6\n3.1\n. Supported Media Segment Formats ............................\n6\n3.2\n. MPEG-2 Transport Streams ...................................\n7\n3.3\n. Fragmented MPEG-4 ..........................................\n7\n3.4\n. Packed Audio ...............................................\n8\n3.5\n. WebVTT .....................................................\n8\n4\n. Playlists .......................................................\n9\n4.1\n. Definition of a Playlist ..................................\n10\n4.2\n. Attribute Lists ...........................................\n11\n4.3\n. Playlist Tags .............................................\n12\n4.3.1\n. Basic Tags .........................................\n12\n4.3.1.1\n. EXTM3U ....................................\n12\n4.3.1.2\n. EXT-X-VERSION .............................\n12\n4.3.2\n. Media Segment Tags .................................\n13\n4.3.2.1\n. EXTINF ....................................\n13\n4.3.2.2\n. EXT-X-BYTERANGE ...........................\n14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................\n18",
+          "token_count": 400,
+          "char_count": 1757,
+          "overlap_with_next": "14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................\n18",
+          "overlap_token_count": 77
+        },
+        {
+          "index": 7,
+          "text": "14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................\n18\n4.3.2.7\n. EXT-X-DATERANGE ...........................\n18\n4.3.2.7.1. Mapping SCTE-35 into\n                                      EXT-X-DATERANGE ................\n20\n4.3.3\n. Media Playlist Tags ................................",
+          "token_count": 135,
+          "char_count": 454,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        }
+      ]
+    },
+    {
+      "chunk_size": 600,
+      "chunk_overlap": 100,
+      "num_chunks": 5,
+      "chunks": [
+        {
+          "index": 0,
+          "text": "RFC 8216 - HTTP Live Streaming\nLight\nDark\nAuto\nRFC 8216\nInformational\nTitle\nHTTP Live Streaming\nDocument\nDocument type\nRFC\n    \n    - Informational\nAugust 2017\nView errata\nReport errata\nIPR\nWas\ndraft-pantos-http-live-streaming\n(individual)\nThis RFC was published on the Independent Submission stream.\n            This RFC is\nnot endorsed by the IETF\nand has\nno formal standing\nin the\nIETF standards process\n.\nSelect version\n07\n08\n09\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\nRFC 8216\nCompare versions\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "token_count": 460,
+          "char_count": 1490,
+          "overlap_with_next": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "overlap_token_count": 70
+        },
+        {
+          "index": 1,
+          "text": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nSide-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.",
+          "token_count": 371,
+          "char_count": 1285,
+          "overlap_with_next": "bibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.",
+          "overlap_token_count": 30
+        },
+        {
+          "index": 2,
+          "text": "bibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.\nCategory: Informational                                           W. May\nISSN: 2070-1721                                       MLB Advanced Media\n                                                             August 2017\nHTTP Live Streaming\nAbstract\n\nThis document describes a protocol for transferring unbounded streams\n   of multimedia data.  It specifies the data format of the files and\n   the actions to be taken by the server (sender) and the clients\n   (receivers) of the streams.  It describes version 7 of this protocol.\n\nStatus of This Memo\n\n   This document is not an Internet Standards Track specification; it is\n   published for informational purposes.\n\n   This is a contribution to the RFC Series, independently of any other\n   RFC stream.  The RFC Editor has chosen to publish this document at\n   its discretion and makes no statement about its value for\n   implementation or deployment.  Documents approved for publication by\n   the RFC Editor are not a candidate for any level of Internet\n   Standard; see\nSection\u00a02 of RFC 7841\n.\n\n   Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.",
+          "token_count": 306,
+          "char_count": 1507,
+          "overlap_with_next": "Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.",
+          "overlap_token_count": 69
+        },
+        {
+          "index": 3,
+          "text": "Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.\n\n   This document is subject to\nBCP 78\nand the IETF Trust's Legal\n   Provisions Relating to IETF Documents\n   (\nhttp://trustee.ietf.org/license-info\n) in effect on the date of\n   publication of this document.  Please review these documents\n   carefully, as they describe your rights and restrictions with respect\n   to this document.",
+          "token_count": 149,
+          "char_count": 626,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        },
+        {
+          "index": 4,
+          "text": "This document may not be modified, and derivative works of it may not\n   be created, except to format it for publication as an RFC or to\n   translate it into languages other than English.\nPantos & May                  Informational                     [Page 1]\nRFC 8216\nHTTP Live Streaming               August 2017\nTable of Contents\n1\n. Introduction to HTTP Live Streaming .............................\n4\n2\n. Overview ........................................................\n4\n3\n. Media Segments ..................................................\n6\n3.1\n. Supported Media Segment Formats ............................\n6\n3.2\n. MPEG-2 Transport Streams ...................................\n7\n3.3\n. Fragmented MPEG-4 ..........................................\n7\n3.4\n. Packed Audio ...............................................\n8\n3.5\n. WebVTT .....................................................\n8\n4\n. Playlists .......................................................\n9\n4.1\n. Definition of a Playlist ..................................\n10\n4.2\n. Attribute Lists ...........................................\n11\n4.3\n. Playlist Tags .............................................\n12\n4.3.1\n. Basic Tags .........................................\n12\n4.3.1.1\n. EXTM3U ....................................\n12\n4.3.1.2\n. EXT-X-VERSION .............................\n12\n4.3.2\n. Media Segment Tags .................................\n13\n4.3.2.1\n. EXTINF ....................................\n13\n4.3.2.2\n. EXT-X-BYTERANGE ...........................\n14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................\n18\n4.3.2.7\n. EXT-X-DATERANGE ...........................\n18\n4.3.2.7.1. Mapping SCTE-35 into\n                                      EXT-X-DATERANGE ................\n20\n4.3.3\n. Media Playlist Tags ................................",
+          "token_count": 458,
+          "char_count": 1981,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        }
+      ]
+    },
+    {
+      "chunk_size": 700,
+      "chunk_overlap": 100,
+      "num_chunks": 4,
+      "chunks": [
+        {
+          "index": 0,
+          "text": "RFC 8216 - HTTP Live Streaming\nLight\nDark\nAuto\nRFC 8216\nInformational\nTitle\nHTTP Live Streaming\nDocument\nDocument type\nRFC\n    \n    - Informational\nAugust 2017\nView errata\nReport errata\nIPR\nWas\ndraft-pantos-http-live-streaming\n(individual)\nThis RFC was published on the Independent Submission stream.\n            This RFC is\nnot endorsed by the IETF\nand has\nno formal standing\nin the\nIETF standards process\n.\nSelect version\n07\n08\n09\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\nRFC 8216\nCompare versions\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "token_count": 460,
+          "char_count": 1490,
+          "overlap_with_next": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "overlap_token_count": 70
+        },
+        {
+          "index": 1,
+          "text": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nSide-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.",
+          "token_count": 371,
+          "char_count": 1285,
+          "overlap_with_next": "bibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.",
+          "overlap_token_count": 30
+        },
+        {
+          "index": 2,
+          "text": "bibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.\nCategory: Informational                                           W. May\nISSN: 2070-1721                                       MLB Advanced Media\n                                                             August 2017\nHTTP Live Streaming\nAbstract\n\nThis document describes a protocol for transferring unbounded streams\n   of multimedia data.  It specifies the data format of the files and\n   the actions to be taken by the server (sender) and the clients\n   (receivers) of the streams.  It describes version 7 of this protocol.\n\nStatus of This Memo\n\n   This document is not an Internet Standards Track specification; it is\n   published for informational purposes.\n\n   This is a contribution to the RFC Series, independently of any other\n   RFC stream.  The RFC Editor has chosen to publish this document at\n   its discretion and makes no statement about its value for\n   implementation or deployment.  Documents approved for publication by\n   the RFC Editor are not a candidate for any level of Internet\n   Standard; see\nSection\u00a02 of RFC 7841\n.\n\n   Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.\n\n   This document is subject to\nBCP 78\nand the IETF Trust's Legal\n   Provisions Relating to IETF Documents\n   (\nhttp://trustee.ietf.org/license-info\n) in effect on the date of\n   publication of this document.  Please review these documents\n   carefully, as they describe your rights and restrictions with respect\n   to this document.",
+          "token_count": 386,
+          "char_count": 1841,
+          "overlap_with_next": "This document is subject to\nBCP 78\nand the IETF Trust's Legal\n   Provisions Relating to IETF Documents\n   (\nhttp://trustee.ietf.org/license-info\n) in effect on the date of\n   publication of this document.  Please review these documents\n   carefully, as they describe your rights and restrictions with respect\n   to this document.",
+          "overlap_token_count": 79
+        },
+        {
+          "index": 3,
+          "text": "This document is subject to\nBCP 78\nand the IETF Trust's Legal\n   Provisions Relating to IETF Documents\n   (\nhttp://trustee.ietf.org/license-info\n) in effect on the date of\n   publication of this document.  Please review these documents\n   carefully, as they describe your rights and restrictions with respect\n   to this document.\n\nThis document may not be modified, and derivative works of it may not\n   be created, except to format it for publication as an RFC or to\n   translate it into languages other than English.\nPantos & May                  Informational                     [Page 1]\nRFC 8216\nHTTP Live Streaming               August 2017\nTable of Contents\n1\n. Introduction to HTTP Live Streaming .............................\n4\n2\n. Overview ........................................................\n4\n3\n. Media Segments ..................................................\n6\n3.1\n. Supported Media Segment Formats ............................\n6\n3.2\n. MPEG-2 Transport Streams ...................................\n7\n3.3\n. Fragmented MPEG-4 ..........................................\n7\n3.4\n. Packed Audio ...............................................\n8\n3.5\n. WebVTT .....................................................\n8\n4\n. Playlists .......................................................\n9\n4.1\n. Definition of a Playlist ..................................\n10\n4.2\n. Attribute Lists ...........................................\n11\n4.3\n. Playlist Tags .............................................\n12\n4.3.1\n. Basic Tags .........................................\n12\n4.3.1.1\n. EXTM3U ....................................\n12\n4.3.1.2\n. EXT-X-VERSION .............................\n12\n4.3.2\n. Media Segment Tags .................................\n13\n4.3.2.1\n. EXTINF ....................................\n13\n4.3.2.2\n. EXT-X-BYTERANGE ...........................\n14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................\n18\n4.3.2.7\n. EXT-X-DATERANGE ...........................\n18\n4.3.2.7.1. Mapping SCTE-35 into\n                                      EXT-X-DATERANGE ................\n20\n4.3.3\n. Media Playlist Tags ................................",
+          "token_count": 537,
+          "char_count": 2312,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        }
+      ]
+    },
+    {
+      "chunk_size": 800,
+      "chunk_overlap": 100,
+      "num_chunks": 4,
+      "chunks": [
+        {
+          "index": 0,
+          "text": "RFC 8216 - HTTP Live Streaming\nLight\nDark\nAuto\nRFC 8216\nInformational\nTitle\nHTTP Live Streaming\nDocument\nDocument type\nRFC\n    \n    - Informational\nAugust 2017\nView errata\nReport errata\nIPR\nWas\ndraft-pantos-http-live-streaming\n(individual)\nThis RFC was published on the Independent Submission stream.\n            This RFC is\nnot endorsed by the IETF\nand has\nno formal standing\nin the\nIETF standards process\n.\nSelect version\n07\n08\n09\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\nRFC 8216\nCompare versions\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "token_count": 460,
+          "char_count": 1490,
+          "overlap_with_next": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "overlap_token_count": 70
+        },
+        {
+          "index": 1,
+          "text": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nSide-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.",
+          "token_count": 371,
+          "char_count": 1285,
+          "overlap_with_next": "bibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.",
+          "overlap_token_count": 30
+        },
+        {
+          "index": 2,
+          "text": "bibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.\nCategory: Informational                                           W. May\nISSN: 2070-1721                                       MLB Advanced Media\n                                                             August 2017\nHTTP Live Streaming\nAbstract\n\nThis document describes a protocol for transferring unbounded streams\n   of multimedia data.  It specifies the data format of the files and\n   the actions to be taken by the server (sender) and the clients\n   (receivers) of the streams.  It describes version 7 of this protocol.\n\nStatus of This Memo\n\n   This document is not an Internet Standards Track specification; it is\n   published for informational purposes.\n\n   This is a contribution to the RFC Series, independently of any other\n   RFC stream.  The RFC Editor has chosen to publish this document at\n   its discretion and makes no statement about its value for\n   implementation or deployment.  Documents approved for publication by\n   the RFC Editor are not a candidate for any level of Internet\n   Standard; see\nSection\u00a02 of RFC 7841\n.\n\n   Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.\n\n   This document is subject to\nBCP 78\nand the IETF Trust's Legal\n   Provisions Relating to IETF Documents\n   (\nhttp://trustee.ietf.org/license-info\n) in effect on the date of\n   publication of this document.  Please review these documents\n   carefully, as they describe your rights and restrictions with respect\n   to this document.",
+          "token_count": 386,
+          "char_count": 1841,
+          "overlap_with_next": "This document is subject to\nBCP 78\nand the IETF Trust's Legal\n   Provisions Relating to IETF Documents\n   (\nhttp://trustee.ietf.org/license-info\n) in effect on the date of\n   publication of this document.  Please review these documents\n   carefully, as they describe your rights and restrictions with respect\n   to this document.",
+          "overlap_token_count": 79
+        },
+        {
+          "index": 3,
+          "text": "This document is subject to\nBCP 78\nand the IETF Trust's Legal\n   Provisions Relating to IETF Documents\n   (\nhttp://trustee.ietf.org/license-info\n) in effect on the date of\n   publication of this document.  Please review these documents\n   carefully, as they describe your rights and restrictions with respect\n   to this document.\n\nThis document may not be modified, and derivative works of it may not\n   be created, except to format it for publication as an RFC or to\n   translate it into languages other than English.\nPantos & May                  Informational                     [Page 1]\nRFC 8216\nHTTP Live Streaming               August 2017\nTable of Contents\n1\n. Introduction to HTTP Live Streaming .............................\n4\n2\n. Overview ........................................................\n4\n3\n. Media Segments ..................................................\n6\n3.1\n. Supported Media Segment Formats ............................\n6\n3.2\n. MPEG-2 Transport Streams ...................................\n7\n3.3\n. Fragmented MPEG-4 ..........................................\n7\n3.4\n. Packed Audio ...............................................\n8\n3.5\n. WebVTT .....................................................\n8\n4\n. Playlists .......................................................\n9\n4.1\n. Definition of a Playlist ..................................\n10\n4.2\n. Attribute Lists ...........................................\n11\n4.3\n. Playlist Tags .............................................\n12\n4.3.1\n. Basic Tags .........................................\n12\n4.3.1.1\n. EXTM3U ....................................\n12\n4.3.1.2\n. EXT-X-VERSION .............................\n12\n4.3.2\n. Media Segment Tags .................................\n13\n4.3.2.1\n. EXTINF ....................................\n13\n4.3.2.2\n. EXT-X-BYTERANGE ...........................\n14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................\n18\n4.3.2.7\n. EXT-X-DATERANGE ...........................\n18\n4.3.2.7.1. Mapping SCTE-35 into\n                                      EXT-X-DATERANGE ................\n20\n4.3.3\n. Media Playlist Tags ................................",
+          "token_count": 537,
+          "char_count": 2312,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        }
+      ]
+    },
+    {
+      "chunk_size": 1000,
+      "chunk_overlap": 100,
+      "num_chunks": 3,
+      "chunks": [
+        {
+          "index": 0,
+          "text": "RFC 8216 - HTTP Live Streaming\nLight\nDark\nAuto\nRFC 8216\nInformational\nTitle\nHTTP Live Streaming\nDocument\nDocument type\nRFC\n    \n    - Informational\nAugust 2017\nView errata\nReport errata\nIPR\nWas\ndraft-pantos-http-live-streaming\n(individual)\nThis RFC was published on the Independent Submission stream.\n            This RFC is\nnot endorsed by the IETF\nand has\nno formal standing\nin the\nIETF standards process\n.\nSelect version\n07\n08\n09\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\nRFC 8216\nCompare versions\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "token_count": 460,
+          "char_count": 1490,
+          "overlap_with_next": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21",
+          "overlap_token_count": 70
+        },
+        {
+          "index": 1,
+          "text": "draft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nRFC 8216\ndraft-pantos-http-live-streaming-23\ndraft-pantos-http-live-streaming-22\ndraft-pantos-http-live-streaming-21\ndraft-pantos-http-live-streaming-20\ndraft-pantos-http-live-streaming-19\ndraft-pantos-http-live-streaming-18\ndraft-pantos-http-live-streaming-17\ndraft-pantos-http-live-streaming-16\ndraft-pantos-http-live-streaming-15\ndraft-pantos-http-live-streaming-14\ndraft-pantos-http-live-streaming-13\ndraft-pantos-http-live-streaming-12\ndraft-pantos-http-live-streaming-11\ndraft-pantos-http-live-streaming-10\ndraft-pantos-http-live-streaming-09\ndraft-pantos-http-live-streaming-08\ndraft-pantos-http-live-streaming-07\ndraft-pantos-http-live-streaming-06\ndraft-pantos-http-live-streaming-05\ndraft-pantos-http-live-streaming-04\ndraft-pantos-http-live-streaming-03\ndraft-pantos-http-live-streaming-02\ndraft-pantos-http-live-streaming-01\ndraft-pantos-http-live-streaming-00\nSide-by-side\nInline\nAuthors\nRoger Pantos\n,\nWilliam May\nEmail authors\nRFC stream\nIndependent Submission\nOther formats\ntxt\nhtml\npdf\nw/errata\nbibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.\n\nbibtex\nReport a bug\nIndependent Submission                                    R. Pantos, Ed.\nRequest for Comments: 8216                                   Apple, Inc.\nCategory: Informational                                           W. May\nISSN: 2070-1721                                       MLB Advanced Media\n                                                             August 2017\nHTTP Live Streaming\nAbstract\n\nThis document describes a protocol for transferring unbounded streams\n   of multimedia data.  It specifies the data format of the files and\n   the actions to be taken by the server (sender) and the clients\n   (receivers) of the streams.  It describes version 7 of this protocol.\n\nStatus of This Memo\n\n   This document is not an Internet Standards Track specification; it is\n   published for informational purposes.",
+          "token_count": 523,
+          "char_count": 2116,
+          "overlap_with_next": "This document describes a protocol for transferring unbounded streams\n   of multimedia data.  It specifies the data format of the files and\n   the actions to be taken by the server (sender) and the clients\n   (receivers) of the streams.  It describes version 7 of this protocol.\n\nStatus of This Memo\n\n   This document is not an Internet Standards Track specification; it is\n   published for informational purposes.",
+          "overlap_token_count": 87
+        },
+        {
+          "index": 2,
+          "text": "This document describes a protocol for transferring unbounded streams\n   of multimedia data.  It specifies the data format of the files and\n   the actions to be taken by the server (sender) and the clients\n   (receivers) of the streams.  It describes version 7 of this protocol.\n\nStatus of This Memo\n\n   This document is not an Internet Standards Track specification; it is\n   published for informational purposes.\n\n   This is a contribution to the RFC Series, independently of any other\n   RFC stream.  The RFC Editor has chosen to publish this document at\n   its discretion and makes no statement about its value for\n   implementation or deployment.  Documents approved for publication by\n   the RFC Editor are not a candidate for any level of Internet\n   Standard; see\nSection\u00a02 of RFC 7841\n.\n\n   Information about the current status of this document, any errata,\n   and how to provide feedback on it may be obtained at\nhttp://www.rfc-editor.org/info/rfc8216\n.\n\nCopyright Notice\n\n   Copyright (c) 2017 IETF Trust and the persons identified as the\n   document authors.  All rights reserved.\n\n   This document is subject to\nBCP 78\nand the IETF Trust's Legal\n   Provisions Relating to IETF Documents\n   (\nhttp://trustee.ietf.org/license-info\n) in effect on the date of\n   publication of this document.  Please review these documents\n   carefully, as they describe your rights and restrictions with respect\n   to this document.\n\nThis document may not be modified, and derivative works of it may not\n   be created, except to format it for publication as an RFC or to\n   translate it into languages other than English.\nPantos & May                  Informational                     [Page 1]\nRFC 8216\nHTTP Live Streaming               August 2017\nTable of Contents\n1\n. Introduction to HTTP Live Streaming .............................\n4\n2\n. Overview ........................................................\n4\n3\n. Media Segments ..................................................\n6\n3.1\n. Supported Media Segment Formats ............................\n6\n3.2\n. MPEG-2 Transport Streams ...................................\n7\n3.3\n. Fragmented MPEG-4 ..........................................\n7\n3.4\n. Packed Audio ...............................................\n8\n3.5\n. WebVTT .....................................................\n8\n4\n. Playlists .......................................................\n9\n4.1\n. Definition of a Playlist ..................................\n10\n4.2\n. Attribute Lists ...........................................\n11\n4.3\n. Playlist Tags .............................................\n12\n4.3.1\n. Basic Tags .........................................\n12\n4.3.1.1\n. EXTM3U ....................................\n12\n4.3.1.2\n. EXT-X-VERSION .............................\n12\n4.3.2\n. Media Segment Tags .................................\n13\n4.3.2.1\n. EXTINF ....................................\n13\n4.3.2.2\n. EXT-X-BYTERANGE ...........................\n14\n4.3.2.3\n. EXT-X-DISCONTINUITY .......................\n14\n4.3.2.4\n. EXT-X-KEY .................................\n15\n4.3.2.5\n. EXT-X-MAP .................................\n17\n4.3.2.6\n. EXT-X-PROGRAM-DATE-TIME ...................\n18\n4.3.2.7\n. EXT-X-DATERANGE ...........................\n18\n4.3.2.7.1. Mapping SCTE-35 into\n                                      EXT-X-DATERANGE ................\n20\n4.3.3\n. Media Playlist Tags ................................",
+          "token_count": 779,
+          "char_count": 3409,
+          "overlap_with_next": "",
+          "overlap_token_count": 0
+        }
+      ]
+    }
+  ]
+}

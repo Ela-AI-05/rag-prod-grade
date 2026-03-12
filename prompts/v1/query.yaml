@@ -1,0 +1,13 @@
+version: "v1"
+name: "ott_rag_query"
+description: "Query template for assembling context + user question"
+
+# {context} and {question} are replaced at runtime
+query_template: |
+  Context:
+  {context}
+
+  Question: {question}
+
+# Template for formatting each retrieved chunk in the context
+chunk_template: "[{index}] Source: {source}\n{content}\n"

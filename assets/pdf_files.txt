@@ -1,0 +1,5 @@
+./assets/pdf/2308.00437v3.pdf
+./assets/pdf/cta-5003-a-final.pdf
+./assets/pdf/DRM_1.pdf
+./assets/pdf/EZDRM_Unified_Streaming_Packager_V1.pdf
+./assets/pdf/HbbTV-SPEC-01185-026-drm-guidelines-2025-06-26-for-publication.pdf
