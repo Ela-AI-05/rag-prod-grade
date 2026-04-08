@@ -22,7 +22,7 @@ from prompts import get_judge_system_message, get_judge_user_template
 # Uses a DIFFERENT model family from the generator (Qwen 2.5-7B) to avoid
 # correlated failure modes — if Qwen hallucinates a certain way, Mistral
 # from a different family is less likely to rubber-stamp it.
-JUDGE_MODEL_ID = "mistralai/Mistral-7B-Instruct-v0.3"
+JUDGE_MODEL_ID = "Qwen/Qwen2.5-7B-Instruct"
 DEFAULT_FAITHFULNESS_THRESHOLD = 0.8
 
 
