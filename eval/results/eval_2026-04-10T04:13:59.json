@@ -1,0 +1,554 @@
+{
+  "timestamp": "2026-04-10T04:13:59",
+  "thresholds": {
+    "min_faithfulness_score": 0.8,
+    "min_citation_precision": 0.7,
+    "min_citation_recall": 0.6,
+    "min_decline_accuracy": 0.85,
+    "min_answer_similarity": 0.6
+  },
+  "metrics": {
+    "faithfulness_score": 0.9511,
+    "citation_precision": 0.3704,
+    "citation_recall": 0.5556,
+    "decline_accuracy": 0.6923,
+    "answer_similarity": 0.7792
+  },
+  "summary": {
+    "total_questions": 70,
+    "evaluated": 13,
+    "answerable": 58,
+    "unanswerable": 12,
+    "true_positives": 9,
+    "true_negatives": 0,
+    "false_positives": 0,
+    "false_negatives": 4,
+    "skipped": 57
+  },
+  "per_entry": [
+    {
+      "id": "q001",
+      "question": "What kind of information can I find in the Uplynk Documentation Center?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "In the Uplynk Documentation Center, you can find a variety of information related to the platform's features and functionalities. Here is a breakdown of the types of information available:\n\n- **Soluti",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/glossary",
+        "https://docs.uplynk.com/docs/add-a-media-player-to-a-web-page",
+        "https://docs.uplynk.com/",
+        "https://docs.uplynk.com/docs/glossary"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 18.4,
+      "citation_precision": 0.333,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.788
+    },
+    {
+      "id": "q002",
+      "question": "What are the main sections of the Uplynk documentation and what topics fall under each?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 4.7
+    },
+    {
+      "id": "q003",
+      "question": "What topics are covered under the Monetize section of Uplynk?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "The Monetize section of Uplynk covers several key topics related to ad insertion and management, including:\n\n- **Third-Party Ad Servers**: Integration with third-party ad servers like Google Ad Manage",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/ads-1",
+        "https://docs.uplynk.com/docs/freewheel",
+        "https://docs.uplynk.com/docs/ads",
+        "https://docs.uplynk.com/docs/syndication-notifications"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/"
+      ],
+      "faithfulness_score": 0.81,
+      "elapsed_seconds": 9.6,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "answer_similarity": 0.644
+    },
+    {
+      "id": "q004",
+      "question": "Where can I access the Uplynk CMS and check the platform's operational status?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 4.4
+    },
+    {
+      "id": "q005",
+      "question": "Compare the Deliver and Analyze sections of Uplynk \u2014 what does each one focus on?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "The Deliver and Analyze sections of Uplynk focus on different aspects of content delivery and performance monitoring.\n\n**Deliver:**\n- **Content Ingestion and Distribution:** The Deliver section focuse",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/live-viewers",
+        "https://docs.uplynk.com/docs/multi-cdn-settings",
+        "https://docs.uplynk.com/docs/health-monitoring",
+        "https://docs.uplynk.com/docs/usage",
+        "https://docs.uplynk.com/docs/live-viewers",
+        "https://docs.uplynk.com/docs/multi-cdn-settings"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/"
+      ],
+      "faithfulness_score": 0.86,
+      "elapsed_seconds": 11.2,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "answer_similarity": 0.755
+    },
+    {
+      "id": "q006",
+      "question": "What is Adaptive Bitrate Streaming (ABR) in Uplynk?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/glossary"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 2.5
+    },
+    {
+      "id": "q007",
+      "question": "What's the difference between captions and subtitles in Uplynk?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "Captions and subtitles in Uplynk serve similar purposes but have distinct differences, particularly in terms of accessibility and localization.\n\n### Captions:\n- **Accessibility**: Captions are primari",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/captions-and-subtitles",
+        "https://docs.uplynk.com/docs/captions-and-subtitles",
+        "https://docs.uplynk.com/docs/subtitles",
+        "https://docs.uplynk.com/docs/smartplay-ingest-vod",
+        "https://docs.uplynk.com/docs/subtitles"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/glossary"
+      ],
+      "faithfulness_score": 0.89,
+      "elapsed_seconds": 11.4,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "answer_similarity": 0.647
+    },
+    {
+      "id": "q008",
+      "question": "What does Smartplay do in Uplynk?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "Smartplay in Uplynk is a platform feature that delivers server-side ad insertion and personalized streaming with 1:1 manifest creation [2][3].\n\nMore information:\n- https://docs.uplynk.com/docs/uplynk-",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/media-player",
+        "https://docs.uplynk.com/docs/uplynk-player"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/glossary"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 4.2,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "answer_similarity": 0.946
+    },
+    {
+      "id": "q009",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878cc-265cee251440a9cf664a93bc;678290bf-43dc-45dd-af60-9804db43e960)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q010",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878cd-4266599412b28ef55b144565;951b9642-ad75-403a-bd7a-9d6736f4d8a6)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q011",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878cd-6f9716963e08306c6930c97f;2c406599-5a53-42c2-a088-f0db3852e518)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q012",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878cd-187d4f81396d380942ef2270;abec91a8-e9e3-4fa9-ba0a-44585da23f9d)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q013",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878ce-3872c8840bc9999410332be3;ca3c68b2-abdc-427f-bd9b-192a42cbc644)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q014",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878ce-3b5b372f235b89320aa07c76;f348b77a-b785-4dfb-b943-107e44888119)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q015",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878cf-2787681f59f9dfe74f243731;00418b7a-6bde-4a09-8351-f32e60a16f0a)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q016",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878cf-3008fdd57d3af9f6170c01f9;34cc0665-f6af-4c22-8b05-a452aa686fa2)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q017",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878cf-4ddd0ef661ace53b0763292d;ac4da735-125f-40ee-9e4c-666449fce84a)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q018",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878d0-031efa252495c0d53c1f67b4;5089a9fa-e0fc-4b8f-a6cb-a6f98dd810d6)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q019",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878d0-385785502f63f86d5b70b470;3bd0708e-f57d-4c1f-b9aa-50bf8d3e226b)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q020",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878d0-6d94d3c770a20a5f73baa859;20eba4fd-d4b8-40ce-ade0-1a1dacec38df)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q021",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878d1-581314b8528df691245106a8;27b150ed-55d4-4e87-8d9d-8a77b050f378)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q022",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878d1-5379160e251f0afc750074cf;3c940cc5-46b6-490a-9664-e23e67806722)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q023",
+      "question": "Why is using a workspace ID recommended over an email for the Live Slicer username setting?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "Using a workspace ID is recommended over an email for the Live Slicer username setting because a workspace ID is immutable, whereas user names and email addresses may change over time [1][2].\n\n- **Wor",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/slicer-configuration-settings",
+        "https://docs.uplynk.com/docs/on-prem-slicer"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/on-prem-slicer"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 5.9,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.766
+    },
+    {
+      "id": "q024",
+      "question": "How do I enable real-time audio loudness normalization on the Live Slicer, and what standard does it follow?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "To enable real-time audio loudness normalization on the Live Slicer, you should use the `enable_loudnorm` and `target_loudness` parameters. These parameters implement loudness normalization according ",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/on-prem-slicer",
+        "https://docs.uplynk.com/docs/on-prem-slicer",
+        "https://docs.uplynk.com/docs/on-prem-slicer"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/on-prem-slicer"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 6.7,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.766
+    },
+    {
+      "id": "q025",
+      "question": "How does the Live Slicer handle SCTE 35/104 signal processing by default, and how can I customize it?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "The Live Slicer handles SCTE 35/104 signal processing by default through a baseline plugin that converts SCTE 104 to SCTE 35 and then applies SCTE 35 signal processing to it. This allows the Live Slic",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/on-prem-slicer",
+        "https://docs.uplynk.com/docs/scte-plugins",
+        "https://docs.uplynk.com/docs/scte-plugins",
+        "https://docs.uplynk.com/docs/on-prem-slicer"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/on-prem-slicer"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 8.8,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.888
+    },
+    {
+      "id": "q026",
+      "question": "What is Cloud Slicer Live and why would I use it instead of an on-premise Live Slicer?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/cloud-slicer-live"
+      ],
+      "faithfulness_score": 0.67,
+      "elapsed_seconds": 7.2
+    },
+    {
+      "id": "q027",
+      "question": "What are the SRT Push and Pull modes in Cloud Slicer Live, and can I change the mode after creation?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "SRT Push and Pull modes in Cloud Slicer Live are two different ways to configure how the slicer interacts with the SRT (Secure Reliable Transport) protocol:\n\n- **SRT Push Mode**: This mode creates a s",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/cloud-slicer-live",
+        "https://docs.uplynk.com/docs/cloud-slicer-live",
+        "https://docs.uplynk.com/docs/cloud-slicer-live"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/cloud-slicer-live"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 7.2,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.813
+    },
+    {
+      "id": "q028",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878f9-16baf1bd6492c05806329108;3b3097f4-9900-4023-a0cc-a018ad7fb525)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q029",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878f9-0ac10ac058707b1f21730833;c64dfb37-b2b3-49e1-94e0-857760884cb7)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q030",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878f9-4642fec92cd022606c32e81a;cc134953-d915-4301-a514-66f7b5eaf978)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q031",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fa-0e0c33dc4a81cb6c232f26cc;eb1ba2ea-8a0d-499d-b97f-3a1ca7fd3cbb)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q032",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fa-48ad85321c553d0b66aa3238;551a27df-1cbb-45d9-a885-b7aaea3e3c45)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q033",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fa-75411f9a240c71017044392e;e30377bd-1661-488d-b298-8230e8f2de72)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q034",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fb-440d4b5822b041f570ce1530;7a90607c-2ac2-4285-9443-ee6d6a0c6f67)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q035",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fb-6c190eee3d45d1d65680d62e;8199d334-9573-4be0-b6d6-e5b7dfc0e9c7)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q036",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fb-6afcf65b033b34103ab573ff;c71938dd-b505-42fb-885d-fcb2cb50c9f9)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q037",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fc-7a4be556021aec7f52d6b9a5;de5b9eb9-5fd1-4a3c-ae06-22ab70e3a928)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q038",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fc-51c79ed116d540627ee7933d;da841739-fb87-463c-afb7-8b5054730d80)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q039",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fc-3cee789929eecf3730eba6f6;755787f9-b326-4375-812b-38de6a6ea699)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q040",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fd-2678b53f431965611f6dee09;8e258a5f-2432-4f5e-b54c-b79dae94603a)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q041",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fd-3c5ba2fc26e236e80b40e611;aa67e053-b828-47c6-8c91-bc34be25844a)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q042",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fd-692d347078b956724c12238a;9ce92976-bcff-44c0-bf38-31a398504d5c)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q043",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fe-0ef9b7005c3df6fe52fa6f90;23905a76-65a3-4693-8d03-c93180cc295c)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q044",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fe-503bf1b17858fb8e16a9a749;f451ba0c-5a2d-4cbe-a2f9-a966d213f5dd)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q045",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878fe-666d6a851dcd9f84757328c2;889b38c9-ce8b-431b-a805-072da257b24e)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q046",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878ff-22ddfb1b30584e36268c5cce;2191f65a-22d9-4d43-984e-b8a778dedb58)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q047",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878ff-2e5e6b4f1a03f2e013a2b608;1b503a9e-eb8e-40db-99c3-3e0e5836416b)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q048",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d878ff-3e6644cb7f0a19944f5c331e;beacaae1-f7c5-42b7-a17f-261663269c54)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q049",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87900-762565134d07ac122c86c101;406a28d7-414c-442d-976c-a455661f3439)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q050",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87900-1a677dcf014acd7a542bc63c;d88a5432-602d-4413-bd34-647870e4e956)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q051",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87901-532ec5317f9d46355b38e8f7;1fe5c235-89d6-4cb5-8c33-622a0cbc8232)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q052",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87901-0b19af972ebf8d756394c564;f1cdec4f-963e-4924-98fa-75d91601df92)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q053",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87901-2801612962fb21143df5cff2;bddad719-a465-461c-a99c-03505bcae2c2)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q054",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87902-65a9f523289884f7256c5f72;f281188d-2c49-49c3-a8f2-1ef6ad0c9b2d)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q055",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87902-25d28e9a53868b733d552587;a4f212ea-30bc-4bc4-8b48-23eaf53b0414)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q056",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87902-6edf72f106e1475e33a1f174;4e5ffb99-064a-4ca7-8109-fdc4b9ffabde)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q057",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87903-0622a8274fa5f1c546d1a415;2dd69466-4a6c-4150-96f1-c0654d92aad1)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q058",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87903-14b756ef2440c1c2051ff669;ba289f54-63d4-412e-a62c-9a1006fda1cd)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_01",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87903-04fa91f232f9346b3467ab6c;59564d27-0c1b-4049-8446-3a46a160b9c5)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_02",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87904-26f35d6161a7347e14406351;27a41fb9-ba87-4553-84c6-f27856ba5f58)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_03",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87904-209ac122237dedad1754165f;f76e9e61-efb0-43b1-8122-92ff7dea448e)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_04",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87904-50daa9116e77208b19a6efd8;e7ae1c3a-fdc2-4288-99d0-3dfad273dd3a)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_05",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87905-5742b2fe0b10f02c6b91999b;164690cc-89a8-41e5-bea8-50e0e988d855)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_06",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87905-58792d266b9410c4109c8871;ee6d4717-ccee-4638-ad18-0a03544fc4bd)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_07",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87905-40acf3c10c76d7b84471dd61;a646496d-1246-4e79-90ad-83339c1ea29b)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_08",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87906-4cc92b4477d90e1a7730f6db;dee0d56a-2288-4468-a2e5-30eca84048d1)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_09",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87906-18f4d8f73c71d59854cc063a;6b4eece3-3168-4e27-8bc4-2791642e7b97)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_10",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87906-36e261d32777ae4e774f369c;df16a045-d264-4a1b-aa28-6c6938e265f2)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_11",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87907-44e9451e5e76778f3f996cad;b9239cd6-7165-49f8-8361-adac10cf1877)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_12",
+      "error": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-69d87907-6ca0b94256abea594687816d;0d8d8980-c77d-4b77-93ac-7cd93832c775)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nYou have depleted your monthly included credits. Purchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get 20x more included usage.",
+      "skipped": true
+    }
+  ],
+  "total_elapsed_seconds": 132.6
+}

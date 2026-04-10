@@ -14,7 +14,9 @@ import re
 
 from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_huggingface import HuggingFaceEndpoint, ChatHuggingFace
+from langchain_openai import ChatOpenAI
 
+from config import LLM_PROVIDER, OPENROUTER_MODEL_ID, OPENROUTER_BASE_URL
 from prompts import get_judge_system_message, get_judge_user_template
 
 
@@ -39,11 +41,20 @@ def _format_chunks_for_judge(chunks) -> str:
 
 def _build_judge_model():
     """Construct the judge LLM — separate instance from the generator."""
+    if LLM_PROVIDER == "openrouter":
+        return ChatOpenAI(
+            model=OPENROUTER_MODEL_ID,
+            openai_api_key=os.getenv("OPENROUTER_API_KEY"),
+            openai_api_base=OPENROUTER_BASE_URL,
+            max_tokens=1024,
+            temperature=0.01,
+        )
+
     endpoint = HuggingFaceEndpoint(
         repo_id=JUDGE_MODEL_ID,
         huggingfacehub_api_token=os.getenv("HUGGINGFACEHUB_API_TOKEN"),
-        max_new_tokens=1024,   # Judge output can be lengthy (per-claim verdicts)
-        temperature=0.01,      # Near-deterministic for consistent evaluation
+        max_new_tokens=1024,
+        temperature=0.01,
         top_p=0.1,
         repetition_penalty=1.1,
     )

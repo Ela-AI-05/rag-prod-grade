@@ -2,11 +2,18 @@ import os
 
 from langchain_core.messages import BaseMessage
 from langchain_huggingface import HuggingFaceEndpoint, ChatHuggingFace
+from langchain_openai import ChatOpenAI
 
-from config import GENERATOR_MODEL_ID, langfuse_handler
+from config import (
+    GENERATOR_MODEL_ID,
+    LLM_PROVIDER,
+    OPENROUTER_MODEL_ID,
+    OPENROUTER_BASE_URL,
+    langfuse_handler,
+)
 
 
-def build_chat_model(
+def _build_huggingface_model(
     model_id: str = GENERATOR_MODEL_ID,
     max_new_tokens: int = 1024,
     top_k: int = 5,
@@ -27,14 +34,39 @@ def build_chat_model(
     return ChatHuggingFace(llm=llm)
 
 
+def _build_openrouter_model(
+    model_id: str = OPENROUTER_MODEL_ID,
+    max_new_tokens: int = 1024,
+    temperature: float = 0.01,
+) -> ChatOpenAI:
+    """Build a ChatOpenAI instance pointed at OpenRouter."""
+    return ChatOpenAI(
+        model=model_id,
+        openai_api_key=os.getenv("OPENROUTER_API_KEY"),
+        openai_api_base=OPENROUTER_BASE_URL,
+        max_tokens=max_new_tokens,
+        temperature=temperature,
+    )
+
+
 def generate(
     messages: list[BaseMessage],
-    model_id: str = GENERATOR_MODEL_ID,
+    model_id: str | None = None,
     max_new_tokens: int = 1024,
     use_langfuse: bool = True,
 ) -> str:
     """Invoke the LLM and return the response content as a string."""
-    chat = build_chat_model(model_id=model_id, max_new_tokens=max_new_tokens)
+    if LLM_PROVIDER == "openrouter":
+        chat = _build_openrouter_model(
+            model_id=model_id or OPENROUTER_MODEL_ID,
+            max_new_tokens=max_new_tokens,
+        )
+    else:
+        chat = _build_huggingface_model(
+            model_id=model_id or GENERATOR_MODEL_ID,
+            max_new_tokens=max_new_tokens,
+        )
+
     config = {}
     if use_langfuse:
         config["callbacks"] = [langfuse_handler]

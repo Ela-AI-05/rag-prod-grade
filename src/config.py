@@ -19,6 +19,10 @@ FAITHFULNESS_THRESHOLD = 0.8
 GENERATOR_MODEL_ID = "Qwen/Qwen2.5-7B-Instruct"
 CROSS_ENCODER_MODEL_ID = "cross-encoder/ms-marco-MiniLM-L6-v2"
 
+LLM_PROVIDER = os.getenv("LLM_PROVIDER", "huggingface")  # "huggingface" | "openrouter"
+OPENROUTER_MODEL_ID = os.getenv("OPENROUTER_MODEL_ID", "qwen/qwen-2.5-7b-instruct")
+OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
+
 PARENT_CHUNK_SIZE = 2000
 PARENT_CHUNK_OVERLAP = 200
 CHILD_CHUNK_SIZE = 500
