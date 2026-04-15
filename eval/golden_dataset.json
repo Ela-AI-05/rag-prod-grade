@@ -2,9 +2,9 @@
   {
     "id": "q001",
     "question": "What kind of information can I find in the Uplynk Documentation Center?",
-    "expected_answer": "The Uplynk Documentation Center provides clear guides, helpful best practices, and technical insights to streamline your workflows, including information about setting up Linear Channels, configuring media players, and diving into Advanced Analytics.",
-    "expected_sources": ["https://docs.uplynk.com/"],
-    "evidence": "Welcome to Uplynk's documentation. You'll find clear guides, helpful best practices, and technical insights to streamline your workflows. Find information about setting up Linear Channels, configuring media players, or diving into Advanced Analytics.",
+    "expected_answer": "The Uplynk Documentation Center contains comprehensive information covering the entire video streaming workflow, including both conceptual guides and API references. This includes: API Suite (detailed references categorized by General, Acquire, Manage, Monetize, Deliver, and Analyze), Asset Management (guides on managing VOD content, Virtual Linear Playlists, reprocessing, boundaries, subtitles, and audio tracks), Live Channels & Slicing (configuring Live Slicers, scheduling, failovers, and syndication), Content Protection (Studio DRM, Apple FairPlay, Google Widevine, Microsoft PlayReady, geoblocking, and blackout rules), Media Player (instructions for using and embedding the HTML5 Uplynk Player), Clipping (APIs and guides for managing clips), Support & Status (24/7 customer support and real-time network status), and a Glossary of streaming terminology.",
+    "expected_sources": ["https://docs.uplynk.com/reference/getting-started", "https://docs.uplynk.com/docs/assets", "https://docs.uplynk.com/docs/content-protection", "https://docs.uplynk.com/docs/glossary"],
+    "evidence": "API Suite: Detailed references categorized by core functions: General (authentication), Acquire (ingestion/slicing), Manage (assets/channels), Monetize (ads/syndication), Deliver (playback), and Analyze (statistics). Asset Management: Guides on managing VOD content, creating Virtual Linear Playlists, reprocessing assets for ad breaks, setting boundaries, and managing subtitles or audio tracks. Live Channels & Slicing: Information on configuring Live Slicers, scheduling live channel entries, managing failovers, and setting up syndication publishing. Content Protection: Details on securing streams using Studio DRM, Apple FairPlay, Google Widevine, Microsoft PlayReady, geoblocking, and blackout rules. Media Player: Instructions for using and embedding the HTML5 Uplynk Player. Clipping: APIs and guides for creating and managing draft clips and video clips. Support & Status: Instructions on contacting 24/7 customer support, reporting incidents, and monitoring real-time network status. Glossary: A reference for terminology used across the streaming ecosystem and Uplynk's platform.",
     "answerable": true,
     "category": "general",
     "difficulty": "easy"
@@ -12,9 +12,9 @@
   {
     "id": "q002",
     "question": "What are the main sections of the Uplynk documentation and what topics fall under each?",
-    "expected_answer": "The documentation has six main sections: Welcome (Glossary, Customer Support, Account Management), Acquire (Encoding Profiles, Captions and Subtitles, VOD), Manage (Assets, Channels, Live Events), Monetize (Ads, Syndication), Deliver (Playback URLs, Media Player, Multi CDN Settings), and Analyze (Reports, Log File Delivery, Ad Log File Delivery).",
-    "expected_sources": ["https://docs.uplynk.com/"],
-    "evidence": "Welcome: Glossary, Customer Support, Account Management. Acquire: Encoding Profiles, Captions and Subtitles, VOD. Manage: Assets, Channels, Live Events. Monetize: Ads, Syndication. Deliver: Playback URLs, Media Player, Multi CDN Settings. Analyze: Reports, Log File Delivery, Ad Log File Delivery.",
+    "expected_answer": "The Uplynk platform is organized into core functional API categories and feature-specific sections. Core API Categories: General (authentication, user management, API key administration), Acquire (Live and Cloud Slicers, SmartPlay Ingest, Live Slicer Failover, Studio DRM configuration), Manage (VOD assets, live channels, channel scheduling, virtual linear playlists, clipping profiles, blackout rules), Monetize (ad settings, ad server debugging, syndication publishing, clip management), Deliver (Preplay for playback URLs, Ping for player tracking and ad integration, Token verification), Analyze (live and VOD streaming statistics, DRM stats, ad statistics). Key Feature Sections: Assets (content management, asset reprocessing, playback boundaries, subtitles, audio tracks, MP4 exports), Channels (live channel creation, Live Slicer API automation, schedule entries, syndication targets), Content Protection (Studio DRM, Apple FairPlay, Google Widevine, Microsoft PlayReady, geoblocking, blackouts), SmartPlay Ingest (ingesting pre-encoded VOD or live content, multi-bitrate HLS manifests, SSAI), and Glossary (streaming terminology reference).",
+    "expected_sources": ["https://docs.uplynk.com/docs/assets", "https://docs.uplynk.com/docs/channels"],
+    "evidence": "Core API Categories: General (authentication, user management), Acquire (Live and Cloud Slicers, SmartPlay Ingest, Live Slicer Failover, Studio DRM), Manage (VOD assets, live channels, channel scheduling, virtual linear playlists, clipping profiles, blackout rules), Monetize (ad settings, ad server debugging, syndication, clip management), Deliver (Preplay, Ping, Token verification), Analyze (live/VOD streaming statistics, DRM stats, ad statistics). Key Feature Sections: Assets (content management, reprocessing, boundaries, subtitles, audio tracks, MP4 exports), Channels (live channel creation, Live Slicer API, schedule entries, syndication targets), Content Protection (Studio DRM, FairPlay, Widevine, PlayReady, geoblocking, blackouts), SmartPlay Ingest (pre-encoded VOD/live content, multi-bitrate HLS manifests, SSAI), Glossary (streaming terminology).",
     "answerable": true,
     "category": "general",
     "difficulty": "medium"
@@ -22,9 +22,9 @@
   {
     "id": "q003",
     "question": "What topics are covered under the Monetize section of Uplynk?",
-    "expected_answer": "The Monetize section covers Ads and Syndication.",
-    "expected_sources": ["https://docs.uplynk.com/"],
-    "evidence": "Monetize: Ads, Syndication",
+    "expected_answer": "The Monetize section covers revenue generation and content reach expansion, including: Ads (integrating pre-roll, mid-roll, and post-roll ads into live streams and VOD, configuring third-party ad servers like Google Ad Manager and FreeWheel, managing ad breaks and ad-specific metadata), Prebid (enabling real-time bidding for multiple demand partners to compete on ad inventory), Ad Debugging/Ad Inspector (tools to verify ad requests and responses, troubleshoot errors in near real-time), Ad Analytics (reporting on ad impressions, fill rates, completion rates, and ad timeouts), Syndication (publishing live channels, virtual linear channels, and live events to external platforms like YouTube, Facebook, Twitch, and Pluto TV via RTMP, SRT, Zixi, HLS with SCTE-35 ad signaling), and Clip & Draft Clip (APIs to create and manage video clips for distribution and monetization).",
+    "expected_sources": ["https://docs.uplynk.com/docs/ads", "https://docs.uplynk.com/docs/channels"],
+    "evidence": "Monetize section topics: Ads (pre-roll, mid-roll, post-roll ads for live and VOD, third-party ad servers like Google Ad Manager and FreeWheel, ad breaks, ad metadata), Prebid (real-time bidding, multiple demand partners competing on ad inventory), Ad Debugging/Ad Inspector (ad job information, ad request/response verification, near real-time troubleshooting), Ad Analytics (Ad Delivery and Errors Summary reports, impressions, fill rates, completion rates, timeouts), Syndication (publishing to YouTube, Facebook, Twitch, Pluto TV via RTMP, SRT, Zixi, HLS with SCTE-35 ad signaling), Clip & Draft Clip (creating and managing video clips).",
     "answerable": true,
     "category": "monetize",
     "difficulty": "easy"
@@ -32,9 +32,9 @@
   {
     "id": "q004",
     "question": "Where can I access the Uplynk CMS and check the platform's operational status?",
-    "expected_answer": "The Uplynk CMS is accessible at cms.uplynk.com, and the platform's operational status can be checked at status.uplynk.com. Additionally, the solutions portal is available at solutions.uplynk.com.",
-    "expected_sources": ["https://docs.uplynk.com/"],
-    "evidence": "Uplynk: https://cms.uplynk.com. Solutions: https://solutions.uplynk.com/. Status Page: https://status.uplynk.com/",
+    "expected_answer": "The Uplynk CMS is accessible at https://cms.uplynk.com/ where you can log in to manage your content and analytics. The platform's operational status, including real-time network status, updates on high-priority incidents, impacting issues, and maintenance, can be checked at https://status.uplynk.com/.",
+    "expected_sources": ["https://docs.uplynk.com/docs/customer-support", "https://docs.uplynk.com/docs/assets"],
+    "evidence": "Uplynk CMS: Log in to manage content and analytics at https://cms.uplynk.com/. Operational Status: View real-time network status, including updates on high-priority incidents, impacting issues, and maintenance, at https://status.uplynk.com/.",
     "answerable": true,
     "category": "general",
     "difficulty": "easy"
@@ -42,9 +42,9 @@
   {
     "id": "q005",
     "question": "Compare the Deliver and Analyze sections of Uplynk — what does each one focus on?",
-    "expected_answer": "The Deliver section focuses on content distribution topics such as Playback URLs, Media Player, and Multi CDN Settings. The Analyze section focuses on monitoring and data insights including Reports, Log File Delivery, and Ad Log File Delivery. In essence, Deliver covers getting content to viewers while Analyze covers understanding what happened during playback.",
-    "expected_sources": ["https://docs.uplynk.com/"],
-    "evidence": "Deliver: Playback URLs, Media Player, Multi CDN Settings, View More. Analyze: Reports, Log File Delivery, Ad Log File Delivery.",
+    "expected_answer": "The Deliver and Analyze sections serve two distinct but complementary stages: execution versus monitoring. Deliver focuses on content distribution and playback — generating playback URLs, verifying security, and tracking active player events. Key APIs include Preplay (retrieves playback URLs and pre-playback ad break info), Token (verifies security tokens against playback URLs), Ping (tracks player time, playhead updates, and triggered events, also used for VAST/VPAID ad integration), and Asset Info (retrieves metadata about the currently playing asset). Analyze focuses on performance monitoring and insights — gathering statistics, monitoring system performance, and evaluating audience engagement and ad delivery. Key APIs and reports include Streaming Statistics (live and VOD performance metrics), Ads Statistics (impressions, fill rates, errors), DRM Statistics (DRM license usage and performance), and Asset Analytics (hours watched, playback by country/platform, inventory breakdowns). In short, Deliver provides tools to securely stream video to end-users, while Analyze provides data to measure how successfully content and ads performed.",
+    "expected_sources": ["https://docs.uplynk.com/docs/ads-1", "https://docs.uplynk.com/docs/assets"],
+    "evidence": "Deliver: Content Distribution and Playback. Key APIs: Preplay (retrieves playback URLs for live channels and pre-playback ad break information), Token (verifies security tokens against playback URLs), Ping (tracks player time, playhead updates, triggered events, VAST/VPAID ad integration), Asset Info (retrieves metadata about currently playing asset). Analyze: Performance Monitoring and Insights. Key APIs/Reports: Streaming Statistics (latest metrics for live channels/events and VOD), Ads Statistics (impressions, fill rates, errors), DRM Statistics (DRM license usage and performance), Asset Analytics (hours watched, playback by country/platform, inventory breakdowns).",
     "answerable": true,
     "category": "general",
     "difficulty": "medium"
@@ -52,9 +52,9 @@
   {
     "id": "q006",
     "question": "What is Adaptive Bitrate Streaming (ABR) in Uplynk?",
-    "expected_answer": "ABR (Adaptive Bitrate Streaming) is a technique that switches between rays (qualities) based on available bandwidth and network performance.",
-    "expected_sources": ["https://docs.uplynk.com/docs/glossary"],
-    "evidence": "ABR (Adaptive Bitrate Streaming) - A technique that switches between rays (qualities) based on available bandwidth and network performance.",
+    "expected_answer": "In Uplynk, Adaptive Bitrate Streaming (ABR) is a technique that dynamically switches between different video qualities — referred to as 'rays' — based on a viewer's available bandwidth and network performance. A video is encoded into multiple versions at specific resolutions and bitrates, creating an adaptive bitrate ladder where each version is called a 'ray.' Uplynk's streaming service decodes, encodes, and packages sliced media into an adaptive bitrate format. A manifest or playlist file (such as M3U8 for HLS or MPD for MPEG-DASH) lists the available segments for ABR playback. Uplynk supports ABR playback using both HLS and MPEG-DASH streaming protocols, ensuring viewers receive the best possible video quality with minimal buffering as the media player automatically adjusts stream quality based on real-time internet connection.",
+    "expected_sources": ["https://docs.uplynk.com/docs/glossary", "https://docs.uplynk.com/docs/live"],
+    "evidence": "ABR (Adaptive Bitrate Streaming) - A technique that switches between rays (qualities) based on available bandwidth and network performance. Ray - A version of the video at a specific resolution and bitrate in an adaptive bitrate ladder. Manifest/Playlist/Index File - File that lists segments for ABR playback (e.g., M3U8 or MPD). Uplynk supports ABR playback using both HLS and MPEG-DASH streaming protocols.",
     "answerable": true,
     "category": "general",
     "difficulty": "easy"
@@ -62,9 +62,9 @@
   {
     "id": "q007",
     "question": "What's the difference between captions and subtitles in Uplynk?",
-    "expected_answer": "Captions are text derived from speech or sounds in a video, typically used for accessibility or compliance, following the CEA-608 standard which limits captions to 6 rows, 32 characters per line, and a restricted data rate. Subtitles are translated text synchronized with spoken dialogue, primarily for localization, following the WebVTT standard which supports flexible styling and placement with fewer restrictions than captions.",
-    "expected_sources": ["https://docs.uplynk.com/docs/glossary"],
-    "evidence": "Caption - Text derived from speech or sounds in a video, typically used for accessibility or compliance. Follows the CEA-608 standard, which limits captions to 6 rows, 32 characters per line, and a restricted data rate. Subtitle - Translated text synchronized with spoken dialogue, primarily for localization. Follows the WebVTT standard, which supports flexible styling and placement, with fewer restrictions than captions.",
+    "expected_answer": "In Uplynk, the main differences between captions and subtitles revolve around use cases, standards, and technical restrictions. Subtitles are primarily for localization (translated text synchronized with spoken dialogue), follow the WebVTT standard, offer flexible styling and screen placement, support multiple additional language tracks, and provide full Unicode character support. Captions are typically for accessibility (e.g., closed captions for the deaf or hard of hearing), utilize CEA-608 or CEA-708 standards, and are much more restrictive — CEA-608 supports only up to 4 channels (cc1-cc4), has limited support for non-Latin characters, and is restricted to a grid of 32 columns and 15 rows without auto-wrap. Uplynk bridges the gap by allowing conversion of various caption formats (embedded plain text like SRT, TTML, and SCC) into WebVTT subtitles to take advantage of its flexibility and broader device support.",
+    "expected_sources": ["https://docs.uplynk.com/docs/captions-and-subtitles", "https://docs.uplynk.com/docs/subtitles"],
+    "evidence": "Subtitles: Primarily for localization, follow WebVTT standard, flexible styling and placement, full Unicode character support, multiple language tracks. Captions: Typically for accessibility, use CEA-608/708 standards, CEA-608 supports up to 4 channels (cc1-cc4), limited non-Latin character support, restricted to 32 columns and 15 rows, no auto-wrap. Uplynk converts various caption formats (SRT, TTML, SCC) to WebVTT for flexibility and broader device support.",
     "answerable": true,
     "category": "general",
     "difficulty": "medium"
@@ -72,9 +72,9 @@
   {
     "id": "q008",
     "question": "What does Smartplay do in Uplynk?",
-    "expected_answer": "Smartplay is Uplynk's platform feature that delivers server-side ad insertion and personalized streaming with 1:1 manifest creation.",
-    "expected_sources": ["https://docs.uplynk.com/docs/glossary"],
-    "evidence": "Smartplay - Uplynk's platform feature that delivers server-side ad insertion and personalized streaming with 1:1 manifest creation.",
+    "expected_answer": "Smartplay is Uplynk's advanced playback and manifest engine that delivers personalized streaming and Server-Side Ad Insertion (SSAI) through 1:1 manifest creation. It manages each user's playback session independently at scale, giving every viewer their own uniquely created manifest. This enables targeted ads to be seamlessly spliced into the playback stream for each viewer, maximizing ad revenue. Smartplay also handles regional blackouts, alternate content services, AES encryption key issuance in manifests for secure HLS playback, dynamic protocol matching to viewer devices, selective bitrate capabilities, latency control, DVR timing references, multi-CDN delivery support, and automatic slate insertion to keep streams continuous when content or ads are unavailable.",
+    "expected_sources": ["https://docs.uplynk.com/docs/smartplay-ingest", "https://docs.uplynk.com/docs/glossary"],
+    "evidence": "Smartplay - Uplynk's platform feature that delivers server-side ad insertion and personalized streaming with 1:1 manifest creation. Each viewer receives their own uniquely created manifest. The manifest engine handles regional blackouts, alternate content services, streaming protocols matched to device, selective bitrate capabilities, DVR timing references, controls latency, dynamic manifest markers, multi-CDN support, logging, and slate insertion to keep streams continuous. Allows Smartplay to issue AES keys in the manifest for HLS playback.",
     "answerable": true,
     "category": "monetize",
     "difficulty": "easy"
@@ -82,9 +82,9 @@
   {
     "id": "q009",
     "question": "What is CMAF and how does it help with streaming across different protocols?",
-    "expected_answer": "CMAF (Common Media Application Format) is a packaging standard based on fragmented MP4 that allows the same media segments to be used across both HLS and MPEG-DASH, eliminating the need to package content separately for each protocol.",
-    "expected_sources": ["https://docs.uplynk.com/docs/glossary"],
-    "evidence": "CMAF (Common Media Application Format) - A packaging standard based on fragmented MP4 that allows the same media segments to be used across HLS and MPEG-DASH.",
+    "expected_answer": "CMAF (Common Media Application Format) is a packaging standard based on fragmented MP4 (fMP4). It helps with streaming across different protocols by allowing the same media segments to be used across both Apple HLS and MPEG-DASH. Traditionally, HLS and MPEG-DASH required different file formats for their media segments, meaning content had to be duplicated and stored twice to support all devices. With CMAF, you only need to encode and store a single set of media fragments, which can be referenced by both HLS and DASH manifests. Additionally, because CMAF utilizes fragmented MP4, it supports low latency streaming, Digital Rights Management (DRM), and efficient ad insertion. Overall, CMAF simplifies the streaming workflow and reduces storage costs by unifying the underlying media files needed to deliver content to a wide variety of media players and devices.",
+    "expected_sources": ["https://docs.uplynk.com/docs/cmcd-statistics", "https://docs.uplynk.com/docs/glossary"],
+    "evidence": "CMAF (Common Media Application Format) - A packaging standard based on fragmented MP4 that allows the same media segments to be used across HLS and MPEG-DASH. fMP4 (Fragmented MP4) - A streaming format that splits MP4 files into small fragments. Used by CMAF and supports low latency, DRM, and efficient ad insertion.",
     "answerable": true,
     "category": "deliver",
     "difficulty": "medium"
@@ -92,9 +92,9 @@
   {
     "id": "q010",
     "question": "How do the different ad-related concepts — DAI, SSAI, VAST/VMAP, and Ad Decision Server — work together in a streaming platform like Uplynk?",
-    "expected_answer": "The Ad Decision Server (ADS) determines which ads to insert based on rules, targeting, and bids. Dynamic Ad Insertion (DAI) inserts ads at playback time from external sources such as FreeWheel or GAM. Server-Side Ad Insertion (SSAI) injects ads on the server side for seamless playback and reduced ad-blocking. VAST and VMAP are industry standards that define ad creatives and ad break structure, providing the format through which ad information is communicated between these systems.",
-    "expected_sources": ["https://docs.uplynk.com/docs/glossary"],
-    "evidence": "Ad Decision Server (ADS) - Server that determines which ads to insert based on rules, targeting, and bids. Dynamic Ad Insertion (DAI) - Ads inserted at playback time from external sources such as FreeWheel or GAM. SSAI (Server-Side Ad Insertion) - Server-injected ads that deliver seamless playback experiences and reduce ad-blocking. VAST / VMAP - Industry standards for defining ad creatives and ad break structure.",
+    "expected_answer": "These concepts work together to form Uplynk's seamless monetization workflow. DAI (Dynamic Ad Insertion) is the overarching process — instead of hardcoding ads into a video file, DAI allows ads to be dynamically requested and inserted at the exact moment of playback, ensuring relevance to the specific viewer. When Uplynk detects an upcoming ad break in a live stream or initiates a VOD playback session, it sends a request to an Ad Decision Server (ADS) such as Google Ad Manager or FreeWheel. The ADS evaluates targeting rules, inventory, and bids to decide which ads to show. The ADS communicates its decision back to Uplynk using VAST/VMAP — industry-standard XML formats where VMAP defines ad break structure (timing and placement) and VAST provides the actual ad creatives (media files) and tracking URLs (beacons). Once Uplynk receives the VAST/VMAP response, its Smartplay engine uses SSAI (Server-Side Ad Insertion) to stitch the ad media directly into the viewer's personalized 1:1 manifest on the server side. Because ads are stitched at the server level rather than loaded by the client-side player, the viewer gets seamless TV-like transitions and client-side ad blockers cannot detect or block the ads.",
+    "expected_sources": ["https://docs.uplynk.com/docs/glossary", "https://docs.uplynk.com/docs/ads"],
+    "evidence": "DAI (Dynamic Ad Insertion) - Ads inserted at playback time from external sources such as FreeWheel or GAM. Ad Decision Server (ADS) - Server that determines which ads to insert based on rules, targeting, and bids. VAST/VMAP - Industry standards for defining ad creatives and ad break structure. VMAP defines ad break structure (timing/placement), VAST provides ad creatives (media files) and tracking URLs (beacons). SSAI (Server-Side Ad Insertion) - Smartplay engine stitches ad media directly into the viewer's personalized 1:1 manifest on the server side, delivering seamless playback and preventing ad-blocking.",
     "answerable": true,
     "category": "monetize",
     "difficulty": "hard"
@@ -102,9 +102,9 @@
   {
     "id": "q011",
     "question": "How are the Uplynk APIs organized and what are the core categories?",
-    "expected_answer": "The Uplynk APIs are categorized into six core functions: General (authentication and user management), Acquire (ingesting and processing content), Manage (handling assets, schedules, and configurations), Monetize (ad-related APIs for revenue generation), Deliver (content distribution and playback), and Analyze (monitoring performance and gathering insights).",
-    "expected_sources": ["https://docs.uplynk.com/reference/getting-started"],
-    "evidence": "The APIs are categorized into six core functions: General – Essential APIs for authentication and user management. Acquire – Tools for ingesting and processing content. Manage – APIs for handling assets, schedules, and configurations. Monetize – Ad-related APIs to enhance revenue generation. Deliver – APIs for seamless content distribution and playback. Analyze – APIs for monitoring performance and gathering insights.",
+    "expected_answer": "The Uplynk API suite is organized into six core functional categories designed to streamline the video workflow from content acquisition to delivery and analytics. General: Essential APIs for authentication, security, and user management (e.g., managing API keys and sub-owners). Acquire: Tools for ingesting and processing content, including APIs for the Live Slicer, Cloud Slicer, Live Slicer Failover, and Studio DRM configurations. Manage: APIs for handling your content catalog and configurations, covering VOD assets, live channels, channel schedules, virtual linear playlists, libraries, and blackout rules. Monetize: Ad-related and syndication APIs for revenue generation, including retrieving ad settings, debugging ad jobs, managing clips, and administering syndication publishing to social media platforms. Deliver: APIs for seamless content distribution and playback, including retrieving playback URLs (Preplay), verifying tokens, and tracking player time and ad integration (Ping). Analyze: APIs for monitoring performance and gathering insights, such as retrieving streaming statistics for live and VOD content, as well as DRM and ad statistics.",
+    "expected_sources": ["https://docs.uplynk.com/reference/getting-started", "https://docs.uplynk.com/docs/channels"],
+    "evidence": "Six core API categories: General (authentication, security, API keys, sub-owners), Acquire (Live Slicer, Cloud Slicer, Live Slicer Failover, Studio DRM), Manage (VOD assets, live channels, channel schedules, virtual linear playlists, libraries, blackout rules), Monetize (ad settings, ad job debugging, clips, syndication publishing), Deliver (Preplay for playback URLs, Token verification, Ping for player tracking and ad integration), Analyze (live/VOD streaming statistics, DRM statistics, ad statistics).",
     "answerable": true,
     "category": "general",
     "difficulty": "easy"
@@ -112,9 +112,9 @@
   {
     "id": "q012",
     "question": "What does the Slicer API do in Uplynk?",
-    "expected_answer": "The Slicer API marks ads, replacement content, or content boundaries, sets metadata, and retrieves Live Slicer status information.",
-    "expected_sources": ["https://docs.uplynk.com/reference/getting-started"],
-    "evidence": "Slicer - Marks ads, replacement content, or content boundaries, sets metadata, and retrieves Live Slicer status information.",
+    "expected_answer": "The Slicer API (also referred to as the Slicer State API) is used to manage slicing schedules and retrieve status data by communicating directly with the Slicer. It allows you to schedule future events (plan future ad breaks and content boundaries like blackouts in advance), manage assets (specify when new assets should be created and assign metadata), and retrieve status (get the last known status information for one or more Live Slicers). It differs from the Live Slicer API, which is used for real-time dynamic control such as triggering immediate ad breaks, replacing content on the fly, or inserting metadata at that exact moment.",
+    "expected_sources": ["https://docs.uplynk.com/docs/channels", "https://docs.uplynk.com/reference/on-prem-slicer-1", "https://docs.uplynk.com/docs/cloud-slicer-live"],
+    "evidence": "Slicer API (Slicer State API) - Manages slicing schedules and retrieves status data by communicating directly with the Slicer. Schedule future ad breaks and content boundaries, specify when new assets should be created and assign metadata, retrieve last known status for Live Slicers. Differs from Live Slicer API which handles real-time dynamic control (immediate ad breaks, content replacement, metadata insertion).",
     "answerable": true,
     "category": "acquire",
     "difficulty": "easy"
@@ -122,9 +122,9 @@
   {
     "id": "q013",
     "question": "Which APIs are available under the Deliver category and what does each one do?",
-    "expected_answer": "The Deliver category includes four APIs: Asset Info (retrieves metadata about the currently playing asset), Ping (provides player time tracking, triggered events, and playhead updates, also used for VAST and VPAID ad integration), Preplay (retrieves live channel playback URLs and pre-playback ad break information), and Token (verifies tokens against a playback URL).",
-    "expected_sources": ["https://docs.uplynk.com/reference/getting-started"],
-    "evidence": "Deliver: Asset Info - Retrieves metadata about the currently playing asset. Ping - Provides player time tracking, triggered events, and playhead updates, also used for VAST and VPAID ad integration. Preplay - Retrieves live channel playback URLs and pre-playback ad break information. Token - Verifies tokens against a playback URL.",
+    "expected_answer": "The Deliver category focuses on seamless content distribution and playback, and includes four APIs: Asset Info (retrieves metadata about the specific asset currently playing), Ping (provides active player time tracking, playhead updates, and triggered events during a playback session, also heavily used for integrating VAST and VPAID ads), Preplay (used to initiate playback — for live streaming it retrieves the playback URL and information required to call the Ping endpoint, for VOD it returns ad break information before playback starts), and Token (verifies security tokens against a playback URL to ensure content is accessed by an authorized user). These APIs work together to ensure video content is securely delivered to the player while accurately tracking viewer engagement and ad delivery.",
+    "expected_sources": ["https://docs.uplynk.com/reference/getting-started", "https://docs.uplynk.com/reference/preplay-v2"],
+    "evidence": "Deliver APIs: Asset Info (retrieves metadata about currently playing asset), Ping (active player time tracking, playhead updates, triggered events, VAST/VPAID ad integration), Preplay (initiates playback — live: retrieves playback URL and Ping endpoint info; VOD: returns pre-playback ad break information), Token (verifies security tokens against playback URLs for authorized access).",
     "answerable": true,
     "category": "deliver",
     "difficulty": "medium"
@@ -132,9 +132,9 @@
   {
     "id": "q014",
     "question": "Which API should I use to manage failover groups for Live Slicers?",
-    "expected_answer": "You should use the Live Slicer Failover API, which manages failover groups, adds/removes channels, and toggles a failover group's source feed.",
-    "expected_sources": ["https://docs.uplynk.com/reference/getting-started"],
-    "evidence": "Live Slicer Failover - Manages failover groups, adds/removes channels, and toggles a failover group's source feed.",
+    "expected_answer": "You should use the Live Slicer Failover API to manage failover groups for Live Slicers. This API ensures seamless failover switching for live streaming workflows by letting you create and delete failover groups, assign active Live Slicers, manage live channels within a group, and configure failover settings (such as priority modes and auto-failback). Key endpoints (base URL: https://services.uplynk.com/api/v4) include: POST /failover-groups (create a new group), GET /failover-groups (retrieve all groups), GET /failover-groups/{ID} (retrieve specific group), PATCH /failover-groups/{ID} (update failover mode and auto-failback settings), PUT /failover-groups/{ID}/activate_slicer (set active Live Slicer), PUT /failover-groups/{ID}/channels (add/remove live channels), and DELETE /failover-groups/{ID} (delete a group). If a failover group with the same name already exists, the system creates another with the same name but a different system-defined ID.",
+    "expected_sources": ["https://docs.uplynk.com/reference/live-slicer-failover", "https://docs.uplynk.com/docs/failover"],
+    "evidence": "Live Slicer Failover API - Manages failover groups, assigns active Live Slicers, manages live channels within groups, configures failover settings (priority modes, auto-failback). Key endpoints: POST /failover-groups, GET /failover-groups, GET /failover-groups/{ID}, PATCH /failover-groups/{ID}, PUT /failover-groups/{ID}/activate_slicer, PUT /failover-groups/{ID}/channels, DELETE /failover-groups/{ID}. Base URL: https://services.uplynk.com/api/v4.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "easy"
@@ -142,9 +142,9 @@
   {
     "id": "q015",
     "question": "Compare the Manage APIs — what capabilities do they provide across assets, channels, libraries, and scheduling?",
-    "expected_answer": "The Manage APIs provide comprehensive content management: Asset API retrieves and modifies CMS asset properties, Asset Reprocessing manages ad breaks in existing assets, Virtual Linear Playlist (including Smartstart) administers playlists of assets, Libraries manages shared CMS libraries, Channels manipulates and queries live channels, Channel Scheduler manages live channel schedule entries, Live Events retrieves and modifies upcoming events, Blackouts manages content restrictions, and Clipping Profiles manages clipping profiles, integrations, metadata, and YouTube authentication.",
-    "expected_sources": ["https://docs.uplynk.com/reference/getting-started"],
-    "evidence": "Manage: Asset - Retrieves and modifies CMS asset properties. Asset Reprocessing - Manages ad breaks in existing assets. Virtual Linear Playlist (including Smartstart) - Administers virtual linear playlists consisting of one or more assets. Libraries - Manages shared CMS libraries. Channels - Manipulates and queries live channels. Channel Scheduler - Manages live channel schedule entries. Blackouts - Manages content restrictions. Clipping Profiles - Manages clipping profiles, integrations, metadata, and YouTube authentication.",
+    "expected_answer": "The Manage APIs provide comprehensive tools for organizing, configuring, and automating your video catalog. Assets (Asset & Asset Reprocessing APIs): Retrieve, search, update metadata, and delete assets; monitor asset changes over time; generate frame thumbnails; export assets as MP4 files; reprocess existing assets to insert or manage ad breaks. Channels (Live Channel API): Create new live channels; retrieve details for a specific channel or all channels; update existing channel configurations; delete channels. Libraries (Libraries API): Create, update, retrieve, and delete shared CMS libraries; dynamically add or remove specific assets within a given library. Scheduling (Channel Scheduler API): Manage schedule entries that define when assets and ad breaks play on a live channel; add, update, retrieve, and delete individual schedule entries; supports bulk operations such as adding an entire playlist's assets and ad breaks to a channel's schedule at once. Together, these APIs allow full control over how content is stored, organized, and broadcasted to viewers.",
+    "expected_sources": ["https://docs.uplynk.com/docs/assets", "https://docs.uplynk.com/docs/channels"],
+    "evidence": "Assets (Asset & Asset Reprocessing): Retrieve, search, update metadata, delete assets, monitor changes, generate thumbnails, export MP4, reprocess for ad breaks. Channels (Live Channel API): Create, retrieve, update, delete live channels. Libraries: Create, update, retrieve, delete shared CMS libraries, add/remove assets within libraries. Scheduling (Channel Scheduler): Manage schedule entries for assets and ad breaks, individual and bulk operations including adding entire playlists to a channel schedule.",
     "answerable": true,
     "category": "manage",
     "difficulty": "hard"
@@ -152,9 +152,9 @@
   {
     "id": "q016",
     "question": "What are the different ways to add on-demand content in Uplynk?",
-    "expected_answer": "On-demand content may be added through three methods: manually through the VOD Uploader, manually through the Slicer, or automatically through Slicebot. The Slicer processes on-demand content and sends it to the cloud for encoding, while Slicebot automates this process by monitoring a directory for new files.",
-    "expected_sources": ["https://docs.uplynk.com/docs/vod"],
-    "evidence": "On-demand content may be added through one of the following methods: Manually through the VOD Uploader, Manually through the Slicer, Automatically through Slicebot. The Slicer processes on-demand content and sends it to the cloud for encoding, while Slicebot automates this process by monitoring a directory for new files.",
+    "expected_answer": "There are five ways to add VOD content to Uplynk. 1) VOD Uploader (CMS): Manually upload through the CMS by dragging and dropping files, bulk uploading folders, uploading from remote HTTP/HTTPS URLs, or uploading from private Amazon S3 buckets or Dropbox. 2) Slicer Application: A desktop application for Windows and macOS where you drag and drop standard audio/video files, which are then sliced, encoded, and uploaded to the cloud. 3) Command Line: Run the Slicer via command prompt or terminal by passing API credentials and file paths as arguments, enabling scripted ingestion. 4) Slicebot (Automation): An automation tool included with the Slicer that monitors a specific directory and automatically processes and uploads new video files added to it. 5) Smartplay: Ingest: For pre-encoded VOD content already prepared for HLS distribution, you provide the URL to the asset's master .m3u8 manifest, and Uplynk ingests, decrypts, repackages, and stores the segments to enable SSAI and DRM.",
+    "expected_sources": ["https://docs.uplynk.com/docs/add-vod-content", "https://docs.uplynk.com/docs/smartplay-ingest"],
+    "evidence": "VOD Uploader (CMS): Drag and drop, bulk upload folders, remote HTTP/HTTPS URLs, Amazon S3 buckets, Dropbox. Slicer Application: Desktop app for Windows/macOS, drag and drop files for slicing/encoding/upload. Command Line: Run Slicer via terminal with API credentials and file paths. Slicebot: Automation tool that monitors directories and auto-processes new files. Smartplay: Ingest: For pre-encoded HLS content, provide .m3u8 manifest URL for ingestion, repackaging, and storage with SSAI/DRM support.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "easy"
@@ -162,9 +162,9 @@
   {
     "id": "q017",
     "question": "What are the minimum system requirements for running the Uplynk Slicer?",
-    "expected_answer": "The Slicer requires Windows or macOS, outbound connections on ports 80 and 443, standard audio/video file formats (e.g., mov, mpeg/mpg, avi, m4v, mkv), and upload bandwidth exceeding the top ray bandwidth by 25%. For example, the default HD 720p25/30 encoding profile requires 5 Mbps, so you'd need at least 6.25 Mbps upload.",
-    "expected_sources": ["https://docs.uplynk.com/docs/vod"],
-    "evidence": "OS: Windows or macOS. Ports: Outbound connections on 80 and 443. Format: The Slicer is compatible with standard audio/video file formats (e.g., mov, mpeg/mpg, avi, m4v, and mkv). Upload Bandwidth: Your upload bandwidth should exceed the bandwidth generated for the top ray by 25%.",
+    "expected_answer": "The minimum system requirements depend on the slicer version. Hardware (Live Slicer & CameraSlicer): Quad-core x86-64 CPU (2GHz), 6 GB memory, 80 GB storage. Operating System: Live Slicer is optimized for Ubuntu Linux 24.04 LTS 64-bit (tested on 22.04 and 24.04 LTS); CameraSlicer runs on macOS; VOD Slicer runs on Windows or macOS. Network: Firewall must allow outbound connections on ports 80 and 443 for communicating with Uplynk services and uploading encrypted slices. Upload bandwidth should exceed the top encoding ray bandwidth by 25% (e.g., default HD 720p25/30 profile requires at least 5 Mbps). Insufficient bandwidth may result in slate for live streams or prevent VOD uploads. Input Sources: Live Slicer accepts feeds via UDP, SDI (requires Blackmagic DeckLink cards), RTMP, SRT, or TCP; CameraSlicer requires audio/video hardware or recognized emulators (e.g., ManyCam); VOD Slicer is compatible with standard formats (mov, mpeg/mpg, avi, m4v, mkv).",
+    "expected_sources": ["https://docs.uplynk.com/docs/on-prem-slicer", "https://docs.uplynk.com/docs/live-events"],
+    "evidence": "Hardware: CPU Quad-core x86-64 (2GHz), Memory 6 GB, Storage 80 GB. OS: Live Slicer optimized for Ubuntu Linux 24.04 LTS (tested 22.04/24.04); CameraSlicer macOS; VOD Slicer Windows/macOS. Network: Outbound ports 80/443, upload bandwidth exceeds top ray by 25% (HD 720p25/30 requires 5 Mbps). Input: Live Slicer UDP/SDI/RTMP/SRT/TCP; CameraSlicer audio/video hardware or ManyCam; VOD Slicer standard formats (mov, mpeg, avi, m4v, mkv).",
     "answerable": true,
     "category": "acquire",
     "difficulty": "medium"
@@ -172,9 +172,9 @@
   {
     "id": "q018",
     "question": "What happens if my upload bandwidth is insufficient when using the Uplynk Slicer?",
-    "expected_answer": "Insufficient bandwidth may prevent your on-demand content from being uploaded to the cloud.",
-    "expected_sources": ["https://docs.uplynk.com/docs/vod"],
-    "evidence": "Insufficient bandwidth may prevent your on-demand content from being uploaded.",
+    "expected_answer": "The consequences depend on whether you are streaming live or uploading VOD. For Live Streaming (Live Slicer): The slicer will try to combat the issue by uploading up to five video slices in parallel; if bandwidth continues to fall short, it buffers up to 5 minutes of video, and once the buffer is full, it begins dropping incoming video frames. This also increases overall latency. You will see error messages in health monitoring logs such as 'Error uploading slice X, will retry', 'Upload queue depth: X' (values higher than 2-3), and 'Switching to alternate upload site'. For VOD (VOD Slicer): Insufficient bandwidth may completely prevent on-demand content from being uploaded to the cloud for encoding. To prevent these issues, Uplynk recommends upload bandwidth exceeds the top encoding ray bandwidth by at least 25% (e.g., default HD 720p profile requires minimum 5 Mbps).",
+    "expected_sources": ["https://docs.uplynk.com/docs/health-monitoring", "https://docs.uplynk.com/docs/vod", "https://docs.uplynk.com/docs/cloud-slicer-live"],
+    "evidence": "Live Slicer: Uploads up to five video slices in parallel, buffers up to 5 minutes of video, drops frames when buffer is full, increases latency. Error logs: 'Error uploading slice X, will retry', 'Upload queue depth: X', 'Switching to alternate upload site'. VOD Slicer: Insufficient bandwidth may prevent on-demand content from being uploaded. Recommendation: Upload bandwidth should exceed top ray bandwidth by 25% (HD 720p requires 5 Mbps).",
     "answerable": true,
     "category": "acquire",
     "difficulty": "easy"
@@ -182,9 +182,9 @@
   {
     "id": "q019",
     "question": "How do I test playback of VOD content after uploading it through the Slicer?",
-    "expected_answer": "After uploading, follow the 'View in CMS' link that appears in the Slicer once the asset is uploaded. The CMS will open in your browser, filtered to show the uploaded asset. Select that asset, click the Playback tab, then follow the View link in the Test Players section. The test player will stream the on-demand content in a new browser window or tab.",
-    "expected_sources": ["https://docs.uplynk.com/docs/vod"],
-    "evidence": "From the Slicer, follow the View in CMS link that appears after the asset has been uploaded. The CMS will be loaded in the default browser. The library will be filtered to only display the asset that was just uploaded to it. Select that asset. Click the Playback tab. From the Test Players section, follow the View link corresponding to the desired test player. The test player will stream the selected on-demand content in a new browser window or tab.",
+    "expected_answer": "There are two primary ways to test playback in the Uplynk CMS. Method 1 (Test Players): Once the upload is complete, click the 'View in CMS' link in the Slicer application, which opens the CMS in your browser (sign in if prompted). The library auto-filters to show the uploaded asset — click on it, navigate to the Playback tab, and click the View link in the Test Players section to stream the content in a new browser window. Method 2 (Asset Preview): Go to the asset details page in the CMS, look at the top-right corner for the Asset Preview image and hover over it. If only a poster image appears, click the 'Show Player' button to switch to the video player. Optionally enter Uplynk URL parameters in the Params box and click 'Reload Player w/ Params' to test specific playback configurations. Then click the Play icon to watch the video directly within the CMS.",
+    "expected_sources": ["https://docs.uplynk.com/docs/vod", "https://docs.uplynk.com/docs/asset-preview"],
+    "evidence": "Method 1 (Test Players): Follow 'View in CMS' link in Slicer after upload. CMS opens in browser, library filtered to uploaded asset. Select asset, click Playback tab, follow View link in Test Players section. Method 2 (Asset Preview): Go to asset details page, hover over Asset Preview image at top-right, click Show Player button, optionally enter URL parameters in Params box with Reload Player w/ Params, click Play icon to watch within CMS.",
     "answerable": true,
     "category": "deliver",
     "difficulty": "medium"
@@ -192,9 +192,9 @@
   {
     "id": "q020",
     "question": "What certified hardware specs has Uplynk tested the Slicer on, and how many concurrent sessions does it support?",
-    "expected_answer": "The Slicer has been certified on Dell R740 or R640 servers with Intel 4110 CPU, 96 GB or more RAM, 2x Micron 5100 960GB SSD storage, Intel Ethernet Converged Network Adapter X520 (dual-port 10 Gigabit), Ubuntu 16.04 LTS with kernel 4.15, and Nvidia T4 GPU. It supports a maximum of 10 concurrent sessions.",
-    "expected_sources": ["https://docs.uplynk.com/docs/vod"],
-    "evidence": "Server: Dell R740 or Dell R640. CPU: Intel 4110. RAM: 96 GB or more. Storage: 2x Micron 5100 960GB SSD. NIC: Intel Ethernet Converged Network Adapter X520 - Dual-Port 10 Gigabit. Maximum Concurrent Sessions: 10. OS: Ubuntu 16.04 LTS. Kernel: 4.15. GPU: Nvidia T4.",
+    "expected_answer": "The minimum system requirements for the On-Prem Live Slicer are: CPU Quad-core x86-64 (2GHz), 6 GB memory, 80 GB storage, optimized for Ubuntu Linux 24.04 LTS 64-bit (tested on 22.04 LTS and 24.04 LTS). SDI capture requires Blackmagic DeckLink Duo 2 or DeckLink Quad 2 cards. The CameraSlicer requires macOS. The VOD Slicer has been certified on Dell R740 or R640 servers with Intel 4110 CPU, 96 GB or more RAM, 2x Micron 5100 960GB SSD storage, Intel Ethernet Converged Network Adapter X520 (dual-port 10 Gigabit), Ubuntu 16.04 LTS with kernel 4.15, and Nvidia T4 GPU, supporting a maximum of 10 concurrent sessions. For Live Slicers, the documentation notes that resource-intensive features like live preview should be capped (e.g., using livepreview_max_viewers to limit simultaneous viewers to 2) to prevent performance issues.",
+    "expected_sources": ["https://docs.uplynk.com/docs/on-prem-slicer", "https://docs.uplynk.com/docs/live-events"],
+    "evidence": "Minimum requirements: CPU Quad-core x86-64 (2GHz), Memory 6 GB, Storage 80 GB, Ubuntu Linux 24.04 LTS (tested 22.04/24.04). SDI requires Blackmagic DeckLink Duo 2 or Quad 2. Certified VOD specs: Dell R740/R640, Intel 4110 CPU, 96 GB+ RAM, 2x Micron 5100 960GB SSD, Intel X520 dual-port 10GbE NIC, Ubuntu 16.04 LTS, kernel 4.15, Nvidia T4 GPU, max 10 concurrent sessions. Live preview should cap viewers via livepreview_max_viewers to prevent performance issues.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "medium"
@@ -202,9 +202,9 @@
   {
     "id": "q021",
     "question": "Where is the Live Slicer configuration file located?",
-    "expected_answer": "The Live Slicer configuration file is located at /etc/uplynk.conf and is created automatically upon installing the Live Slicer.",
-    "expected_sources": ["https://docs.uplynk.com/docs/on-prem-slicer"],
-    "evidence": "Upon installing the Live Slicer, the following configuration file will be created: /etc/uplynk.conf",
+    "expected_answer": "The Live Slicer configuration file is located at /etc/uplynk.conf.",
+    "expected_sources": ["https://docs.uplynk.com/docs/on-prem-slicer", "https://docs.uplynk.com/docs/live-events", "https://docs.uplynk.com/docs/cloud-slicer-live"],
+    "evidence": "The Live Slicer configuration file is located at /etc/uplynk.conf.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "easy"
@@ -212,9 +212,9 @@
   {
     "id": "q022",
     "question": "What input sources does the Live Slicer support for receiving live feeds?",
-    "expected_answer": "The Live Slicer supports five input sources: UDP (unicast or multicast MPEG2 transport stream), SDI (via Blackmagic DeckLink cards such as Decklink Duo 2 or Decklink Quad 2), RTMP (push or pull mode), SRT (MPEG2 transport stream), and TCP (MPEG2 transport stream).",
-    "expected_sources": ["https://docs.uplynk.com/docs/on-prem-slicer"],
-    "evidence": "The broadcasting infrastructure must transmit data to the Live Slicer using one of the following technologies: UDP: Use either a UDP unicast or multicast MPEG2 transport stream. SDI: Requires installation of one of the following Blackmagic DeckLink SDI cards: Decklink Duo 2 or Decklink Quad 2. RTMP: By default, the service expects your encoder to push the RTMP stream to a Live Slicer. SRT: Use a SRT MPEG2 transport stream. TCP: Use a TCP MPEG2 transport stream.",
+    "expected_answer": "The Live Slicer supports five input sources: SDI (Serial Digital Interface) captured using Blackmagic DeckLink SDI cards such as DeckLink Duo 2 or DeckLink Quad 2, configured as 'blackmagic' in the config file; UDP (unicast or multicast MPEG2 transport stream); RTMP (by default expects the encoder to push the stream, but can also be configured to pull from the encoder); SRT (Secure Reliable Transport MPEG2 transport stream); and TCP (MPEG2 transport stream). The input source is specified using the 'input' setting in the /etc/uplynk.conf configuration file (e.g., input: udp or input: blackmagic).",
+    "expected_sources": ["https://docs.uplynk.com/docs/on-prem-slicer", "https://docs.uplynk.com/docs/live"],
+    "evidence": "Supported input sources: SDI (Blackmagic DeckLink Duo 2 or Quad 2, configured as 'blackmagic'), UDP (unicast or multicast MPEG2 transport stream), RTMP (push by default, can also pull), SRT (MPEG2 transport stream), TCP (MPEG2 transport stream). Configured via 'input' setting in /etc/uplynk.conf.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "medium"
@@ -222,9 +222,9 @@
   {
     "id": "q023",
     "question": "Why is using a workspace ID recommended over an email for the Live Slicer username setting?",
-    "expected_answer": "Using a workspace ID is recommended because it is immutable, whereas user names and email addresses may change over time.",
-    "expected_sources": ["https://docs.uplynk.com/docs/on-prem-slicer"],
-    "evidence": "Using a workspace ID is recommended because it is immutable, whereas user names and email addresses may change over time.",
+    "expected_answer": "Using a workspace ID is recommended because it is immutable, meaning it will not change. In contrast, user names and email addresses may change over time, which could disrupt the Live Slicer's authentication if the configuration file is not updated accordingly.",
+    "expected_sources": ["https://docs.uplynk.com/docs/on-prem-slicer", "https://docs.uplynk.com/docs/account-management"],
+    "evidence": "Using a workspace ID is recommended because it is immutable. User names and email addresses may change over time, which could disrupt Live Slicer authentication if the configuration file is not updated.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "easy"
@@ -232,9 +232,9 @@
   {
     "id": "q024",
     "question": "How do I enable real-time audio loudness normalization on the Live Slicer, and what standard does it follow?",
-    "expected_answer": "Use the enable_loudnorm parameter to enable loudness normalization according to the EBU (European Broadcasting Union) R 128 recommendation, and the target_loudness parameter to set the target in LUFS. The historical default platform loudness is -20 LUFS. Ads are encoded just-in-time at the same loudness as the content for compliance with the CALM Act. There is also a less CPU-intensive alternative using enable_dyn_gain, but enable_loudnorm takes precedence if both are enabled.",
-    "expected_sources": ["https://docs.uplynk.com/docs/on-prem-slicer"],
-    "evidence": "For real-time audio normalization when encoding, the best way to do it with Uplynk is to use the enable_loudnorm and target_loudness parameters which implement loudness normalization (loudnorm) according to recommendation EBU (European Broadcasting Union) R 128. The enable_loudnorm is the actual enable for doing loudnorm, and target_loudness is the target loudness in LUFS (Loudness Units Relative to Full Scale). Historical default Uplynk platform loudness is -20 LUFS. Ads are encoded just-in-time at the same loudness as the content for compliance with the CALM Act. There is a less CPU-intensive way to do audio normalization using the enable_dyn_gain parameter instead of enable_loudnorm. The enable_loudnorm will take precedence if both enable_loudnorm and enable_dyn_gain enabled at the same time.",
+    "expected_answer": "To enable real-time audio loudness normalization, add the following parameters to the Live Slicer configuration file (/etc/uplynk.conf): enable_loudnorm set to 1 to activate the feature, and target_loudness to define the target loudness level in LUFS (e.g., target_loudness: -24; historical default Uplynk platform loudness is -20 LUFS). This implements loudness normalization according to the EBU (European Broadcasting Union) R 128 recommendation, ensuring content and dynamically inserted ads are encoded at the same loudness level for compliance with regulations like the CALM Act. There is also a less CPU-intensive alternative parameter called enable_dyn_gain, but enable_loudnorm is the recommended method and takes precedence if both are enabled simultaneously.",
+    "expected_sources": ["https://docs.uplynk.com/docs/on-prem-slicer", "https://docs.uplynk.com/docs/health-monitoring"],
+    "evidence": "enable_loudnorm: Set to 1 to activate loudness normalization per EBU R 128 recommendation. target_loudness: Target loudness in LUFS (historical default -20 LUFS). Content and ads encoded at same loudness for CALM Act compliance. enable_dyn_gain is a less CPU-intensive alternative, but enable_loudnorm takes precedence if both enabled. Configuration file: /etc/uplynk.conf.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "hard"
@@ -242,9 +242,9 @@
   {
     "id": "q025",
     "question": "How does the Live Slicer handle SCTE 35/104 signal processing by default, and how can I customize it?",
-    "expected_answer": "By default, the Live Slicer performs basic SCTE 35/104 signal processing by converting SCTE 104 to SCTE 35 and then applying SCTE 35 processing. This allows a single baseline plugin to support SDI, UDP, and RTMP. If the baseline plugin is insufficient, you can use a Python plugin to add custom Python functions. You can also disable SCTE processing entirely by setting scte_type: none in the configuration file.",
-    "expected_sources": ["https://docs.uplynk.com/docs/on-prem-slicer"],
-    "evidence": "By default, the Live Slicer performs basic SCTE 35/104 signal processing. Specifically, it converts SCTE 104 to SCTE 35 and then applies SCTE 35 signal processing to it. This allows a single plugin to support SDI, UDP, and RTMP. If the SCTE processing provided by the baseline plugin is insufficient, use the Python plugin to add custom Python functions. Disable SCTE processing: Define the following setting in your Live Slicer configuration file: scte_type: none",
+    "expected_answer": "By default, the Live Slicer performs basic SCTE 35/104 signal processing using a baseline plugin (scte_baseline.py included in the Live Slicer download). It automatically converts SCTE 104 packets into SCTE 35 packets and applies SCTE 35 processing, allowing a single plugin to support SDI, UDP, and RTMP inputs. To customize, you can use the Python SCTE plugin by writing a custom Python script with functions like Process35() that hook into SCTE processing to manually control slicer state (triggering ad breaks, content starts, or blackouts). Place your custom script (e.g., my_scte_plugin.py) in the plugins subfolder of the Live Slicer installation directory and update the config file with: scte_type: python, scte_module: my_scte_plugin.py, scte_python_version: 3.6 (Python 3.6 or newer is strongly recommended). To completely disable SCTE processing, set scte_type: none in the configuration file.",
+    "expected_sources": ["https://docs.uplynk.com/docs/on-prem-slicer", "https://docs.uplynk.com/docs/scte-plugins"],
+    "evidence": "Default: Baseline plugin (scte_baseline.py) converts SCTE 104 to SCTE 35 for unified handling across SDI, UDP, RTMP. Customization: Python SCTE plugin with Process35() function to control slicer state (ad breaks, content starts, blackouts). Config: scte_type: python, scte_module: my_scte_plugin.py, scte_python_version: 3.6. Python 3.6+ strongly recommended. Disable: scte_type: none.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "hard"
@@ -252,9 +252,9 @@
   {
     "id": "q026",
     "question": "What is Cloud Slicer Live and why would I use it instead of an on-premise Live Slicer?",
-    "expected_answer": "Cloud Slicer Live (CSL) allows you to run a slicer instance in the Uplynk cloud environment, enabling you to ingest and encode content without on-premise hardware. This eliminates the resources and expertise required to build the environment, download and configure the slicer application, and perform ongoing maintenance, monitoring, and upgrades. While the slicer is paired with an active encode there is no charge; while running but not actively encoding, there is a small standby fee.",
-    "expected_sources": ["https://docs.uplynk.com/docs/cloud-slicer-live"],
-    "evidence": "The Cloud Slicer Live (CSL) service allows the customer to instance a slicer within the Uplynk cloud environment. This allows you to ingest and encode content without on-premise hardware, thereby eliminating the resources and expertise required to build the environment, download and configure the slicer application, and perform ongoing maintenance, monitoring, and upgrades of the system. So long as the slicer is paired with an active encode there is no charge. While running but not actively encoding, there is a small Standby fee.",
+    "expected_answer": "Cloud Slicer Live (CSL) is a service that allows you to run a Live Slicer instance directly within the Uplynk cloud environment rather than on local hardware. Key advantages over on-premise: No on-premise hardware required (eliminates purchasing and housing physical servers with specific CPU/memory requirements); Reduced maintenance and overhead (Uplynk handles ongoing maintenance, monitoring, and software upgrades); Ease of use and flexibility (quickly spin up a slicer, select the closest region, start/stop from the dashboard or API); Cost-effective (free while paired with an active encode, small standby fee when running but not encoding). While CSL removes hardware management burden, it remains your responsibility to properly package your live feed and transmit it to Uplynk in a compatible format such as SRT or RTMP.",
+    "expected_sources": ["https://docs.uplynk.com/docs/cloud-slicer-live", "https://docs.uplynk.com/docs/live"],
+    "evidence": "Cloud Slicer Live (CSL) runs a slicer in the Uplynk cloud. No on-premise hardware required. Eliminates resources/expertise for building environment, downloading/configuring slicer, performing maintenance/monitoring/upgrades. Can spin up slicers, select region, start/stop from dashboard or API. Free while paired with active encode, small standby fee when not encoding. User responsible for packaging live feed in compatible format (SRT or RTMP).",
     "answerable": true,
     "category": "acquire",
     "difficulty": "medium"
@@ -262,9 +262,9 @@
   {
     "id": "q027",
     "question": "What are the SRT Push and Pull modes in Cloud Slicer Live, and can I change the mode after creation?",
-    "expected_answer": "Push Mode creates a slicer configured as an SRT listener that waits for a stream initiated by a source and accepts a point-to-point connection from a caller. Pull Mode creates a slicer configured as an SRT caller that initiates the SRT session, requiring a URL for handshake with the source. In both modes, the slicer is always the receiver of the SRT media stream. Once a slicer is created, the mode cannot be changed.",
-    "expected_sources": ["https://docs.uplynk.com/docs/cloud-slicer-live"],
-    "evidence": "Push Mode - Creates a slicer that will be configured as an SRT listener, where the slicer will wait for a stream to be initiated by a source, and will behave as a receiver of the stream once initiated. The slicer only needs to know that it should listen for SRT packets on it's IP address/port, and accepts a point-to-point connection initiated by a caller. Pull Mode - Creates a slicer that will be configured as an SRT caller, where the slicer will act as the initiator to the SRT session. Note that once the slicer is created, this mode can not be changed.",
+    "expected_answer": "In Cloud Slicer Live, when selecting the SRT protocol, you must choose between Push and Pull modes. Push Mode (SRT Listener): The Cloud Slicer acts as a receiver waiting for a connection, listening for SRT packets on its IP address and port. Your source device acts as the caller and initiates the point-to-point connection to send the stream. Pull Mode (SRT Caller): The Cloud Slicer acts as the initiator, requiring a URL to find and handshake with your source device. The slicer initiates the SRT session and waits for the source to transmit the stream. Pull is the default mode. Once the Cloud Slicer is created, the selected Push or Pull mode cannot be changed. If you need a different mode, you must create a new Cloud Slicer instance.",
+    "expected_sources": ["https://docs.uplynk.com/docs/cloud-slicer-live", "https://docs.uplynk.com/docs/live"],
+    "evidence": "Push Mode (SRT Listener): Cloud Slicer listens for SRT packets on its IP/port, source initiates connection. Pull Mode (SRT Caller, default): Cloud Slicer initiates session, requires URL for handshake with source. Mode cannot be changed after creation — must create new instance for different mode.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "hard"
@@ -272,9 +272,9 @@
   {
     "id": "q028",
     "question": "What status indicators and slicer states can a Cloud Slicer have?",
-    "expected_answer": "Cloud Slicers have these statuses: Stopped (created but not available until started), Initializing (service is starting the slicer), Failed (service could not create the slicer), and Ready (running and ready for a live feed). When a Ready slicer receives input, it can enter these states: Capturing (active and sending content to encoding engine), Replace (active but in replace state), Ad (active with an ad break), or Blackout (active in blackout mode).",
-    "expected_sources": ["https://docs.uplynk.com/docs/cloud-slicer-live"],
-    "evidence": "Stopped - Indicates that your Cloud Slicer has been created in the system, but will not be available for use until it is started and running. Initializing - Indicates that our service is in the process of starting your Cloud Slicer. Failed - Indicates that our service could not create your Cloud Slicer. Ready - Indicates that your Cloud Slicer is running and ready for a live feed. Capturing - Indicates that your Cloud Slicer is active and sending content to the encoding engine. Replace - Indicates that your Cloud Slicer is active but set to 'replace' state. Ad - Indicates that your Cloud Slicer is active but has been set to reflect an active ad break. Blackout - Indicates that your Cloud Slicer is active but has been set to Blackout mode.",
+    "expected_answer": "A Cloud Slicer's operational condition is represented by its Status, while its current activity (when running) is represented by its State. Statuses: Stopped (created but shut down, not available), Initializing (platform is starting and allocating resources), Ready/Running (completed initialization, ready to accept a live feed), Restarting (being forced to restart, temporarily interrupted), Failed/Error (system encountered an error creating or running the slicer). States (when Ready and processing input): Capturing/Slicing (actively receiving live feed and sending to encoding engine), Ad/Ad Break (active but content driven by third-party ad server), Replace/Replacing Content (active but live feed replaced by pre-encoded content), Blackout (active but content is blacked out), Inactive (was active within last 24 hours but not currently in any active state). These indicators can be viewed in the Cloud Slicers list view or the monitoring sidebar of a specific slicer.",
+    "expected_sources": ["https://docs.uplynk.com/docs/health-monitoring", "https://docs.uplynk.com/docs/cloud-slicer-live"],
+    "evidence": "Statuses: Stopped (created but not available), Initializing (starting/allocating resources), Ready/Running (ready for live feed), Restarting (forced restart), Failed/Error (could not create/run). States: Capturing/Slicing (active, sending to encoding engine), Ad/Ad Break (active, ad server driving content), Replace (active, replacement content), Blackout (active, content blacked out), Inactive (active within last 24 hours but not currently in any state). Viewable in Cloud Slicers list or monitoring sidebar.",
     "answerable": true,
     "category": "manage",
     "difficulty": "medium"
@@ -282,9 +282,9 @@
   {
     "id": "q029",
     "question": "How does input sharing work in Cloud Slicer Live, and what happens if I delete the primary slicer?",
-    "expected_answer": "Input sharing lets multiple slicers connect to a single source stream. Key constraints: sharing must happen in the same CSL region and use the same input stream protocol. Multiple secondaries can share the primary stream, but only from the original slicer (no secondary-to-secondary sharing). Stopping the original slicer has no effect on shared slicers. However, if the original slicer/stream is deleted, all slicers sharing that original stream will also be deleted, and this operation is irreversible.",
-    "expected_sources": ["https://docs.uplynk.com/docs/cloud-slicer-live"],
-    "evidence": "Input Sharing between two slicers must happen in the same CSL region. Input Sharing between two slicers must specify the same input stream type in both configurations. Multiple secondaries can share the primary stream. All shared instances of a stream must link to the original slicer/stream (no secondary to secondary sharing). Stopping the original slicer has no effect on other slicers using the shared input. If the original slicer/stream is deleted, any slicers sharing that original stream will also be deleted. Note that this delete operation is IRREVERSIBLE.",
+    "expected_answer": "Input Sharing in Cloud Slicer Live allows connecting a single source stream to multiple slicers, eliminating the need to duplicate source feeds. Use cases include A/B quality testing, creating assets with different delivery price points (e.g., audio-only), adding regional overlays, or upgrading slicer versions with minimal downtime. Key rules: One slicer acts as the primary receiving the stream, with secondary slicers linking to it. Sharing must occur within the same CSL region using the same input stream protocol. All shared instances must link directly to the primary — no secondary-to-secondary sharing. Stopping the primary does not affect secondary slicers; they operate independently. Link monitoring statistics are only available on the primary slicer. If you delete the primary slicer, all secondary slicers sharing that stream are also deleted automatically and irreversibly. Deleting a secondary does not affect the primary or other secondaries.",
+    "expected_sources": ["https://docs.uplynk.com/docs/cloud-slicer-live", "https://docs.uplynk.com/docs/live"],
+    "evidence": "Input Sharing connects single source stream to multiple slicers. Use cases: A/B testing, different delivery price points, regional overlays, version upgrades. Rules: Same CSL region, same protocol, direct linking to primary only (no secondary-to-secondary). Stopping primary does not affect secondaries. Link monitoring only on primary. Deleting primary deletes all secondaries (IRREVERSIBLE). Deleting secondary does not affect primary or other secondaries.",
     "answerable": true,
     "category": "manage",
     "difficulty": "hard"
@@ -292,9 +292,9 @@
   {
     "id": "q030",
     "question": "What SRT link monitoring statistics are available in Cloud Slicer Live?",
-    "expected_answer": "The available SRT link monitoring statistics include: Stream Bitrate, Packets Inbound, Percent Link Success, Packets Errored, Percent Errored, Packets FEC Corrected, Percent fixed by FEC, Packets ARQ Corrected, Percent Fixed by ARQ, ARQ Requests, ARQ Fails, Percent Failed ARQ, Round Trip Time, Link Uptime, and Latency Setting. Statistics are available for both the overall stream duration and the recent interval.",
-    "expected_sources": ["https://docs.uplynk.com/docs/cloud-slicer-live"],
-    "evidence": "Statistics available are: Stream Bitrate, Packets Inbound, Percent Link Success, Packets Errored, Percent Errored, Packets FEC Corrected, Percent fixed by FEC, Packets ARQ Corrected, Percent Fixed by ARQ, ARQ Requests, ARQ Fails, Percent Failed ARQ, Round Trip Time, Link Uptime, Latency Setting.",
+    "expected_answer": "When using SRT in Cloud Slicer Live, the monitoring sidebar provides detailed link monitoring statistics collected for both overall duration and recent interval (usually last minute). Available statistics: Stream Bitrate (stream bitrate, slightly higher than video bitrate), Packets Inbound (total packets received), Percent Link Success (packets sent without error or successfully corrected), Packets Errored (bad packets received), Percent Errored (percentage of errored packets), Packets FEC Corrected (packets fixed using Forward Error Correction), Percent fixed by FEC, Packets ARQ Corrected (packets fixed using Automatic Repeat Request), Percent Fixed by ARQ, ARQ Requests (packets the slicer requested to be resent), ARQ Fails (ARQ packets not successfully resent), Percent Failed ARQ, Round Trip Time (measured roundtrip between source and slicer), Link Uptime (duration of link), and Latency Setting (delay imposed by slicer for ARQ window).",
+    "expected_sources": ["https://docs.uplynk.com/docs/cloud-slicer-live", "https://docs.uplynk.com/docs/health-monitoring"],
+    "evidence": "SRT link monitoring statistics: Stream Bitrate, Packets Inbound, Percent Link Success, Packets Errored, Percent Errored, Packets FEC Corrected, Percent fixed by FEC, Packets ARQ Corrected, Percent Fixed by ARQ, ARQ Requests, ARQ Fails, Percent Failed ARQ, Round Trip Time, Link Uptime, Latency Setting. Collected for overall duration and recent interval. Available in monitoring sidebar.",
     "answerable": true,
     "category": "analyze",
     "difficulty": "medium"
@@ -302,9 +302,9 @@
   {
     "id": "q031",
     "question": "What components do I need to set up a live linear stream in Uplynk?",
-    "expected_answer": "Setting up a live linear stream requires three components: a Live Channel (which represents the live linear stream and contains a timeline identifying content and play times), a Slicer (either a Live Slicer running as a Linux daemon or Cloud Slicer Live running in the cloud to capture and push audio/video), and a Media Player to play back the processed stream.",
-    "expected_sources": ["https://docs.uplynk.com/docs/live"],
-    "evidence": "Set up a live linear stream by configuring the following components: Live Channel: A live channel represents a live linear stream that contains a timeline identifying live and on-demand content and when it should be played. Slicer: Use a Live Slicer, Cloud Slicer Live, or both to capture and push audio/video content to a live channel's timeline. Media Player: Once a live linear feed has been processed into a stream, it may be played back from anywhere in the world.",
+    "expected_answer": "Setting up a live linear stream requires three main components. 1) Live Channel: Represents the live linear stream, acts as the framework containing a timeline that identifies live and on-demand content and dictates when it should be played. 2) Slicer: Captures, encodes, and pushes audio/video to the live channel's timeline. Options include the Live Slicer (on-premise Linux daemon installed on your own hardware) or Cloud Slicer Live (CSL, a cloud-based service that eliminates on-premise hardware). 3) Media Player: Delivers playback to viewers once the live feed has been processed. For HLS players, features like Live Timeshifting can also be enabled, allowing viewers to pause, rewind, and fast-forward the live stream.",
+    "expected_sources": ["https://docs.uplynk.com/docs/live", "https://docs.uplynk.com/docs/channels", "https://docs.uplynk.com/docs/cloud-slicer-live"],
+    "evidence": "Three components: Live Channel (framework with timeline for live/on-demand content), Slicer (Live Slicer on-premise Linux daemon or Cloud Slicer Live cloud-based, captures/encodes/pushes audio/video), Media Player (delivers playback, HLS supports Live Timeshifting for pause/rewind/fast-forward).",
     "answerable": true,
     "category": "acquire",
     "difficulty": "medium"
@@ -312,9 +312,9 @@
   {
     "id": "q032",
     "question": "What encoding does Uplynk apply to live streams in the cloud?",
-    "expected_answer": "Uplynk's cloud encoders encode audio/video into H.264/H.265 and AAC. After encoding, the media is added to cloud storage and served via the CDN service.",
-    "expected_sources": ["https://docs.uplynk.com/docs/live"],
-    "evidence": "Our cloud encoders encode audio/video into H.264/H.265 and AAC. After encoding, the media is added to cloud storage.",
+    "expected_answer": "Uplynk's cloud encoders encode video into either H.264 (AVC) or H.265 (HEVC), with the specific codec depending on the encoding profile assigned to your account (standard HD profiles use AVC, while 4K UHD profiles use HEVC). Audio is encoded into AAC. The exact resolution, frame rate, and video compression are determined by the selected Encoding Profile. By default, content uses the HD 720p25/30 profile (maximum resolution 1280x720), but can be upgraded to support up to 4K UHD (3840x2160) with HDR if configured. After encoding, the media is added to cloud storage and served via the CDN service.",
+    "expected_sources": ["https://docs.uplynk.com/docs/live", "https://docs.uplynk.com/docs/encoding-profiles"],
+    "evidence": "Cloud encoders encode video into H.264 (AVC) or H.265 (HEVC) depending on encoding profile. Audio encoded into AAC. Default profile: HD 720p25/30 (1280x720). Can support up to 4K UHD (3840x2160) with HDR. After encoding, media added to cloud storage and served via CDN.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "medium"
@@ -322,9 +322,9 @@
   {
     "id": "q033",
     "question": "What are the latency options for live channels and events, and what tradeoffs come with lower latency?",
-    "expected_answer": "The latency options are: Default (~60 seconds), Low (low 20s with 5+ second buffering, Missing Content Slate possible), Lower (upper teens with 2+ seconds buffering, MCS possible), and Lowest (as low as 15 seconds with minimal buffering, no MCS). Selecting a low latency option other than default may increase the probability of missing content slate and decrease the number of ad fills. Reducing latency does not currently work with Time Shifting, and two-second encoding profiles are recommended.",
-    "expected_sources": ["https://docs.uplynk.com/docs/live"],
-    "evidence": "Default: ~60 seconds. Low: Low 20s, 5+ second buffering, Missing Content Slate (MCS) is possible. Lower: Upper teens, 2+ seconds buffering, MCS is possible. Lowest: As low as 15 seconds, minimal buffering, no MCS. Selecting a low latency playback option (other than default) may increase the probability of missing content slate and decrease the number of ad fills. Reducing latency does not currently work with Time Shifting.",
+    "expected_answer": "Uplynk offers four playback latency options: Default (~60 seconds), Low (low 20s, 5+ seconds buffering, Missing Content Slate possible), Lower (upper teens, 2+ seconds buffering, MCS possible), and Lowest (as low as 15 seconds, minimal buffering, no MCS). Tradeoffs for lower latency include: increased probability of Missing Content Slate during network hiccups; decreased ad fills due to tighter timing windows; no Live Timeshifting support (viewers cannot pause/rewind/fast-forward); strict encoding requirements (media segments must be two seconds, all slate must also be two-second segments, inconsistent durations cause playback issues); and hardware/bandwidth demands (sufficient upload bandwidth exceeding encoder by 25%, potentially requiring GPU like Nvidia Tesla T4). Actual latency results vary based on player, platform, ad workflow, and network conditions.",
+    "expected_sources": ["https://docs.uplynk.com/docs/live", "https://docs.uplynk.com/docs/live-events"],
+    "evidence": "Latency options: Default (~60s), Low (low 20s, 5+ buffering, MCS possible), Lower (upper teens, 2+ buffering, MCS possible), Lowest (15s, minimal buffering, no MCS). Tradeoffs: Increased MCS probability, decreased ad fills, no Live Timeshifting, two-second segment encoding required for all media and slate, GPU recommended, upload bandwidth must exceed encoder by 25%. Results vary by player, platform, ad workflow, network.",
     "answerable": true,
     "category": "deliver",
     "difficulty": "hard"
@@ -332,9 +332,9 @@
   {
     "id": "q034",
     "question": "How does Live Timeshifting work in Uplynk, and what are its requirements?",
-    "expected_answer": "Live Timeshifting allows HLS viewers to fast forward, rewind, or pause/resume for up to one hour from the time they join a stream by expanding the playback window to 60 minutes. It uses the HLS Playlist Delta Updates standard to serve historical segments on initial request and only recent changes on subsequent requests. Requirements include a media player supporting HLS 9 or higher and a playback URL with the hist parameter set to the desired historical playback time in minutes. Historical segments exclude ads that occurred before the media player joined the stream.",
-    "expected_sources": ["https://docs.uplynk.com/docs/live"],
-    "evidence": "The Live Timeshifting capability for HLS allows viewers to fast forward, rewind, or pause / resume for up to one hour from the time they join a live event or a live channel's stream. This capability is achieved by expanding the playback window up to 60 minutes. Our implementation uses the HLS Playlist Delta Updates standard which allows us to serve historical segments on the media player's initial request and recent changes on subsequent requests. The Live Timeshifting capability requires: A media player that supports HLS 9 or higher. A playback URL for a live event or a live channel whose query string includes the hist parameter set to the desired historical playback time in minutes. Historical segments exclude ads.",
+    "expected_answer": "Live Timeshifting allows viewers to pause, resume, rewind, or fast-forward a live stream for up to 60 minutes from when they join. It works by expanding the playback window up to 60 minutes and utilizes the HLS Playlist Delta Updates standard — the server provides historical segments on the initial request and only sends recent changes on subsequent requests, minimizing time and data to maintain the larger playback window. Historical segments exclude ads that played before the viewer joined, but ads after joining are available on rewind. If the HLS version parameter (hlsver) is set lower than 9, the system automatically overrides it to version 9. Requirements: Account enablement (contact account manager), a media player supporting HLS 9 or higher, the playback URL must include the hist query string parameter set to desired historical time in minutes (e.g., ?hist=50), and Live Timeshifting is not compatible with reduced latency options — it requires the default latency setting.",
+    "expected_sources": ["https://docs.uplynk.com/docs/live", "https://docs.uplynk.com/docs/live-events"],
+    "evidence": "Live Timeshifting: Pause/resume/rewind/fast-forward up to 60 minutes. Expanded playback window using HLS Playlist Delta Updates standard. Historical segments exclude pre-join ads but include post-join ads. hlsver auto-overridden to 9 if set lower. Requirements: Account enablement, HLS 9+ media player, hist query parameter in playback URL (e.g., ?hist=50), default latency setting required (incompatible with reduced latency).",
     "answerable": true,
     "category": "deliver",
     "difficulty": "hard"
@@ -342,9 +342,9 @@
   {
     "id": "q035",
     "question": "What are the key steps to create and test a live linear channel in Uplynk?",
-    "expected_answer": "The key steps are: 1) Set up an account and sign in to the CMS. 2) Create a Live Channel from the Live Channels tab by clicking +Channel and assigning a name and Slicer ID. 3) Install the Live Slicer on a Linux computer using the downloaded package and install_live script. 4) Configure the Live Slicer by editing /etc/uplynk.conf with your username, apikey, slicerID, and signal source settings. 5) Start the Live Slicer via systemd or upstart. 6) Set up audio/video capture via the Blackmagic capture card. 7) Test the stream via the CMS Test Players section.",
-    "expected_sources": ["https://docs.uplynk.com/docs/live"],
-    "evidence": "Key Steps: 1. Create a live channel. 2. Install, configure, and start the Live Slicer. 3. Capture media. 4. Test playback. Step 2: Create a Live Channel - From the Streaming section of the CMS, navigate to the Live Channels tab. Click +Channel. Step 3: Install the Live Slicer on a Linux computer. Step 4: Configure the Live Slicer - Open /etc/uplynk.conf. Step 5: Start the Live Slicer. Step 7: Test the Live Linear Stream - From the Test Players section, follow the View link.",
+    "expected_answer": "Three key steps: 1) Create the Live Channel in the CMS: Navigate to Live Channels page, click + Channel, enter a Channel Name, enter a Slicer ID (unique, case-sensitive alphanumeric ID that must exactly match the slicer configuration), optionally enable scheduling for advanced scheduling interfaces and APIs, and click Create. 2) Set up and Start the Slicer: For On-Premise Live Slicer, install on a compatible machine, configure /etc/uplynk.conf (ensuring slicerID matches), and start capturing audio/video. Alternatively, use Cloud Slicer Live by creating an instance in the CMS matching your source protocol. 3) Test the Live Stream: From the Live Channels tab, select the channel, click the Playback tab, and click View in the Test Players section to open the stream in a new browser window. Test players are for testing and demo purposes only, not production traffic.",
+    "expected_sources": ["https://docs.uplynk.com/docs/channels", "https://docs.uplynk.com/docs/live"],
+    "evidence": "Step 1: Create Live Channel in CMS — + Channel, Channel Name, Slicer ID (case-sensitive, must match slicer config), optional scheduling. Step 2: Set up slicer — Live Slicer (on-premise, configure /etc/uplynk.conf with matching slicerID) or Cloud Slicer Live (CMS-based). Step 3: Test — Live Channels tab, Playback tab, Test Players View link. Test players for testing/demo only.",
     "answerable": true,
     "category": "manage",
     "difficulty": "medium"
@@ -354,7 +354,7 @@
     "question": "What is the maximum file size supported by the VOD Uploader?",
     "expected_answer": "The maximum file size supported by the VOD Uploader is 90 GB.",
     "expected_sources": ["https://docs.uplynk.com/docs/add-vod-content"],
-    "evidence": "The maximum file size is 90 GB.",
+    "evidence": "The maximum file size supported by the VOD Uploader is 90 GB.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "easy"
@@ -362,9 +362,9 @@
   {
     "id": "q037",
     "question": "What are the recommended codecs and container format for uploading VOD content?",
-    "expected_answer": "The recommended video codec is H.264 or H.265, the recommended audio codec is AAC, and the recommended container is MP4. The source bitrate should not exceed 25 Mbps since higher bitrates slow down processing without noticeable quality improvement.",
-    "expected_sources": ["https://docs.uplynk.com/docs/add-vod-content"],
-    "evidence": "Recommended codecs/container: Video Codec: H.264 or H.265. Audio Codec: AAC. Container: MP4. The source's bit rate should not exceed 25 Mbps, since this will slow down processing without a noticeable improvement in output quality.",
+    "expected_answer": "The recommended formats for uploading VOD content are: Video Codec H.264 or H.265, Audio Codec AAC, and Container MP4. It is recommended to use a high-quality source, but the source's bit rate should not exceed 25 Mbps, as higher bit rates will slow down processing without a noticeable improvement in output quality.",
+    "expected_sources": ["https://docs.uplynk.com/docs/add-vod-content", "https://docs.uplynk.com/docs/encoding-profiles"],
+    "evidence": "Recommended: Video Codec H.264 or H.265, Audio Codec AAC, Container MP4. Source bit rate should not exceed 25 Mbps — higher rates slow processing without noticeable quality improvement.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "easy"
@@ -372,9 +372,9 @@
   {
     "id": "q038",
     "question": "How can I upload VOD content from an Amazon S3 private bucket?",
-    "expected_answer": "To upload from a private S3 bucket, you need to use an S3 URI and provide your access key ID and secret access key in the Key and Secret fields respectively in the VOD Uploader. Attempting to upload content from private URLs without proper credentials will typically generate a 403 Forbidden error.",
-    "expected_sources": ["https://docs.uplynk.com/docs/add-vod-content"],
-    "evidence": "Private Bucket: This requires a S3 URI. You will also need to provide your access key ID and your secret access key from within the Key and Secret options, respectively. Attempting to upload content from private URLs will typically generate a 403 Forbidden error.",
+    "expected_answer": "To upload VOD content from a private Amazon S3 bucket: Navigate to the VOD Uploader page in the CMS (under Content > VOD Uploader), select the Remote URL option, enter the S3 URI pointing to the specific media file or folder in the URL field, provide your Amazon S3 credentials by entering your Access Key ID in the Key field and your Secret Access Key in the Secret field, then click Start Upload. The VOD Uploader will fetch the content from your private S3 bucket, encode it, and add it to your CMS library.",
+    "expected_sources": ["https://docs.uplynk.com/docs/add-vod-content", "https://docs.uplynk.com/docs/vod"],
+    "evidence": "VOD Uploader: Remote URL option, enter S3 URI for file or folder, provide Access Key ID in Key field and Secret Access Key in Secret field for private bucket authentication. Fetches, encodes, and adds content to CMS library.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "medium"
@@ -382,9 +382,9 @@
   {
     "id": "q039",
     "question": "What is the default encoding profile used for VOD content, and how can I change it?",
-    "expected_answer": "By default, audio/video is encoded using the HD 720p25/30 encoding profile, which has a maximum resolution of 1280x720. To upgrade to a different encoding profile, you need to contact your account manager.",
-    "expected_sources": ["https://docs.uplynk.com/docs/add-vod-content"],
-    "evidence": "By default, audio/video will be encoded using the HD 720p25/30 encoding profile. This encoding profile has a maximum resolution of 1280x720. Please contact your account manager if you would like to upgrade to a different encoding profile.",
+    "expected_answer": "The default encoding profile for VOD content is HD 720p25/30, which has a maximum resolution of 1280x720 and uses the AVC (H.264) video codec. To change or upgrade to a different encoding profile (such as 1080p or 4K UHD), you must contact your account manager. They can add support for multiple encoding profiles to your account or upgrade your existing one.",
+    "expected_sources": ["https://docs.uplynk.com/docs/encoding-profiles", "https://docs.uplynk.com/docs/add-vod-content"],
+    "evidence": "Default encoding profile: HD 720p25/30, maximum resolution 1280x720, AVC (H.264) codec. Contact account manager to add or upgrade encoding profiles (e.g., 1080p, 4K UHD). Multiple profiles can be supported on one account.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "easy"
@@ -392,9 +392,9 @@
   {
     "id": "q040",
     "question": "How do I add multiple audio tracks to a VOD asset, and what's the maximum number supported?",
-    "expected_answer": "Use the Slicer command line with -audiodesc, -lang, and -atrack flags for each audio track. For example: ./slicer -u user -apikey key video.mp4 -audiodesc \"First Track\" -lang en -atrack 0 -audiodesc \"Second Track\" -lang sp -atrack 1. A single video may be associated with up to 31 audio tracks.",
-    "expected_sources": ["https://docs.uplynk.com/docs/add-vod-content"],
-    "evidence": "Use the following Slicer syntax to associate multiple audio tracks with a video: ... -audiodesc \"Value 1\" -lang Value 1 -atrack Value 1 -audiodesc \"Value 2\" -lang Value 2 -atrack Value 2 ... A single video may be associated with up to 31 audio tracks.",
+    "expected_answer": "There are three ways to add multiple audio tracks. 1) Through the CMS: Go to the asset detail page, open the Audio tab, click + Audio, enter a Description and Language code, provide a URL to your audio or video file (Uplynk auto-strips audio from video URLs), and click Create — repeat for each track. 2) Through the Slicer Command Line: Use -audiodesc, -lang, and -atrack flags for each track when slicing. Example: ./slicer -u username -apikey key video.mp4 -audiodesc \"First Track\" -lang en -atrack 0 -audiodesc \"Second Track\" -lang sp -atrack 1. 3) Through the API: Use the /jobs/add_track_audio endpoint to programmatically add tracks by passing a list of track dictionaries in the source parameter. Maximum: Up to 31 audio tracks via the Slicer command line, and up to 32 alternative audio tracks via the API.",
+    "expected_sources": ["https://docs.uplynk.com/docs/audio-tracks", "https://docs.uplynk.com/docs/add-vod-content", "https://docs.uplynk.com/docs/subtitles"],
+    "evidence": "Three methods: CMS Audio tab (+ Audio, Description, Language, URL), Slicer command line (-audiodesc, -lang, -atrack flags, up to 31 tracks), API /jobs/add_track_audio endpoint (up to 32 alternative tracks). Uplynk auto-strips audio from video URLs.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "medium"
@@ -402,9 +402,9 @@
   {
     "id": "q041",
     "question": "What does Slicebot do and is it supported on Windows?",
-    "expected_answer": "Slicebot monitors one or more directories for new files, and once a file is detected, it automatically slices and uploads it to the cloud. It is included with the Slicer installation but is not officially supported on Windows.",
-    "expected_sources": ["https://docs.uplynk.com/docs/automate-via-slicebot"],
-    "evidence": "Use Slicebot to monitor one or more directories for new files. Once a file is detected, it is automatically sliced and uploaded to the cloud. Slicebot is included with the Slicer installation and it is not officially supported on Windows.",
+    "expected_answer": "Slicebot is an automation tool included with the Slicer installation. It monitors one or more specified directories for new media files. When a new file is added to a monitored directory, Slicebot automatically detects it, slices it, and uploads it to the Uplynk cloud for encoding, establishing a seamless automated workflow for ingesting VOD content as soon as it is generated. Slicebot is not officially supported on Windows.",
+    "expected_sources": ["https://docs.uplynk.com/docs/automate-via-slicebot", "https://docs.uplynk.com/docs/add-vod-content", "https://docs.uplynk.com/docs/on-prem-slicer"],
+    "evidence": "Slicebot is an automation tool included with the Slicer installation. Monitors directories for new media files, automatically detects, slices, and uploads to Uplynk cloud for encoding. Not officially supported on Windows.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "easy"
@@ -412,9 +412,9 @@
   {
     "id": "q042",
     "question": "In what order are Slicebot configuration settings applied, and which takes highest precedence?",
-    "expected_answer": "Slicebot settings are applied in this order: 1) [Global] section of the main configuration file, 2) Directory-specific sections in the main configuration file, 3) File-specific configuration file, 4) File name. Settings defined within a file name take the highest precedence and override any conflicting settings defined elsewhere.",
-    "expected_sources": ["https://docs.uplynk.com/docs/automate-via-slicebot"],
-    "evidence": "Settings will be applied in the following order: 1. [Global] section of the main configuration file. 2. Directory-specific sections in the main configuration file. 3. File-specific configuration file. 4. File name. As a result, settings defined within a file name will take precedence over any conflicting settings defined elsewhere.",
+    "expected_answer": "Slicebot configuration settings are applied in the following order: 1) Global section of the main configuration file, 2) Directory-specific sections in the main configuration file, 3) File-specific configuration file (a .cfg file named after the specific media file), 4) File name (settings defined directly within the source media's file name). Because they are applied last in this sequence, settings defined within a file name take the highest precedence and will override any conflicting settings defined elsewhere.",
+    "expected_sources": ["https://docs.uplynk.com/docs/automate-via-slicebot", "https://docs.uplynk.com/docs/on-prem-slicer"],
+    "evidence": "Settings applied in order: 1) Global section of main config file, 2) Directory-specific sections in main config file, 3) File-specific configuration file (.cfg named after media file), 4) File name. File name settings take highest precedence, overriding all conflicting settings.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "medium"
@@ -422,9 +422,9 @@
   {
     "id": "q043",
     "question": "How do I test a Slicebot configuration without actually processing any files?",
-    "expected_answer": "Use the --dry-run option when starting Slicebot: ./slicebot --dry-run slicebot.cfg. This tests your configuration without processing files.",
-    "expected_sources": ["https://docs.uplynk.com/docs/automate-via-slicebot"],
-    "evidence": "Use --dry-run option to test your configuration without processing files. ./slicebot --dry-run slicebot.cfg",
+    "expected_answer": "To test a Slicebot configuration without processing any files, use the --dry-run option when starting Slicebot from the command line: ./slicebot --dry-run slicebot.cfg (replace slicebot.cfg with the actual path to your configuration file if it is named differently or located in another directory).",
+    "expected_sources": ["https://docs.uplynk.com/docs/automate-via-slicebot", "https://docs.uplynk.com/docs/vod"],
+    "evidence": "Use --dry-run option to test configuration without processing files. Command: ./slicebot --dry-run slicebot.cfg.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "easy"
@@ -432,9 +432,9 @@
   {
     "id": "q044",
     "question": "How do Slicebot HTTP notifications work, and what information is included in the POST request?",
-    "expected_answer": "Slicebot can submit HTTP POST requests when slicing starts (start_url), completes (done_url), or fails (fail_url). The POST uses application/x-www-form-urlencoded content type and includes parameters: filename (full path and filename), asset_id (unique ID of the new asset), external_id, description, and status (ok or error). Custom query string parameters in the URL configuration are automatically stripped and inserted into the request body. If notification fails, Slicebot retries based on notify_retries (default 3) with a pause of notify_retry_wait (default 10 seconds) between attempts.",
-    "expected_sources": ["https://docs.uplynk.com/docs/automate-via-slicebot"],
-    "evidence": "HTTP notifications provide an additional way to integrate a system with your content production workflow. This type of notification allows Slicebot to submit a HTTP POST request whenever one of the following events takes place: Slicing Starts (start_url), Slicing Completes (done_url), Slicing Error (fail_url). Slicebot will submit a HTTP POST request using the default Internet media type (i.e., application/x-www-form-urlencoded). The body of this request will consist of: filename, asset_id, external_id, description, status. Any custom query string parameters defined in the configuration setting will be automatically stripped from the request and inserted into the request body.",
+    "expected_answer": "Slicebot can be configured to submit HTTP POST requests to your web server when specific slicing events occur, using three URL settings: start_url (slicing starts), done_url (slicing completes successfully), fail_url (slicing error occurs). The POST uses application/x-www-form-urlencoded media type. If notification fails (server unreachable or non-200 response), Slicebot reattempts based on notify_retries and notify_retry_wait settings. The POST body includes: filename (full path and filename), asset_id (system-generated unique ID of the new asset), external_id (from configuration or empty string), description (from configuration or empty string), and status ('ok' or 'error'). Custom query string parameters included in configured URLs (e.g., http://www.example.com/handler?custom=1234) are automatically stripped from the URL and inserted directly into the POST request body.",
+    "expected_sources": ["https://docs.uplynk.com/docs/automate-via-slicebot", "https://docs.uplynk.com/docs/live-events"],
+    "evidence": "HTTP notifications via POST on slicing events: start_url (starts), done_url (completes), fail_url (error). Media type: application/x-www-form-urlencoded. Retries on failure per notify_retries and notify_retry_wait. POST body: filename, asset_id, external_id, description, status ('ok'/'error'). Custom query string parameters auto-stripped from URL and inserted into POST body.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "hard"
@@ -442,9 +442,9 @@
   {
     "id": "q045",
     "question": "How do I gracefully shut down a running Slicebot session?",
-    "expected_answer": "The recommended method is to use the SIGINT signal by running: kill -SIGINT SlicebotPID. This signal allows Slicebot to finish the current slicing job before shutting down. Otherwise, Slicebot runs indefinitely until manually interrupted or it encounters a fatal error causing it to exit with a non-zero code.",
+    "expected_answer": "To gracefully shut down a running Slicebot session, manually interrupt it using the SIGINT signal. This is recommended because it allows Slicebot to finish its current slicing job before completely shutting down. Run the following command: kill -SIGINT SlicebotPID (replace SlicebotPID with the actual Process ID of your running Slicebot instance).",
     "expected_sources": ["https://docs.uplynk.com/docs/automate-via-slicebot"],
-    "evidence": "Slicebot runs indefinitely until one of the following conditions is true: It is manually interrupted. The recommended method of interrupting Slicebot is through the SIGINT signal. This signal allows Slicebot to finish the current slicing job before shutting down. Pass this signal to Slicebot by running the following command: kill -SIGINT SlicebotPID",
+    "evidence": "Graceful shutdown via SIGINT signal: kill -SIGINT SlicebotPID. Allows Slicebot to finish current slicing job before shutting down. Replace SlicebotPID with actual Process ID.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "easy"
@@ -452,9 +452,9 @@
   {
     "id": "q046",
     "question": "What ad-related APIs does Uplynk provide for managing monetization?",
-    "expected_answer": "Uplynk provides four monetize APIs: Ads (retrieves information about ads and ad settings), Ad Server Debug (retrieves information about ad jobs), Syndication (administers publishing configurations and schedules, validates stream URLs, and starts/stops publishing to social media platforms), and Clip & Draft Clip (manages clips and draft clips).",
-    "expected_sources": ["https://docs.uplynk.com/reference/getting-started"],
-    "evidence": "Monetize: Ads - Retrieves information about ads and ad settings. Ad Server Debug - Retrieves information about ad jobs. Syndication - Administers publishing configurations and schedules, validates stream URLs, and starts/stops publishing to social media platforms. Clip & Draft Clip - Manage clips and draft clips.",
+    "expected_answer": "Uplynk provides several APIs for ad-related monetization spanning multiple categories. Monetize APIs: Ads API (retrieves ad configurations and settings), Ad Server Debug API (retrieves detailed ad job information for troubleshooting ad requests/responses from third-party servers). Analytics & Monitoring: Ads Stats API (ad performance insights with endpoints for ad beacons, ad jobs, ad requests including missed opportunities and failure reasons, and ad responses). Delivery & Integration: Ping API (client-side ad tracking, player time tracking, VAST/VPAID ad integration), Preplay API (pre-playback ad break information, enables tracking like Ad Impressions and Video Views via ad.pingf parameter). Content & Ad Break Management: Asset Reprocessing API (manage and insert ad breaks into existing VOD assets), Live Slicer/Slicer APIs (mark immediate ad breaks in live streams or schedule future ad breaks and content boundaries). These APIs work together from requesting ads via third-party servers (like Google Ad Manager or FreeWheel) to stitching them into the stream and tracking performance.",
+    "expected_sources": ["https://docs.uplynk.com/docs/ads", "https://docs.uplynk.com/reference/getting-started"],
+    "evidence": "Monetize: Ads API (ad configurations/settings), Ad Server Debug API (ad job troubleshooting). Analytics: Ads Stats API (ad beacons, jobs, requests, responses). Delivery: Ping API (VAST/VPAID integration, player tracking), Preplay API (pre-playback ad breaks, ad.pingf parameter). Management: Asset Reprocessing API (insert ad breaks in VOD), Live Slicer APIs (immediate/scheduled ad breaks in live streams).",
     "answerable": true,
     "category": "monetize",
     "difficulty": "easy"
@@ -462,9 +462,9 @@
   {
     "id": "q047",
     "question": "What is Slate in Uplynk and when is it used?",
-    "expected_answer": "Slate is a placeholder screen used when content or ads are not available during a stream. System slate is already encoded with two-second media segments. It is recommended to re-encode slate with two-second media segments to reduce the time a player must wait before switching back to main content.",
-    "expected_sources": ["https://docs.uplynk.com/docs/glossary"],
-    "evidence": "Slate - Placeholder screen used when content or ads are not available.",
+    "expected_answer": "Slate is a placeholder video or screen used when standard content or advertisements are not available, ensuring viewers experience a continuous stream rather than a blank screen. It is used in several scenarios: Live Events (automatically inserted) — Pre-Event Slate (before scheduled event), Post-Event Slate (after event, configurable to loop, play once, or set duration), Missing Content Slate (when Live Slicer stops producing content), Ad Slate (during ad breaks with insufficient inventory). Live Events (manually inserted) — Mid-Event Slate (operator can insert via Dashboard's Switcher pane). Content Restrictions — Conditional Blackout Slate (alternate content for audiences restricted due to broadcasting rights). Boundaries and Ad Replacement — used to replace skipped content or fill remainder of ad boundaries when dynamic ads run short.",
+    "expected_sources": ["https://docs.uplynk.com/docs/live-events", "https://docs.uplynk.com/docs/blackout", "https://docs.uplynk.com/reference/get-list-of-slates"],
+    "evidence": "Slate: Placeholder video/screen when content or ads unavailable. Used for: Pre-Event Slate (before event), Post-Event Slate (after event, loop/play once/set duration), Missing Content Slate (slicer stops), Ad Slate (insufficient ad inventory), Mid-Event Slate (manual via Switcher), Conditional Blackout Slate (restricted audiences), Boundary replacement (skipped content or short dynamic ads).",
     "answerable": true,
     "category": "monetize",
     "difficulty": "easy"
@@ -472,9 +472,9 @@
   {
     "id": "q048",
     "question": "What types of log file delivery does Uplynk offer and what data do they contain?",
-    "expected_answer": "Uplynk offers two types of log delivery: Log File Delivery for operational playback data, and Ad Log File Delivery for ad-specific playback data. Both provide structured log exports.",
-    "expected_sources": ["https://docs.uplynk.com/", "https://docs.uplynk.com/docs/glossary"],
-    "evidence": "Analyze: Reports, Log File Delivery, Ad Log File Delivery. Log File Delivery / Ad Log File Delivery - Structured log exports containing operational or ad-specific playback data.",
+    "expected_answer": "Uplynk offers two main types of log file delivery, both pushed to Amazon S3 buckets. 1) Standard Log File Delivery: Gzip-compressed plain text files with tab-separated values containing granular operational and playback data. Event types include: Playback Events (asset_play_started, event_play_started, session_created, slice_played), Live Event Tracking (event_ping triggered every 10 minutes for simultaneous viewer estimates), Asset Management (asset_deleted notifications), and Ad Events (ad_beacon_sent and ad_request_error). 2) Ad Log File Delivery: Compressed CSV files focused on ad performance, containing: Jobs (transactions and beaconing data for ad breaks with channel, asset type, viewer ID), Transactions (specific ad requests and responses from ad decision servers — wrapper or creative), and Beaconing Data (tracking data reported back to ad decision servers). Both log types help monitor system health, audit playback sessions, and analyze ad delivery performance.",
+    "expected_sources": ["https://docs.uplynk.com/docs/log-file-delivery", "https://docs.uplynk.com/docs/ad-log-file-delivery", "https://docs.uplynk.com/docs/ads-1"],
+    "evidence": "Standard Log File Delivery: Gzip-compressed tab-separated plain text, event types include asset_play_started, event_play_started, session_created, slice_played, event_ping, asset_deleted, ad_beacon_sent, ad_request_error. Ad Log File Delivery: Compressed CSV, contains Jobs (ad break data), Transactions (ad requests/responses), Beaconing Data (tracking). Both delivered to Amazon S3 buckets.",
     "answerable": true,
     "category": "analyze",
     "difficulty": "easy"
@@ -482,9 +482,9 @@
   {
     "id": "q049",
     "question": "What is the purpose of the Ping API?",
-    "expected_answer": "The Ping API provides player time tracking, triggered events, and playhead updates. It is also used for VAST and VPAID ad integration.",
-    "expected_sources": ["https://docs.uplynk.com/reference/getting-started"],
-    "evidence": "Ping - Provides player time tracking, triggered events, and playhead updates, also used for VAST and VPAID ad integration.",
+    "expected_answer": "The Ping API serves as a continuous communication bridge between the media player and the Uplynk system during an active viewing session. Its purposes include: Player Tracking (reporting current playback time, playhead updates, and triggered events such as playback start or viewer seeks), Playback Synchronization (the system returns the exact subsequent time at which the player should submit its next ping request), and Ad Integration and Delivery (essential for VAST and VPAID ad integration — for live and linear streams it returns data about upcoming ad breaks including Linear Ad Data and specific ad creative parameters like FreeWheel creative parameters). The Ping API must be enabled during the initial playback request by adding the ad.cping=1 parameter to your Preplay request token. Attempting to use it without enabling it first may adversely affect ad event tracking.",
+    "expected_sources": ["https://docs.uplynk.com/reference/ping-v2", "https://docs.uplynk.com/reference/preplay-v2"],
+    "evidence": "Ping API: Continuous communication bridge between player and Uplynk. Player Tracking (playback time, playhead updates, triggered events). Playback Synchronization (returns next ping time). Ad Integration (VAST/VPAID, Linear Ad Data, FreeWheel creative parameters). Must enable with ad.cping=1 in Preplay request token.",
     "answerable": true,
     "category": "deliver",
     "difficulty": "easy"
@@ -492,9 +492,9 @@
   {
     "id": "q050",
     "question": "What does the Channel Scheduler API allow you to manage?",
-    "expected_answer": "The Channel Scheduler API manages live channel schedule entries, allowing you to control the scheduling of content on live channels.",
-    "expected_sources": ["https://docs.uplynk.com/reference/getting-started"],
-    "evidence": "Channel Scheduler - Manages live channel schedule entries.",
+    "expected_answer": "The Channel Scheduler API (also referred to as the Schedule API) manages schedule entries associated with live channels that support scheduled assets and ad breaks, helping automate live content scheduling. Capabilities include: Add Schedule Entries (individual assets, ad breaks, or Live Slicers to a channel's timeline), Bulk Operations (add an entire playlist's assets and ad breaks at once, or delete multiple entries within a date range), Retrieve Schedules (all entries within a specific time period or a single entry's details), Modify Schedules (update start times, durations, or associated assets and ad breaks), and Delete Entries (specific entries, or an entry along with all linked playlist entries). By managing these entries, you define exactly when specific content or ad breaks will replace the live feed during playout.",
+    "expected_sources": ["https://docs.uplynk.com/reference/scheduled-entries", "https://docs.uplynk.com/docs/channels"],
+    "evidence": "Channel Scheduler API (Schedule API): Manages schedule entries for live channels. Add individual entries (assets, ad breaks, Live Slicers). Bulk operations (add entire playlists, delete by date range). Retrieve schedules (by time period or specific entry). Modify entries (start times, durations, assets, ad breaks). Delete entries (individual or with linked playlist entries). Defines when content/ad breaks replace live feed during playout.",
     "answerable": true,
     "category": "manage",
     "difficulty": "easy"
@@ -502,9 +502,9 @@
   {
     "id": "q051",
     "question": "What is the difference between Dynamic Ad Insertion and Server-Side Ad Insertion in Uplynk?",
-    "expected_answer": "Dynamic Ad Insertion (DAI) refers to ads inserted at playback time from external sources such as FreeWheel or GAM. Server-Side Ad Insertion (SSAI) refers to server-injected ads that deliver seamless playback experiences and reduce ad-blocking. DAI describes inserting ads dynamically at playback time from external ad sources, while SSAI specifically refers to the server-side injection method that prevents ad-blocking and ensures seamless playback.",
-    "expected_sources": ["https://docs.uplynk.com/docs/glossary"],
-    "evidence": "Dynamic Ad Insertion (DAI) - Ads inserted at playback time from external sources such as FreeWheel or GAM. SSAI (Server-Side Ad Insertion) - Server-injected ads that deliver seamless playback experiences and reduce ad-blocking.",
+    "expected_answer": "DAI and SSAI are closely related concepts describing different aspects of the advertising workflow — Uplynk uses SSAI to deliver DAI. DAI (Dynamic Ad Insertion) refers to the timing and sourcing: instead of ads being hardcoded into a video file, they are dynamically requested and inserted at the exact time of playback from external Ad Decision Servers (such as Google Ad Manager or FreeWheel) based on rules, targeting, and bids. SSAI (Server-Side Ad Insertion) refers to the method of delivery: once dynamic ads are chosen via DAI, SSAI stitches those ads directly into the video stream (manifest file) on the server level before reaching the viewer's player. Combined via Uplynk's Smartplay feature, they enable personalization (ads targeted to individual viewers at playback time), seamless experience (smooth TV-like transitions without buffering), and ad-blocker evasion (ads delivered as part of the primary video stream, making them indistinguishable to client-side blockers).",
+    "expected_sources": ["https://docs.uplynk.com/docs/glossary", "https://docs.uplynk.com/docs/ads"],
+    "evidence": "DAI: Timing and sourcing — ads dynamically requested at playback time from external ADS (GAM, FreeWheel) based on rules, targeting, bids. SSAI: Method of delivery — stitches ads into video stream/manifest on server level before reaching player. Combined via Smartplay: Personalization (per-viewer targeting), seamless transitions (no buffering), ad-blocker evasion (ads part of primary stream).",
     "answerable": true,
     "category": "monetize",
     "difficulty": "medium"
@@ -512,9 +512,9 @@
   {
     "id": "q052",
     "question": "What streaming statistics APIs does Uplynk provide for monitoring live and VOD performance?",
-    "expected_answer": "Uplynk provides five analytics APIs: Stream Information ID3, Live Streaming Statistics (retrieves the latest statistics for live channels and events), VOD Streaming Stats (retrieves the latest statistics for VOD content), DRM Statistics, and Ads Statistics.",
-    "expected_sources": ["https://docs.uplynk.com/reference/getting-started"],
-    "evidence": "Analyze: Stream Information ID3. Live Streaming Statistics - Retrieves the latest statistics for live channels and events. VOD Streaming Stats - Retrieves the latest statistics for video-on-demand (VOD) content. DRM Statistics. Ads Statistics.",
+    "expected_answer": "Uplynk provides several Analyze APIs. Live Streaming Statistics API: Retrieves latest stats for live channels and events (typically ~1 minute delay), including concurrent/new playback sessions, missing content slate or ad slate sessions, and authentication failures; endpoints for single or multiple live streams. VOD Streaming Statistics API: Retrieves latest VOD stats aggregated over one-minute periods, including new playback requests, sessions where playback started, error tracking (authentication failures), and manifest/ad request latency; endpoints for single asset, multiple assets, all assets, or summarized views. Additional APIs: Ads Statistics API (ad performance including beacons, jobs, requests, responses — /adrequest endpoint identifies missed ad opportunities), DRM Statistics API (DRM-protected playback activity, license success/failure rates, key exchanges across Widevine, FairPlay, PlayReady), and Premium Zone Statistics API (dedicated server health and manifest errors). These APIs comprehensively track viewer engagement, system health, and monetization performance.",
+    "expected_sources": ["https://docs.uplynk.com/reference/live-streaming-statistics", "https://docs.uplynk.com/reference/delivery-statistics"],
+    "evidence": "Live Streaming Statistics: Concurrent/new sessions, missing content/ad slate, auth failures, ~1 min delay. VOD Streaming Statistics: New requests, started sessions, errors, latency, one-minute aggregation, single/multiple/all asset endpoints. Ads Statistics: Beacons, jobs, requests, responses, /adrequest for missed opportunities. DRM Statistics: License success/failure, key exchanges (Widevine, FairPlay, PlayReady). Premium Zone Statistics: Server health, manifest errors.",
     "answerable": true,
     "category": "analyze",
     "difficulty": "medium"
@@ -522,9 +522,9 @@
   {
     "id": "q053",
     "question": "What is the difference between a Live Channel and a Live Event in Uplynk?",
-    "expected_answer": "A Live Channel is a persistent live stream delivering real-time content from an encoder or source, typically running 24/7. A Live Event is a scheduled, one-time real-time broadcast, such as a sports game. Channels are ongoing and persistent, while events are time-limited and scheduled.",
-    "expected_sources": ["https://docs.uplynk.com/docs/glossary"],
-    "evidence": "Live Channel - A persistent live stream delivering real-time content from an encoder or source. Live Event - A scheduled, one-time real-time broadcast (e.g., a sports game).",
+    "expected_answer": "The primary difference lies in duration and intended use case. Live Channel: Designed for continuous 24/7 broadcasting, representing a live linear stream that follows a timeline to schedule live feeds, on-demand content, and ad breaks — like a traditional TV network. If there is a gap or blackout, the channel automatically loops designated slate to keep the stream active. Live Event: Designed for broadcasts with a finite duration (concerts, lectures, sporting events) with specific start and end times. Before the event, a looped pre-event video (slate) can be presented to viewers. Once concluded, a live event can be immediately converted into a VOD asset for instant replay. In short, use a Live Channel for ongoing 24/7 linear programming and a Live Event for one-off broadcasts with a clear beginning and end.",
+    "expected_sources": ["https://docs.uplynk.com/docs/channels", "https://docs.uplynk.com/docs/live-events"],
+    "evidence": "Live Channel: Continuous 24/7 broadcasting, timeline-based scheduling of live feeds/VOD/ad breaks, auto-loops slate during gaps/blackouts. Live Event: Finite duration (concerts, sports), specific start/end times, pre-event slate loop, can be converted to VOD for instant replay after conclusion.",
     "answerable": true,
     "category": "manage",
     "difficulty": "medium"
@@ -532,9 +532,9 @@
   {
     "id": "q054",
     "question": "What are all the different methods for ingesting content into the Uplynk platform, both VOD and live?",
-    "expected_answer": "For VOD content: the VOD Uploader (supporting local files, Amazon S3 buckets, and HTTP/HTTPS URLs), the Slicer command line, and Slicebot for automated directory monitoring. For live content: the On-Prem Live Slicer (supporting UDP, SDI, RTMP, SRT, TCP inputs) and Cloud Slicer Live (supporting SRT and RTMP in the cloud without on-premise hardware).",
-    "expected_sources": ["https://docs.uplynk.com/docs/vod", "https://docs.uplynk.com/docs/add-vod-content", "https://docs.uplynk.com/docs/cloud-slicer-live"],
-    "evidence": "On-demand content may be added through one of the following methods: Manually through the VOD Uploader, Manually through the Slicer, Automatically through Slicebot. VOD Uploader allows you to: Bulk upload a folder's content from your local machine or an Amazon S3 bucket. Upload the desired file(s) from your local machine. Upload a single media file at a time from a public HTTP/HTTPS URL. The Cloud Slicer Live (CSL) service allows the customer to instance a slicer within the Uplynk cloud environment. This allows you to ingest and encode content without on-premise hardware.",
+    "expected_answer": "Uplynk offers several methods for both VOD and Live ingestion. VOD: 1) VOD Uploader (CMS) — web-based tool for individual files, bulk folder uploads, or remote URLs (HTTP/HTTPS, Dropbox, Amazon S3). 2) Slicer Application — desktop app for Windows/macOS to manually drag and drop media for slicing, encoding, and upload. 3) Slicebot/Command Line — automation tool that monitors a local directory and auto-ingests new files. 4) Smartplay: Ingest (VOD) — ingests pre-encoded VOD via HLS .m3u8 manifest URL, can store within Uplynk or reference externally. Live: 1) Live Slicer — on-premise Linux daemon capturing live feeds (SDI, UDP, RTMP, SRT, TCP), encodes and pushes to live channels/events. 2) Cloud Slicer Live (CSL) — cloud-hosted service ingesting live streams (SRT, RTMP) without on-premise hardware. 3) CameraSlicer — simplified alternative for streaming live events when full Live Slicer flexibility isn't needed. 4) Smartplay: Ingest (Live) — ingests pre-encoded live linear streams via external encoder's .m3u8 URL, can link to live channels and auto-generate live-to-VOD assets.",
+    "expected_sources": ["https://docs.uplynk.com/docs/smartplay-ingest", "https://docs.uplynk.com/docs/add-vod-content"],
+    "evidence": "VOD methods: VOD Uploader (local/S3/HTTP/Dropbox), Slicer Application (Windows/macOS drag-and-drop), Slicebot (automated directory monitoring), Smartplay: Ingest VOD (pre-encoded .m3u8). Live methods: Live Slicer (on-premise, SDI/UDP/RTMP/SRT/TCP), Cloud Slicer Live (cloud, SRT/RTMP), CameraSlicer (simplified live events), Smartplay: Ingest Live (pre-encoded .m3u8, live-to-VOD).",
     "answerable": true,
     "category": "acquire",
     "difficulty": "medium"
@@ -542,9 +542,9 @@
   {
     "id": "q055",
     "question": "How do ad-related standards like VAST, VMAP, and SCTE-35 work together for ad insertion in video streams?",
-    "expected_answer": "SCTE-35 provides standards and ad markers used in video streams to indicate ad insertion points — where ads should be placed. VAST and VMAP are industry standards for defining ad creatives and ad break structure — what ads to play and how breaks are organized. Together, SCTE-35 signals the positions for ad breaks in the stream, while VAST/VMAP defines the ad content and break layout.",
-    "expected_sources": ["https://docs.uplynk.com/docs/glossary"],
-    "evidence": "SCTE-35 - Standards and ad markers used in video streams to indicate ad insertion points. VAST / VMAP - Industry standards for defining ad creatives and ad break structure.",
+    "expected_answer": "These three standards work together for seamless ad insertion. SCTE-35 (The Trigger): Digital markers embedded in the video stream (especially live broadcasts) that signal exactly when an ad break is about to occur and how long it will last. VMAP (The Schedule): Video Multiple Ad Playlist defines the overall structure of ad breaks — when they should happen (pre-roll, mid-roll, post-roll) and what to request for each slot. For VOD content, Uplynk can use VMAP to manage all ad requests across all ad breaks. VAST (The Creative): Video Ad Serving Template delivers the actual ad content — the Ad Decision Server responds with a VAST payload containing the video file (creative) and tracking URLs (beacons) for measuring impressions, viewability, and interactions. In Uplynk's workflow: A SCTE-35 marker signals an upcoming ad break during a live stream, Uplynk requests ads from a third-party server (like GAM or FreeWheel), the server responds with VMAP (for multiple ads/breaks) or VAST (specific creatives), and Uplynk dynamically stitches ads into the stream via SSAI for a seamless, TV-like experience that bypasses ad blockers.",
+    "expected_sources": ["https://docs.uplynk.com/docs/glossary", "https://docs.uplynk.com/docs/ads"],
+    "evidence": "SCTE-35: Digital markers in video stream signaling ad break timing and duration. VMAP: Defines ad break structure (pre/mid/post-roll, per-slot requests). VAST: Delivers ad creatives and tracking URLs (beacons) from Ad Decision Server. Workflow: SCTE-35 triggers break, Uplynk requests from ADS (GAM/FreeWheel), receives VMAP/VAST response, stitches via SSAI.",
     "answerable": true,
     "category": "monetize",
     "difficulty": "medium"
@@ -552,9 +552,9 @@
   {
     "id": "q056",
     "question": "Compare the On-Prem Slicer and Cloud Slicer Live — what are the key differences in setup, hosting, and capabilities?",
-    "expected_answer": "The On-Prem Slicer runs as a Linux daemon on customer-owned hardware (requiring quad-core x86-64 CPU, 6 GB RAM, 80 GB storage, Ubuntu Linux) and supports five input types: UDP, SDI (via Blackmagic DeckLink), RTMP, SRT, and TCP. Cloud Slicer Live runs entirely in Uplynk's cloud, eliminating on-premise hardware and supporting SRT and RTMP protocols. CSL offers unique features like auto-start/auto-stop, input sharing between slicers, built-in link monitoring, and log viewing through the CMS. The On-Prem Slicer provides full control over hardware and configuration, while CSL eliminates maintenance, monitoring, and upgrade overhead.",
-    "expected_sources": ["https://docs.uplynk.com/docs/on-prem-slicer", "https://docs.uplynk.com/docs/cloud-slicer-live"],
-    "evidence": "The On-Prem Slicer (aka Live Slicer) captures content from a live signal and sends it to the cloud for encoding. This tool runs as a daemon process on a Linux system. CPU: Quad-core x86-64 (2GHz). Memory: 6 GB. Storage: 80 GB. OS: Optimized for Ubuntu Linux 24.04 LTS. The broadcasting infrastructure must transmit data to the Live Slicer using one of the following technologies: UDP, SDI, RTMP, SRT, TCP. The Cloud Slicer Live (CSL) service allows the customer to instance a slicer within the Uplynk cloud environment. This allows you to ingest and encode content without on-premise hardware, thereby eliminating the resources and expertise required to build the environment, download and configure the slicer application, and perform ongoing maintenance, monitoring, and upgrades of the system.",
+    "expected_answer": "Key differences across three areas. Hosting & Infrastructure: On-Prem Slicer runs locally as a Linux daemon (optimized for Ubuntu) on your own hardware (minimum Quad-core CPU, 6GB RAM, 80GB storage), with you responsible for maintenance, monitoring, and upgrades. Cloud Slicer Live is hosted entirely in Uplynk's cloud, eliminating on-premise hardware and OS maintenance. Setup & Configuration: On-Prem requires downloading, installing, and manually editing /etc/uplynk.conf for inputs, API ports, TLS certificates, authentication, and firewall configuration. CSL is instanced via the CMS web interface — create a slicer, select geographic region, choose streaming protocol, and assign encoding profile. Capabilities & Inputs: On-Prem captures live signals from local broadcast hardware (SDI via Blackmagic DeckLink cards) and IP-based feeds (UDP, TCP, RTMP, SRT), with real-time control via Live Slicer API for ad breaks and content replacement. CSL uses only IP-based protocols (RTMP, SRT Push/Pull) from source encoders over the internet, but includes cloud-native features like AutoStart/AutoStop, Input Sharing (one source to multiple secondary slicers), and built-in SRT link monitoring in the dashboard.",
+    "expected_sources": ["https://docs.uplynk.com/docs/cloud-slicer-live", "https://docs.uplynk.com/docs/on-prem-slicer"],
+    "evidence": "Hosting: On-Prem on local hardware (Linux daemon, Ubuntu, Quad-core CPU, 6GB RAM, 80GB storage, user-maintained). CSL in Uplynk cloud (no hardware/OS maintenance). Setup: On-Prem manual config (/etc/uplynk.conf, inputs, API ports, TLS, firewalls). CSL via CMS web interface (region, protocol, encoding profile). Capabilities: On-Prem supports SDI (Blackmagic DeckLink), UDP, TCP, RTMP, SRT, Live Slicer API control. CSL supports RTMP, SRT Push/Pull only, adds AutoStart/AutoStop, Input Sharing, SRT link monitoring.",
     "answerable": true,
     "category": "acquire",
     "difficulty": "hard"
@@ -562,9 +562,9 @@
   {
     "id": "q057",
     "question": "How does the end-to-end live streaming workflow differ from the VOD workflow in Uplynk?",
-    "expected_answer": "Live streaming requires setting up a Live Channel, installing a Live Slicer or Cloud Slicer Live, and continuously capturing real-time feeds via SDI/UDP/RTMP/SRT/TCP. Content is encoded into H.264/H.265 and AAC in the cloud and served via CDN in real time, with features like timeshifting and configurable latency (Default ~60s, Low ~20s, Lowest ~15s). VOD workflows involve uploading pre-recorded content through the VOD Uploader, Slicer command line, or Slicebot automation. VOD content is processed once and stored as library assets for on-demand playback, while live content is continuously processed and streamed in real time.",
-    "expected_sources": ["https://docs.uplynk.com/docs/live", "https://docs.uplynk.com/docs/vod"],
-    "evidence": "A live linear stream typically establishes a 24/7 audio/video feed from content captured via SDI or UDP. Set up a live linear stream by configuring the following components: Live Channel, Slicer, Media Player. Our cloud encoders encode audio/video into H.264/H.265 and AAC. On-demand content may be added through one of the following methods: Manually through the VOD Uploader, Manually through the Slicer, Automatically through Slicebot. The Slicer processes on-demand content and sends it to the cloud for encoding, while Slicebot automates this process by monitoring a directory for new files.",
+    "expected_answer": "Both workflows use the same core encoding, storage, and delivery infrastructure but differ in four key areas. 1) Ingestion and Processing: Live content is continuously captured in real-time from a source feed (SDI, UDP, etc.) using a Live Slicer or Cloud Slicer Live, running indefinitely (Live Channel) or for a scheduled duration (Live Event). VOD content is ingested as static pre-recorded files using VOD Uploader, Slicer application, or Slicebot — once uploaded and encoded, it's stored permanently in the content library. 2) Ad Insertion Timing: Live ads are requested dynamically during playback when an ad break is detected. VOD ads (pre-roll, mid-roll, post-roll) are determined and requested upon initiating playback and stitched into the manifest before video starts (Virtual Linear Playlists alter this to mimic live ad requests). 3) Manifest Generation: Live manifests are continuously updated with new segments as the broadcast progresses, viewers watch at the live edge with optional Live Timeshifting. VOD manifests are fully generated at session start with complete segment and ad lists. 4) Lifecycle: Live broadcasts can be automatically converted to VOD assets (Live-to-VOD) for immediate replay. VOD assets persist in the library indefinitely.",
+    "expected_sources": ["https://docs.uplynk.com/docs/live", "https://docs.uplynk.com/docs/smartplay-ingest"],
+    "evidence": "Ingestion: Live continuous real-time capture (SDI/UDP via Live Slicer/CSL), VOD static file upload (VOD Uploader/Slicer/Slicebot). Ad Insertion: Live dynamic during playback, VOD all ads at session start (Virtual Linear Playlists mimic live behavior). Manifests: Live continuously updated at live edge with Timeshifting, VOD fully generated at start. Lifecycle: Live can convert to VOD (Live-to-VOD), VOD persists indefinitely.",
     "answerable": true,
     "category": "general",
     "difficulty": "hard"
@@ -572,9 +572,19 @@
   {
     "id": "q058",
     "question": "How does Uplynk handle content protection using DRM across different streaming protocols?",
-    "expected_answer": "Uplynk supports three DRM formats tied to streaming protocols: FairPlay for Apple HLS, PlayReady for MPEG-DASH (Microsoft), and Widevine for MPEG-DASH (Google). DRM licenses are issued to players that are allowed to play back DRM-protected content. The On-Prem Slicer offers three DRM modes via the drm_mode setting: none (no DRM), regular (requires signed playback URLs), and studio (requires both signed playback URLs and Studio DRM encryption). Content protection uses encryption and licensing mechanisms to restrict playback access to authorized users.",
-    "expected_sources": ["https://docs.uplynk.com/docs/glossary", "https://docs.uplynk.com/docs/on-prem-slicer"],
-    "evidence": "Content Protection / DRM - Encryption and licensing mechanisms that restrict playback access to authorized users. FairPlay - Apple's DRM format, supported by Apple HLS. PlayReady - Microsoft's DRM format, supported by MPEG-DASH. Widevine - Google's DRM format, supported by MPEG-DASH. DRM License - We issue DRM licenses to players that are allowed to playback our DRM content. drm_mode - Determines the security level for CMS assets. Valid values: none, regular (signed playback URL), studio (signed playback URL and Studio DRM).",
+    "expected_answer": "Uplynk handles content protection through Studio DRM, which encrypts video content and enforces security policies. For HLS: Apple FairPlay Streaming (FPS) with AES-128 CBCS encryption, targeting iOS, Apple TV, and Safari on macOS. The player requests a Server Playback Context (SPC) message sent to Uplynk's license server, which verifies the DRM policy and forwards to Apple's FPS key server, returning the Content Key Context (CKC) for playback. For MPEG-DASH: Google Widevine (Android, Chrome, Chromecast) and Microsoft PlayReady (Roku, Xbox, Microsoft Edge), both using AES-128 CENC encryption. The player submits a license request to Uplynk's license server; if the Studio DRM policy is satisfied, Uplynk generates a license via Widevine or PlayReady servers and delivers the encrypted Content Key. Regardless of protocol, playback requires a license request where Uplynk evaluates Studio DRM Policies, which can enforce conditions like device restrictions, HDCP requirements, or time limits for rentals and offline viewing.",
+    "expected_sources": ["https://docs.uplynk.com/docs/studio-digital-rights-management", "https://docs.uplynk.com/docs/google-widevine-and-microsoft-playready-drm", "https://docs.uplynk.com/docs/apple-fairplay-drm", "https://docs.uplynk.com/docs/content-protection"],
+    "evidence": "Studio DRM: HLS uses Apple FairPlay (AES-128 CBCS) for iOS/Apple TV/Safari — SPC/CKC workflow via license server. MPEG-DASH uses Google Widevine (Android/Chrome/Chromecast) and Microsoft PlayReady (Roku/Xbox/Edge) with AES-128 CENC — license request workflow. Studio DRM Policies enforce viewing conditions (device restrictions, HDCP, time limits for rentals/offline).",
+    "answerable": true,
+    "category": "deliver",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q059",
+    "question": "What is the maximum number of concurrent viewers that Uplynk can support on a single live channel?",
+    "expected_answer": "Based on the provided documentation, there is no specified maximum limit for the number of concurrent viewers Uplynk can support on a single live channel. The documentation notes that once a live linear feed is processed into a stream, it is served via Uplynk's CDN (Content Delivery Network) service. This infrastructure is designed to efficiently deliver data worldwide, implying it scales to support large audiences, but a specific numerical cap is not mentioned. Note: There is a viewer limit setting called livepreview_max_viewers, but this specifically applies to the number of people who can simultaneously watch the low-latency Live Preview directly from the machine hosting the On-Prem Live Slicer, not the public-facing live channel delivered via the CDN.",
+    "expected_sources": ["https://docs.uplynk.com/docs/live", "https://docs.uplynk.com/docs/live-viewers"],
+    "evidence": "No specified maximum concurrent viewer limit for CDN-delivered live channels. Live streams served via Uplynk's CDN, designed for global scalable delivery. The livepreview_max_viewers setting only limits low-latency Live Preview sessions on the On-Prem Live Slicer, not the public CDN-delivered channel.",
     "answerable": true,
     "category": "deliver",
     "difficulty": "hard"
@@ -582,12 +592,12 @@
   {
     "id": "q_unans_01",
     "question": "How much does Uplynk charge per hour for Cloud Slicer Live instances?",
-    "expected_answer": "",
-    "expected_sources": [],
-    "evidence": "",
-    "answerable": false,
+    "expected_answer": "Uplynk does not list a specific hourly dollar amount for Cloud Slicer Live instances. However, the documentation explains the pricing model: there is no charge for the Cloud Slicer service as long as the slicer is paired with an active encode. If the Cloud Slicer is running but not actively encoding, it incurs a small Standby fee. For exact pricing details regarding the Standby fee or normal encoding rates, you would need to consult your account manager or pricing agreement.",
+    "expected_sources": ["https://docs.uplynk.com/reference/cloud-slicer-vod", "https://docs.uplynk.com/docs/cloud-slicer-live"],
+    "evidence": "No specific hourly dollar amount listed. Pricing model: no charge during active encoding, small Standby fee when running but not encoding. Exact pricing requires account manager or pricing agreement.",
+    "answerable": true,
     "category": "general",
-    "difficulty": "unanswerable"
+    "difficulty": "hard"
   },
   {
     "id": "q_unans_02",
@@ -641,7 +651,7 @@
   },
   {
     "id": "q_unans_07",
-    "question": "What is the maximum number of concurrent viewers that Uplynk can support on a single live channel?",
+    "question": "What is the total number of concurrent viewers that Uplynk support on a single live channel for Live Slicer?",
     "expected_answer": "",
     "expected_sources": [],
     "evidence": "",

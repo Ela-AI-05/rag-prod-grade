@@ -9,6 +9,7 @@ from config import (
     LLM_PROVIDER,
     OPENROUTER_MODEL_ID,
     OPENROUTER_BASE_URL,
+    OPENAI_MODEL_ID,
     langfuse_handler,
 )
 
@@ -49,6 +50,20 @@ def _build_openrouter_model(
     )
 
 
+def _build_openai_model(
+    model_id: str = OPENAI_MODEL_ID,
+    max_new_tokens: int = 1024,
+    temperature: float = 0.01,
+) -> ChatOpenAI:
+    """Build a ChatOpenAI instance pointed at the OpenAI API."""
+    return ChatOpenAI(
+        model=model_id,
+        openai_api_key=os.getenv("OPENAI_API_KEY"),
+        max_tokens=max_new_tokens,
+        temperature=temperature,
+    )
+
+
 def generate(
     messages: list[BaseMessage],
     model_id: str | None = None,
@@ -59,6 +74,11 @@ def generate(
     if LLM_PROVIDER == "openrouter":
         chat = _build_openrouter_model(
             model_id=model_id or OPENROUTER_MODEL_ID,
+            max_new_tokens=max_new_tokens,
+        )
+    elif LLM_PROVIDER == "openai":
+        chat = _build_openai_model(
+            model_id=model_id or OPENAI_MODEL_ID,
             max_new_tokens=max_new_tokens,
         )
     else:

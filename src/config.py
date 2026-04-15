@@ -19,8 +19,9 @@ FAITHFULNESS_THRESHOLD = 0.8
 GENERATOR_MODEL_ID = "Qwen/Qwen2.5-7B-Instruct"
 CROSS_ENCODER_MODEL_ID = "cross-encoder/ms-marco-MiniLM-L6-v2"
 
-LLM_PROVIDER = os.getenv("LLM_PROVIDER", "huggingface")  # "huggingface" | "openrouter"
+LLM_PROVIDER = os.getenv("LLM_PROVIDER", "huggingface")  # "huggingface" | "openrouter" | "openai"
 OPENROUTER_MODEL_ID = os.getenv("OPENROUTER_MODEL_ID", "qwen/qwen-2.5-7b-instruct")
+OPENAI_MODEL_ID = os.getenv("OPENAI_MODEL_ID", "gpt-4o-mini")
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
 
 PARENT_CHUNK_SIZE = 2000

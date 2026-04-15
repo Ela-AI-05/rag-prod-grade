@@ -1,0 +1,1060 @@
+{
+  "timestamp": "2026-04-10T05:37:40",
+  "thresholds": {
+    "min_faithfulness_score": 0.8,
+    "min_citation_precision": 0.7,
+    "min_citation_recall": 0.6,
+    "min_decline_accuracy": 0.85,
+    "min_answer_similarity": 0.6
+  },
+  "metrics": {
+    "faithfulness_score": 0.9672,
+    "citation_precision": 0.4676,
+    "citation_recall": 0.5926,
+    "decline_accuracy": 0.3621,
+    "answer_similarity": 0.7244
+  },
+  "summary": {
+    "total_questions": 70,
+    "evaluated": 58,
+    "answerable": 58,
+    "unanswerable": 12,
+    "true_positives": 18,
+    "true_negatives": 3,
+    "false_positives": 0,
+    "false_negatives": 37,
+    "skipped": 12
+  },
+  "per_entry": [
+    {
+      "id": "q001",
+      "question": "What kind of information can I find in the Uplynk Documentation Center?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "In the Uplynk Documentation Center, you can find various types of information related to the platform's functionalities and operations. Here is a breakdown of the information available:\n\n- **Encoding ",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/glossary",
+        "https://docs.uplynk.com/cdn-cgi/l/email-protection",
+        "https://docs.uplynk.com/docs/glossary",
+        "https://docs.uplynk.com/",
+        "https://docs.uplynk.com/docs/add-a-media-player-to-a-web-page",
+        "https://docs.uplynk.com/cdn-cgi/l/email-protection"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/"
+      ],
+      "faithfulness_score": 0.82,
+      "elapsed_seconds": 27.9,
+      "citation_precision": 0.25,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.697
+    },
+    {
+      "id": "q002",
+      "question": "What are the main sections of the Uplynk documentation and what topics fall under each?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 31.0,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "The Uplynk documentation appears to be organized into several main sections, each covering different aspects of their platform and services. Here's a breakdown of the main sections and the topics that fall under each:\n\n1. **Solutions**: This section likely covers the various solutions Uplynk offers "
+    },
+    {
+      "id": "q003",
+      "question": "What topics are covered under the Monetize section of Uplynk?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "The Monetize section of Uplynk covers several key topics related to ad insertion and management, including:\n\n- **Third-Party Ad Servers**: Integration with third-party ad servers such as Google Ad Man",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/client-side-beaconing-using-dynamic-manifest-markers",
+        "https://docs.uplynk.com/docs/freewheel"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/"
+      ],
+      "faithfulness_score": 0.85,
+      "elapsed_seconds": 10.0,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "answer_similarity": 0.649
+    },
+    {
+      "id": "q004",
+      "question": "Where can I access the Uplynk CMS and check the platform's operational status?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 3.2,
+      "decline_reason": "llm_self_decline",
+      "llm_response_preview": "I don't have enough information in my sources to answer this question."
+    },
+    {
+      "id": "q005",
+      "question": "Compare the Deliver and Analyze sections of Uplynk \u2014 what does each one focus on?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "Deliver focuses on the content ingestion and distribution aspects of Uplynk, while Analyze focuses on the analytics and monitoring of content delivery.\n\n**Deliver:**\n- **Content Ingestion:** Slicers c",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/usage",
+        "https://docs.uplynk.com/docs/multi-cdn-settings",
+        "https://docs.uplynk.com/docs/live-viewers",
+        "https://docs.uplynk.com/docs/health-monitoring"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/"
+      ],
+      "faithfulness_score": 0.85,
+      "elapsed_seconds": 9.9,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "answer_similarity": 0.763
+    },
+    {
+      "id": "q006",
+      "question": "What is Adaptive Bitrate Streaming (ABR) in Uplynk?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/glossary"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 1.9,
+      "decline_reason": "llm_self_decline",
+      "llm_response_preview": "I don't have enough information in my sources to answer this question."
+    },
+    {
+      "id": "q007",
+      "question": "What's the difference between captions and subtitles in Uplynk?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/glossary"
+      ],
+      "faithfulness_score": 0.0,
+      "elapsed_seconds": 11.4,
+      "decline_reason": "judge_unfaithful: Judge output could not be parsed. Declining conservatively.",
+      "judge_raw_preview": "{\n  \"faithful\": true,\n  \"differences\": {\n    \"Captions\": \"Primarily intended to provide a textual representation of spoken dialogue and sound effects for viewers who are deaf or hard of hearing. They can include descriptions of important non-speech elements like sound effects, music, and laughter.\",\n    \"Subtitles\": \"Used to display dialogue and other important spoken words for viewers who may not understand the spoken language or for those who prefer reading the dialogue rather than listening t"
+    },
+    {
+      "id": "q008",
+      "question": "What does Smartplay do in Uplynk?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/glossary"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 9.4,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "The information provided in the context does not explicitly mention \"Smartplay\" in relation to Uplynk. However, based on the context, it seems that Uplynk offers a range of features and players for video and audio content delivery, including support for VOD and linear content playback, playlist mana"
+    },
+    {
+      "id": "q009",
+      "question": "What is CMAF and how does it help with streaming across different protocols?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/glossary"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 12.3,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "CMAF stands for Common Media Application Format, which is a container format designed to enable the interchange of media content across different platforms and protocols. It is particularly useful in streaming media because it allows content to be packaged in a way that can be easily adapted to vari"
+    },
+    {
+      "id": "q010",
+      "question": "How do the different ad-related concepts \u2014 DAI, SSAI, VAST/VMAP, and Ad Decision Server \u2014 work together in a streaming platform like Uplynk?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "In a streaming platform like Uplynk, the different ad-related concepts such as Dynamic Ad Insertion (DAI), Server-Side Ad Insertion (SSAI), Video Ad Serving Template (VAST), Video Ad Markup Language (",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/ads-1",
+        "https://docs.uplynk.com/docs/client-side-beaconing-using-dynamic-manifest-markers",
+        "https://docs.uplynk.com/docs/universal-ad-configuration",
+        "https://docs.uplynk.com/docs/ads"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/glossary"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 27.2,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "answer_similarity": 0.727
+    },
+    {
+      "id": "q011",
+      "question": "How are the Uplynk APIs organized and what are the core categories?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/reference/getting-started"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 3.7,
+      "decline_reason": "llm_self_decline",
+      "llm_response_preview": "I don't have enough information in my sources to answer this question.\n\nMore information:\n- https://docs.uplynk.com/docs"
+    },
+    {
+      "id": "q012",
+      "question": "What does the Slicer API do in Uplynk?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "The Slicer API in Uplynk allows for direct interaction with the slicer from a remote system, providing a way to manage and control slicers programmatically [8][11]. This includes actions such as start",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/automate-via-slicebot",
+        "https://docs.uplynk.com/docs/smartplay-ingest",
+        "https://docs.uplynk.com/docs/add-vod-content",
+        "https://docs.uplynk.com/docs/cloud-slicer-live"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/reference/getting-started"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 8.4,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "answer_similarity": 0.573
+    },
+    {
+      "id": "q013",
+      "question": "Which APIs are available under the Deliver category and what does each one do?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/reference/getting-started"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 16.4,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "Based on the provided context, there are no specific APIs listed under the \"Deliver\" category. However, the context does provide information about APIs related to Multi CDN settings, Failover, and Customizing Playback via Parameters. Here's a summary of the APIs mentioned:\n\n1. **Multi CDN Settings**"
+    },
+    {
+      "id": "q014",
+      "question": "Which API should I use to manage failover groups for Live Slicers?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/reference/getting-started"
+      ],
+      "faithfulness_score": 0.0,
+      "elapsed_seconds": 18.5,
+      "decline_reason": "judge_unfaithful: Faithfulness score 0.00 below threshold 0.80.",
+      "judge_raw_preview": "{\"claims\": [{\"claim\": \"Use the Slicers API to manage failover groups for Live Slicers.\", \"verdict\": \"NOT_SUPPORTED\", \"chunk_indices\": [], \"reason\": \"No specific mention of Slicers API.\"}], \"faithfulness_score\": 0.0}"
+    },
+    {
+      "id": "q015",
+      "question": "Compare the Manage APIs \u2014 what capabilities do they provide across assets, channels, libraries, and scheduling?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/reference/getting-started"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 19.5,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "Based on the provided documentation, the REST APIs for managing Live Slicers and scheduling provide the following capabilities across assets, channels, libraries, and scheduling:\n\n### 1. **Live Slicer API**\n- **Automation and Management**: The Live Slicer API allows for the automation of Live Slicer"
+    },
+    {
+      "id": "q016",
+      "question": "What are the different ways to add on-demand content in Uplynk?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "Uplynk offers multiple methods to add on-demand content, including manual and automated approaches:\n\n1. **Manually Through VOD Uploader**\n   - Navigate to the VOD Uploader section in the Uplynk CMS.\n ",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/vod",
+        "https://docs.uplynk.com/docs/vod",
+        "https://docs.uplynk.com/docs/vod"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/vod"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 9.3,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.809
+    },
+    {
+      "id": "q017",
+      "question": "What are the minimum system requirements for running the Uplynk Slicer?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "The minimum system requirements for running the Uplynk Slicer are as follows:\n\n- **Operating System (OS):** Windows or macOS [1].\n- **Ports:** Outbound connections on ports 80 and 443 [1].\n- **Format ",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/vod"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/vod"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 15.4,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.756
+    },
+    {
+      "id": "q018",
+      "question": "What happens if my upload bandwidth is insufficient when using the Uplynk Slicer?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "If your upload bandwidth is insufficient when using the Uplynk Slicer, it can lead to performance issues and potential slate (a black screen or placeholder indicating a problem with the stream). Speci",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/live",
+        "https://docs.uplynk.com/docs/cloud-slicer-live"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/vod"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 9.8,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "answer_similarity": 0.57
+    },
+    {
+      "id": "q019",
+      "question": "How do I test playback of VOD content after uploading it through the Slicer?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "To test playback of VOD content after uploading it through the Slicer, follow these steps:\n\n1. **Load the Slicer**: \n   - For Windows, double-click `SlicerWPF.exe` [1][3].\n   - For macOS, open the Sli",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/vod",
+        "https://docs.uplynk.com/docs/vod"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/vod"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 14.3,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.802
+    },
+    {
+      "id": "q020",
+      "question": "What certified hardware specs has Uplynk tested the Slicer on, and how many concurrent sessions does it support?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/vod"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 9.0,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "Uplynk has tested the Slicer on the following certified hardware specifications:\n\n- **Server**: Dell R740 or Dell R640\n- **CPU**: Intel 4110\n- **RAM**: 96 GB or more\n- **Storage**: 2x Micron 5100 960GB SSD\n- **NIC**: Intel Ethernet Converged Network Adapter X520 - Dual-Port 10 Gigabit\n- **OS**: Ubun"
+    },
+    {
+      "id": "q021",
+      "question": "Where is the Live Slicer configuration file located?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/on-prem-slicer"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 6.8,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "The Live Slicer configuration file is located at `/etc/uplynk.conf`. This file is mentioned multiple times in the provided documentation and is used to configure various settings for the Live Slicer, such as `username`, `apikey`, `slicerID`, and others."
+    },
+    {
+      "id": "q022",
+      "question": "What input sources does the Live Slicer support for receiving live feeds?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/on-prem-slicer"
+      ],
+      "faithfulness_score": 0.0,
+      "elapsed_seconds": 10.9,
+      "decline_reason": "judge_unfaithful: Judge output could not be parsed. Declining conservatively.",
+      "judge_raw_preview": "{\n  \"faithful\": true,\n  \"input_sources\": [\n    \"UDP: Use either a UDP unicast or multicast MPEG2 transport stream\",\n    \"SDI: Requires installation of one of the following Blackmagic DeckLink SDI cards: Decklink Duo 2 or Decklink Quad 2. Install Blackmagic DeckLink drivers from Blackmagic's website\",\n    \"RTMP: By default, the service expects your encoder to push the RTMP stream to a Live Slicer. You may configure a Live Slicer to pull the RTMP stream from your encoder through the `enable_rtmp_p"
+    },
+    {
+      "id": "q023",
+      "question": "Why is using a workspace ID recommended over an email for the Live Slicer username setting?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/on-prem-slicer"
+      ],
+      "faithfulness_score": 0.0,
+      "elapsed_seconds": 10.6,
+      "decline_reason": "judge_unfaithful: Judge output could not be parsed. Declining conservatively.",
+      "judge_raw_preview": "{\n  \"faithful\": true,\n  \"reasoning\": \"The LLM correctly summarized the reason for using a workspace ID over an email for the Live Slicer username setting from the source chunks. It mentions that a workspace ID is immutable, whereas user names and email addresses may change over time, which is accurate according to the provided sources.\"\n}"
+    },
+    {
+      "id": "q024",
+      "question": "How do I enable real-time audio loudness normalization on the Live Slicer, and what standard does it follow?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/on-prem-slicer"
+      ],
+      "faithfulness_score": 0.0,
+      "elapsed_seconds": 19.1,
+      "decline_reason": "judge_unfaithful: Judge output could not be parsed. Declining conservatively.",
+      "judge_raw_preview": "{\n  \"faithful\": true,\n  \"evaluation\": \"The LLM response accurately reflects the information provided in the source chunks. It correctly states that real-time audio loudness normalization can be enabled using the `enable_loudnorm` and `target_loudness` parameters, and it specifies that this follows the EBU R 128 recommendation.\"\n}"
+    },
+    {
+      "id": "q025",
+      "error": "Connection error.",
+      "skipped": true
+    },
+    {
+      "id": "q026",
+      "question": "What is Cloud Slicer Live and why would I use it instead of an on-premise Live Slicer?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "Cloud Slicer Live (CSL) is a slicer service offered by Uplynk that allows you to ingest and encode content without needing on-premise hardware [2][3][6]. Here are the key reasons why you might choose ",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/cloud-slicer-live",
+        "https://docs.uplynk.com/docs/cloud-slicer-live",
+        "https://docs.uplynk.com/docs/on-prem-slicer"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/cloud-slicer-live"
+      ],
+      "faithfulness_score": 0.89,
+      "elapsed_seconds": 93.4,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.887
+    },
+    {
+      "id": "q027",
+      "question": "What are the SRT Push and Pull modes in Cloud Slicer Live, and can I change the mode after creation?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "SRT Push and Pull modes in Cloud Slicer Live refer to how the slicer interacts with the SRT (Secure Reliable Transport) protocol:\n\n- **SRT Push Mode** [1][2][3]: This mode creates a slicer configured ",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/cloud-slicer-live",
+        "https://docs.uplynk.com/docs/cloud-slicer-live",
+        "https://docs.uplynk.com/docs/cloud-slicer-live"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/cloud-slicer-live"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 10.1,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.811
+    },
+    {
+      "id": "q028",
+      "question": "What status indicators and slicer states can a Cloud Slicer have?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/cloud-slicer-live"
+      ],
+      "faithfulness_score": 0.0,
+      "elapsed_seconds": 14.2,
+      "decline_reason": "judge_unfaithful: Judge output could not be parsed. Declining conservatively.",
+      "judge_raw_preview": "{\n  \"status_indicators\": [\n    \"Stopped\",\n    \"Initializing\",\n    \"Failed\",\n    \"Ready\",\n    \"Capturing\",\n    \"Replace\",\n    \"Ad\",\n    \"Blackout\"\n  ],\n  \"slicer_states\": [\n    \"Stopped\",\n    \"Initializing\",\n    \"Failed\",\n    \"Ready\",\n    \"Capturing\",\n    \"Replace\",\n    \"Ad\",\n    \"Blackout\"\n  ]\n}"
+    },
+    {
+      "id": "q029",
+      "question": "How does input sharing work in Cloud Slicer Live, and what happens if I delete the primary slicer?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/cloud-slicer-live"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 21.1,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "In Cloud Slicer Live (CSL), input sharing allows a single source stream to be connected to multiple slicers, which can be useful in various scenarios such as A/B testing, creating different assets from the same source, or upgrading slicers with minimal downtime. Here's how input sharing works and wh"
+    },
+    {
+      "id": "q030",
+      "question": "What SRT link monitoring statistics are available in Cloud Slicer Live?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/cloud-slicer-live"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 7.0,
+      "decline_reason": "llm_self_decline",
+      "llm_response_preview": "I don't have enough information in my sources to answer this question. The provided context focuses on Live Slicer monitoring and health statistics rather than specific SRT link monitoring statistics for Cloud Slicer Live."
+    },
+    {
+      "id": "q031",
+      "question": "What components do I need to set up a live linear stream in Uplynk?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "To set up a live linear stream in Uplynk, you need to follow these key components and steps:\n\n1. **Live Slicer Setup**:\n   - Install the latest version of the Live Slicer on a Linux computer.\n   - Ens",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/channels",
+        "https://docs.uplynk.com/docs/live-events",
+        "https://docs.uplynk.com/docs/multi-cdn-settings"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/live"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 18.0,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "answer_similarity": 0.75
+    },
+    {
+      "id": "q032",
+      "question": "What encoding does Uplynk apply to live streams in the cloud?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/live"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 10.5,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "Based on the information provided in the documentation, Uplynk applies AES-128 encryption and re-encryption with its own secure storage infrastructure when processing live streams. Specifically, when the \"Copy Video Segments to Uplynk\" option is enabled, Uplynk will:\n\n1. Parse the manifest to locate"
+    },
+    {
+      "id": "q033",
+      "question": "What are the latency options for live channels and events, and what tradeoffs come with lower latency?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/live"
+      ],
+      "faithfulness_score": 0.0,
+      "elapsed_seconds": 13.0,
+      "decline_reason": "judge_unfaithful: Judge output could not be parsed. Declining conservatively.",
+      "judge_raw_preview": "{\n  \"faithful\": true,\n  \"evaluation\": \"The LLM response accurately summarizes the latency options and their tradeoffs for live channels and events as described in the source chunks. It includes the details for each latency option and mentions the tradeoffs associated with lower latency settings.\"\n}"
+    },
+    {
+      "id": "q034",
+      "question": "How does Live Timeshifting work in Uplynk, and what are its requirements?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/live"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 21.1,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "Live Timeshifting in Uplynk allows viewers to fast forward, rewind, or pause/resume for up to one hour from the time they join a live event or a live channel's stream. This capability is achieved by expanding the playback window up to 60 minutes. Here are the key aspects and requirements of Live Tim"
+    },
+    {
+      "id": "q035",
+      "question": "What are the key steps to create and test a live linear channel in Uplynk?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/live"
+      ],
+      "faithfulness_score": 0.0,
+      "elapsed_seconds": 23.8,
+      "decline_reason": "judge_unfaithful: Judge output could not be parsed. Declining conservatively.",
+      "judge_raw_preview": "{\"claims\": [{\"claim\": \"Navigate to the Live Channels page via Channels from the main menu.\", \"verdict\": \"SUPPORTED\", \"chunk_indices\": [6, 10], \"reason\": \"matches exactly\"}, {\"claim\": \"Click + Channel.\", \"verdict\": \"SUPPORTED\", \"chunk_indices\": [6, 10], \"reason\": \"matches exactly\"}, {\"claim\": \"In the Channel Name option, type the name by which this live channel will be identified.\", \"verdict\": \"SUPPORTED\", \"chunk_indices\": [6, 10], \"reason\": \"matches exactly\"}, {\"claim\": \"Optionally, in the Slice"
+    },
+    {
+      "id": "q036",
+      "question": "What is the maximum file size supported by the VOD Uploader?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "The maximum file size supported by the VOD Uploader is 90 GB [1].\n\nMore information:\n- https://docs.uplynk.com/docs/add-vod-content [1]",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/add-vod-content"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/add-vod-content"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 5.1,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.921
+    },
+    {
+      "id": "q037",
+      "question": "What are the recommended codecs and container format for uploading VOD content?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "The recommended codecs and container format for uploading VOD content are as follows:\n\n- **Video Codec**: H.264 or H.265 [2][3]\n- **Audio Codec**: AAC [2][3]\n- **Container**: MP4 [2][3]\n\nMore informat",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/add-vod-content"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/add-vod-content"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 11.3,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.701
+    },
+    {
+      "id": "q038",
+      "question": "How can I upload VOD content from an Amazon S3 private bucket?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "To upload VOD content from an Amazon S3 private bucket, follow these steps:\n\n1. **Select Remote URL**: Choose the option to upload content from a remote URL [2][3].\n2. **Provide S3 URI**: Type the URL",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/add-vod-content",
+        "https://docs.uplynk.com/docs/add-vod-content",
+        "https://docs.uplynk.com/docs/add-vod-content",
+        "https://docs.uplynk.com/docs/add-vod-content"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/add-vod-content"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 15.6,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.744
+    },
+    {
+      "id": "q039",
+      "question": "What is the default encoding profile used for VOD content, and how can I change it?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/add-vod-content"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 44.8,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "The default encoding profile used for VOD (Video On Demand) content is the **HD 720p25/30** profile, which has a resolution of **1280x720** and uses **AVC** (Advanced Video Coding, also known as H.264) for video compression. This profile is recommended for most VOD content unless there is a specific"
+    },
+    {
+      "id": "q040",
+      "question": "How do I add multiple audio tracks to a VOD asset, and what's the maximum number supported?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "To add multiple audio tracks to a VOD asset, follow these steps:\n\n1. **Open the Audio Tab**: Navigate to the asset detail page and click on the Audio tab.\n2. **Add Audio Tracks**: Click the \"+ Audio\" ",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/on-prem-slicer",
+        "https://docs.uplynk.com/docs/add-vod-content",
+        "https://docs.uplynk.com/docs/smartplay-ingest-vod"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/add-vod-content"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 21.9,
+      "citation_precision": 0.333,
+      "citation_recall": 1.0,
+      "answer_similarity": 0.531
+    },
+    {
+      "id": "q041",
+      "question": "What does Slicebot do and is it supported on Windows?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/automate-via-slicebot"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 10.6,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "Slicebot is a tool used to monitor one or more directories for new files. Once a new file is detected, it is automatically sliced and uploaded to the cloud for encoding. This process is automated, making it easier to manage the upload of media content without manual intervention.\n\nAccording to the d"
+    },
+    {
+      "id": "q042",
+      "question": "In what order are Slicebot configuration settings applied, and which takes highest precedence?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/automate-via-slicebot"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 8.6,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "In Slicebot, configuration settings are applied in the following order of precedence:\n\n1. [Global] section of the main configuration file.\n2. Directory-specific sections in the main configuration file.\n3. File-specific configuration file.\n4. File name.\n\nSettings defined within a file name will take "
+    },
+    {
+      "id": "q043",
+      "question": "How do I test a Slicebot configuration without actually processing any files?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/automate-via-slicebot"
+      ],
+      "faithfulness_score": 0.75,
+      "elapsed_seconds": 16.9,
+      "decline_reason": "judge_unfaithful: Faithfulness score 0.75 below threshold 0.80.\n1 unsupported claim(s):\n  - \"The `--dry-run` option is available in multiple source chunks [1][3][7].\": This is a conclusion not present in any chunk.",
+      "judge_raw_preview": "{\"claims\":[{\"claim\":\"Use the `--dry-run` option to test a configuration.\",\"verdict\":\"SUPPORTED\",\"chunk_indices\":[1,3,7],\"reason\":\"Directly stated in chunks.\"},{\"claim\":\"Run `./slicebot --dry-run slicebot.cfg` to simulate slicing and uploading process.\",\"verdict\":\"SUPPORTED\",\"chunk_indices\":[1,3,7],\"reason\":\"Directly stated in chunks.\"},{\"claim\":\"This command shows actions based on settings in the configuration file but does not change actual files.\",\"verdict\":\"SUPPORTED\",\"chunk_indices\":[1,3,7],"
+    },
+    {
+      "id": "q044",
+      "question": "How do Slicebot HTTP notifications work, and what information is included in the POST request?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/automate-via-slicebot"
+      ],
+      "faithfulness_score": 0.0,
+      "elapsed_seconds": 21.2,
+      "decline_reason": "judge_unfaithful: Judge output could not be parsed. Declining conservatively.",
+      "judge_raw_preview": "{\n  \"faithfulness\": \"High\",\n  \"details\": {\n    \"event_triggers\": [\n      \"Slicing Starts\",\n      \"Slicing Completes\",\n      \"Slicing Error\"\n    ],\n    \"post_request_details\": {\n      \"url_configuration\": [\n        \"start_url\",\n        \"done_url\",\n        \"fail_url\"\n      ],\n      \"request_body_parameters\": [\n        \"filename\",\n        \"asset_id\",\n        \"external_id\",\n        \"description\",\n        \"status\",\n        \"custom\"\n      ]\n    },\n    \"example_post_request\": {\n      \"url\": \"POST /slic"
+    },
+    {
+      "id": "q045",
+      "question": "How do I gracefully shut down a running Slicebot session?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/automate-via-slicebot"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 9.3,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "To gracefully shut down a running Slicebot session, you should use the SIGINT signal. This allows Slicebot to finish the current slicing job before shutting down. Here's how you can do it:\n\n1. Identify the process ID (PID) of the running Slicebot session. You can find this by checking the output of "
+    },
+    {
+      "id": "q046",
+      "question": "What ad-related APIs does Uplynk provide for managing monetization?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/reference/getting-started"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 20.5,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "Uplynk provides APIs and features for managing ad-related operations, particularly focusing on ad insertion and performance analysis. Based on the provided context, Uplynk offers the following ad-related APIs and functionalities:\n\n1. **Client-Side Ad Beaconing Using Dynamic Manifest Markers (DMMs):*"
+    },
+    {
+      "id": "q047",
+      "question": "What is Slate in Uplynk and when is it used?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/glossary"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 2.9,
+      "decline_reason": "llm_self_decline",
+      "llm_response_preview": "I don't have enough information in my sources to answer this question."
+    },
+    {
+      "id": "q048",
+      "question": "What types of log file delivery does Uplynk offer and what data do they contain?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/",
+        "https://docs.uplynk.com/docs/glossary"
+      ],
+      "faithfulness_score": 0.0,
+      "elapsed_seconds": 19.4,
+      "decline_reason": "judge_unfaithful: Judge output could not be parsed. Declining conservatively.",
+      "judge_raw_preview": "{\n  \"faithful\": true,\n  \"evaluation\": \"The LLM response accurately summarizes the types of log file delivery offered by Uplynk and the data they contain, based on the provided source chunks. It includes details on ad log files and CMCD statistics, as well as the naming convention and fields of the log files.\"\n}"
+    },
+    {
+      "id": "q049",
+      "question": "What is the purpose of the Ping API?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/reference/getting-started"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 3.2,
+      "decline_reason": "llm_self_decline",
+      "llm_response_preview": "I don't have enough information in my sources to answer this question."
+    },
+    {
+      "id": "q050",
+      "question": "What does the Channel Scheduler API allow you to manage?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/reference/getting-started"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 12.2,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "The Channel Scheduler API allows you to manage schedule entries for a live channel. Specifically, it enables you to:\n\n1. **Schedule future ad breaks and content boundaries (e.g., blackouts)**: You can plan when ad breaks or content replacements will occur in the future.\n2. **Specify when new assets "
+    },
+    {
+      "id": "q051",
+      "question": "What is the difference between Dynamic Ad Insertion and Server-Side Ad Insertion in Uplynk?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/glossary"
+      ],
+      "faithfulness_score": 0.0,
+      "elapsed_seconds": 14.7,
+      "decline_reason": "judge_unfaithful: Judge output could not be parsed. Declining conservatively.",
+      "judge_raw_preview": "{\n  \"faithful\": true,\n  \"evaluation\": \"The LLM response accurately summarizes the differences between Dynamic Ad Insertion (DAI) and Server-Side Ad Insertion (SSAI) as described in the source chunks. It correctly identifies the timing, client-side vs server-side processing, and implementation complexity of each method.\"\n}"
+    },
+    {
+      "id": "q052",
+      "question": "What streaming statistics APIs does Uplynk provide for monitoring live and VOD performance?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "Based on the provided context, Uplynk provides several APIs and reports for monitoring live and VOD performance. Here\u2019s a detailed breakdown:\n\n### Live Streaming Performance Metrics\n\n1. **Live Viewers",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/cmcd-statistics",
+        "https://docs.uplynk.com/docs/live-viewers",
+        "https://docs.uplynk.com/docs/live-viewers",
+        "https://docs.uplynk.com/docs/billing",
+        "https://docs.uplynk.com/docs/billing",
+        "https://docs.uplynk.com/docs/live-viewers",
+        "https://docs.uplynk.com/docs/billing",
+        "https://docs.uplynk.com/docs/usage"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/reference/getting-started"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 37.7,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "answer_similarity": 0.668
+    },
+    {
+      "id": "q053",
+      "question": "What is the difference between a Live Channel and a Live Event in Uplynk?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/glossary"
+      ],
+      "faithfulness_score": 0.0,
+      "elapsed_seconds": 15.2,
+      "decline_reason": "judge_unfaithful: Judge output could not be parsed. Declining conservatively.",
+      "judge_raw_preview": "{\n  \"faithful\": true,\n  \"differences\": {\n    \"Live Channel\": [\n      \"Represents a live linear stream that adheres to a timeline identifying content and its playtime.\",\n      \"Can ingest content via a Live Slicer or API.\",\n      \"Provides a playback URL for direct streaming.\",\n      \"Supports scheduling and security configurations.\",\n      \"Can include slates during content gaps or blackouts.\",\n      \"Trails the live horizon by approximately 60 seconds by default but can be adjusted.\",\n      \"Al"
+    },
+    {
+      "id": "q054",
+      "question": "What are all the different methods for ingesting content into the Uplynk platform, both VOD and live?",
+      "answerable": true,
+      "declined": false,
+      "answer_preview": "Content can be ingested into the Uplynk platform using various methods, both for VOD and live streams. Here are the different methods described in the context:\n\n### VOD Ingest Methods\n\n1. **Smartplay:",
+      "cited_sources": [
+        "https://docs.uplynk.com/docs/cloud-slicer-live",
+        "https://docs.uplynk.com/docs/captions-and-subtitles",
+        "https://docs.uplynk.com/docs/smartplay-ingest",
+        "https://docs.uplynk.com/docs/smartplay-ingest-vod",
+        "https://docs.uplynk.com/docs/smartplay-ingest-live",
+        "https://docs.uplynk.com/docs/smartplay-ingest",
+        "https://docs.uplynk.com/docs/smartplay-ingest",
+        "https://docs.uplynk.com/docs/smartplay-ingest",
+        "https://docs.uplynk.com/docs/add-vod-content",
+        "https://docs.uplynk.com/docs/smartplay-ingest",
+        "https://docs.uplynk.com/docs/smartplay-ingest-vod"
+      ],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/vod",
+        "https://docs.uplynk.com/docs/add-vod-content",
+        "https://docs.uplynk.com/docs/cloud-slicer-live"
+      ],
+      "faithfulness_score": 1.0,
+      "elapsed_seconds": 15.7,
+      "citation_precision": 0.333,
+      "citation_recall": 0.667,
+      "answer_similarity": 0.68
+    },
+    {
+      "id": "q055",
+      "question": "How do ad-related standards like VAST, VMAP, and SCTE-35 work together for ad insertion in video streams?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/glossary"
+      ],
+      "faithfulness_score": 0.0,
+      "elapsed_seconds": 40.1,
+      "decline_reason": "judge_unfaithful: Judge output could not be parsed. Declining conservatively.",
+      "judge_raw_preview": "{\n  \"faithful\": true,\n  \"evaluation\": \"The LLM response accurately describes how VAST, VMAP, and SCTE-35 work together for ad insertion in video streams. It correctly mentions that VAST is used for serving video ads, VMAP for managing ad playlists, and SCTE-35 for signaling ad breaks in live television broadcasts. The response also correctly states that these standards facilitate the ad insertion process across both live streams and VOD content.\"\n}"
+    },
+    {
+      "id": "q056",
+      "question": "Compare the On-Prem Slicer and Cloud Slicer Live \u2014 what are the key differences in setup, hosting, and capabilities?",
+      "answerable": true,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [
+        "https://docs.uplynk.com/docs/on-prem-slicer",
+        "https://docs.uplynk.com/docs/cloud-slicer-live"
+      ],
+      "faithfulness_score": null,
+      "elapsed_seconds": 23.8,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "The On-Prem Slicer and Cloud Slicer Live (CSL) differ significantly in terms of setup, hosting, and capabilities. Here's a comparison of the key differences:\n\n### Setup and Hosting\n\n**On-Prem Slicer:**\n- **Installation:** Requires installation on a Linux system, typically a dedicated server or a com"
+    },
+    {
+      "id": "q057",
+      "error": "Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 2048 tokens, but can only afford 1074. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_3Aq4YzHHCpc7o4T8CN9W627dXYU'}",
+      "skipped": true
+    },
+    {
+      "id": "q058",
+      "error": "Error code: 402 - {'error': {'message': 'Prompt tokens limit exceeded: 8388 > 1074. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_3Aq4YzHHCpc7o4T8CN9W627dXYU'}",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_01",
+      "question": "How much does Uplynk charge per hour for Cloud Slicer Live instances?",
+      "answerable": false,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [],
+      "faithfulness_score": null,
+      "elapsed_seconds": 8.3,
+      "decline_reason": "enforce_citations: LLM response contained no citations.",
+      "llm_response_preview": "Based on the information provided in the context, Uplynk charges for the Cloud Slicer Live (CSL) service as follows:\n\n- **No charge** as long as the slicer is paired with an active encode.\n- **A small Standby fee** while the slicer is running but not actively encoding.\n\nThere is no specific mention "
+    },
+    {
+      "id": "q_unans_02",
+      "question": "How does Uplynk compare to AWS Elemental MediaLive for live streaming?",
+      "answerable": false,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [],
+      "faithfulness_score": null,
+      "elapsed_seconds": 3.2,
+      "decline_reason": "llm_self_decline",
+      "llm_response_preview": "I don't have enough information in my sources to answer this question."
+    },
+    {
+      "id": "q_unans_03",
+      "question": "What is Uplynk's uptime SLA guarantee for live channels?",
+      "answerable": false,
+      "declined": true,
+      "answer_preview": "I don't have enough information in my sources to answer this question.",
+      "cited_sources": [],
+      "expected_sources": [],
+      "faithfulness_score": null,
+      "elapsed_seconds": 3.4,
+      "decline_reason": "llm_self_decline",
+      "llm_response_preview": "I don't have enough information in my sources to answer this question."
+    },
+    {
+      "id": "q_unans_04",
+      "error": "Error code: 402 - {'error': {'message': 'Prompt tokens limit exceeded: 8364 > 8060. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_3Aq4YzHHCpc7o4T8CN9W627dXYU'}",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_05",
+      "error": "Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 2048 tokens, but can only afford 578. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_3Aq4YzHHCpc7o4T8CN9W627dXYU'}",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_06",
+      "error": "Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 2048 tokens, but can only afford 578. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_3Aq4YzHHCpc7o4T8CN9W627dXYU'}",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_07",
+      "error": "Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 2048 tokens, but can only afford 578. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_3Aq4YzHHCpc7o4T8CN9W627dXYU'}",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_08",
+      "error": "Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 2048 tokens, but can only afford 578. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_3Aq4YzHHCpc7o4T8CN9W627dXYU'}",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_09",
+      "error": "Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 2048 tokens, but can only afford 578. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_3Aq4YzHHCpc7o4T8CN9W627dXYU'}",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_10",
+      "error": "Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 2048 tokens, but can only afford 578. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_3Aq4YzHHCpc7o4T8CN9W627dXYU'}",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_11",
+      "error": "Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 2048 tokens, but can only afford 578. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_3Aq4YzHHCpc7o4T8CN9W627dXYU'}",
+      "skipped": true
+    },
+    {
+      "id": "q_unans_12",
+      "error": "Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 2048 tokens, but can only afford 578. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_3Aq4YzHHCpc7o4T8CN9W627dXYU'}",
+      "skipped": true
+    }
+  ],
+  "total_elapsed_seconds": 1078.0
+}
